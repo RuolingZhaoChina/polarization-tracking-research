@@ -1,0 +1,23 @@
+1. Research question and headline [0:00–0:25]
+My project asks whether we can predict a target signal’s polarization from a measurable classical control signal. I studied two approaches: local calibration and frozen Chronos-2 representations. Calibration freshness matters under rolling access to PAX, while the tested frozen historical-token head performs worse than Raw on selected development data. These are different information-access settings, so I report them separately.
+
+2. Two protocols, two information budgets [0:25–1:05]
+Each signal has three Stokes components. In Experiments 31 and 32, I fit a local mapping using historical PAX measurements that continue to become available during scoring. Experiment 33 instead uses PAX only for offline fitting and development selection. At inference, it receives TXP history and signed wavelength difference, with no online PAX calibration. Target-measurement-free inference does not mean TXP is unmeasured. This distinction prevents an unfair comparison between the approaches.
+
+3. Calibration refresh results [1:05–1:50]
+Experiment 32 compares refresh strides of 50, 125, 250 and 500 rows, with a fixed 250-row window and identical scored origins. Across five recordings, both mean and P95 angular error increase as refresh becomes less frequent. At stride 50, pooled mean error is 1.32 degrees and P95 is 3.37 degrees. At stride 250, they are 1.97 and 5.88 degrees. That is about 33 percent lower mean and 43 percent lower P95 at the faster schedule. It also uses calibration information differently, so this is not a pure causal effect of age.
+
+4. Reliability and failure patterns [1:50–2:25]
+Experiment 31 asks whether conditioning, coverage or calibration age explains errors. Error has a weak positive correlation with age, around 0.20 to 0.25. Gram-condition correlations are small. The plus-one-nanometer recording has the highest rolling-calibration errors despite a small wavelength offset. That points to session and trajectory dependence rather than a simple wavelength-distance explanation. Temporal blocks and large-error bursts are included in the appendix.
+
+5. The partial Chronos-2 study [2:25–3:15]
+For Experiment 33, I designed and validated a frozen Chronos-2 pipeline with a trainable external head. The original plan had 90 candidates, but resource constraints stopped execution after 33 completed runs: 18 Raw and 15 Pretrained-H. Seven groups have complete selections for both arms. In every group, the historical-token head has a larger selected-development mean error, by 27 to 30 degrees. Random-backbone and prediction-position controls were not completed. I cannot isolate the effect of pretraining, and I do not call this a completed foundation-model benchmark.
+
+6. Could the gap be an evaluation bug? [3:15–4:05]
+Experiment 34 investigates this using saved artifacts only. I reconstructed all 14 selections from 1,400 scores. Angular calculations, normalization, subset membership and checkpoint metadata agree. Renormalizing stored targets changes individual angles by at most 0.006 degrees. Tested label shifts improve the historical-token head by less than 0.08 degrees, far below the observed gap. No simple channel permutation helps. Its training coordinate loss is already much higher than Raw’s, before angular scoring. This supports underperformance of the executed pipeline, while optimization and representation-information explanations remain unresolved.
+
+7. Limits of the evidence [4:05–4:35]
+The important limitations are selection on the same development labels we report, temporal dependence, overlapping prefixes and one recording per wavelength. Historical data were previously examined. Representation indexing agrees with code and metadata, but this audit does not reconstruct every cached hidden state. Missing random controls mean I cannot claim either an advantage or a causal disadvantage from pretraining.
+
+8. Contribution and conclusion [4:35–5:00]
+My contributions are mapping reliability diagnostics, the matched refresh-rate analysis, and the Chronos-2 study’s design, validation and partial execution. The final package includes the analysis-only synthesis and diagnostic audit. Frequent rolling calibration is associated with lower error, and this frozen-H head shows no development benefit over Raw. The package preserves the scientific artifacts and makes no new training claim.

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "count": 2,
+  "checks": [
+    "online-only replica is neither read nor evicted again",
+    "partially resident replica is rejected before any read or eviction"
+  ],
+  "actual_file_actions": 0
+}

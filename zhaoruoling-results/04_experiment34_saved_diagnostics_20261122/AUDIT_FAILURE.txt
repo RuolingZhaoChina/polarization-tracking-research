@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/audit_saved_pipeline.py", line 411, in <module>
+    try:main()
+        ^^^^^^
+  File "LOCAL_ARTIFACT/audit_saved_pipeline.py", line 398, in main
+    audit_source_and_indices(origin,lock);groups,curves,training=audit_selection(completed,selected,lock)
+                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/audit_saved_pipeline.py", line 138, in audit_selection
+    f=log.parent/f'step{step:04d}_dev_metrics.json';j=js(f);a=j['aggregate']
+                                                      ^^^^^
+  File "LOCAL_ARTIFACT/audit_saved_pipeline.py", line 29, in js
+    def js(p):return json.loads(src(p).read_text(encoding='utf-8-sig'))
+                                ^^^^^^
+  File "LOCAL_ARTIFACT/audit_saved_pipeline.py", line 26, in src
+    if str(p) not in SOURCES:SOURCES[str(p)]={'bytes':p.stat().st_size,'sha256':sha(p)}
+                                                      ^^^^^^^^
+  File "LOCAL_ARTIFACT/pathlib.py", line 1013, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] 系统找不到指定的文件。: 'LOCAL_ARTIFACT/step0100_dev_metrics.json'

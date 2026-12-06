@@ -1,0 +1,713 @@
+{
+  "passed": true,
+  "objects": 88,
+  "proofs": [
+    {
+      "catalog_id": "fb66e329beb045638d66a6caa083fe73",
+      "job": "1b7379ba5c894787a026497156d6dbcd",
+      "sha256": "c6d51529c0068ed0567f4da34f5c864554952fb0aca20b76e0b2439562fbf194",
+      "bytes": 127048,
+      "download": "LOCAL_ARTIFACT/Raw_D70_42.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c33d1a6c6be94b6ab1ed633e7d9b6897",
+      "job": "16c3f3e1a8064031a826f2e6361829bb",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D50_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d203f2b6234340c395f385990289560f",
+      "job": "663dc90a4f7d4650a2e2d248a5c4a0b7",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_2026.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e700cb8a41de4d9396c397296eda62e8",
+      "job": "9aa27ff5cc2c4799b188c5bb8ebbbbc1",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-Q_D50_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f5f95f31f4e84d3c964165f4e6129bc1",
+      "job": "12f4caddee4a46eebf4622bf19b0e23a",
+      "sha256": "0a1729ff5372d0e9d175311c5fa621d7df0de90f2251a672ca329a628896700b",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D70_42.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f44535b857e1430abd46a32290332248",
+      "job": "ad67667228444dc2b39c521524da415c",
+      "sha256": "0a1729ff5372d0e9d175311c5fa621d7df0de90f2251a672ca329a628896700b",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D50_42.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "fad54c6ca1c74cb595088e606f8e84d6",
+      "job": "13de16f75f73408a99773daa1c103c6b",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D50_2026.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ecd4d8910fa04035b5e094c8e2d0b9e2",
+      "job": "deb329b9f5bf48ec993edb27384ccf88",
+      "sha256": "0a1729ff5372d0e9d175311c5fa621d7df0de90f2251a672ca329a628896700b",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D60_42.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "bac9660af17344db962cb04273fc0a5a",
+      "job": "6a21184428484ef8a0b5c9ffb1be7db2",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D70_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e2e7d4593d7e4875b5b3d23f76be9574",
+      "job": "74fe1377c71d4bb19734cb2704cd1e6b",
+      "sha256": "6df1437b51981f55c4aeb2f9a954d7cde978b633af31aea009541679ab3872d8",
+      "bytes": 15320,
+      "download": "LOCAL_ARTIFACT/rng_recovery_v2.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c4810d9b03664bf4a538fa06b232b111",
+      "job": "a071a67a4b6c4a9789293462f94e3df9",
+      "sha256": "45c778968685d6cb4d09f11a9b13d0c63c1029cc2ae43d3db5638cba122b2459",
+      "bytes": 127048,
+      "download": "LOCAL_ARTIFACT/Raw_D50_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c27ecda08cf040feb3c68178a961f1d1",
+      "job": "165d06797b3b4a10ab36ce1243298320",
+      "sha256": "7bf5791acbb8fbabb5e20831c87925c9d053f71e11b7a41af416b8cef714553e",
+      "bytes": 127048,
+      "download": "LOCAL_ARTIFACT/Raw_D60_2026.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "fedf1d3df9664de2bb5a0c4a3e389333",
+      "job": "88a1d61b28194fa4ba55a675fa831b6a",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D50_2026.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "cb3016f91b964a7a9d5b6e802f7f5e21",
+      "job": "c7d7094761684d87a2098631846470d2",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D60_2026.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e50831112c8e4c6da2d6ecc4fbdb926c",
+      "job": "8e6417966acb415798f72c78e4597b56",
+      "sha256": "0a1729ff5372d0e9d175311c5fa621d7df0de90f2251a672ca329a628896700b",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_42.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b6eb9362638647e89e4a325b89e1a1d9",
+      "job": "890d0d228cd74aa7b672cb991edaa827",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ba095f8f862141b88932bd54128cd272",
+      "job": "a54c5b77a5484ee7afde61ef77296f91",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_2026 (1).pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c20690fae702427699a8c9424e5ecd14",
+      "job": "3f4dd8e1852e41239c05851923fcbbd6",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-Q_D50_123 (1).pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b373fb8ef2f940d0926b85b0d338acb5",
+      "job": "50d3df86a91344c8b36645d3b047c3bd",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-Q_D60_2026.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d22170d60212404596a7da1aaf337d19",
+      "job": "fdb581ffe13a41cba108062c0ca43238",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-Q_D70_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f8d42a64438a4b7b8a36df973b8e3c3d",
+      "job": "1a6ae88a11d448cfba1712fc1d40cd34",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D60_2026.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d80bfdc197154c7cabd42f6823fbf2d1",
+      "job": "54c4b0105cdd4e1b80227af323525f50",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Random-H_D60_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e458c815948e40bda3bff69fe8057eaa",
+      "job": "a621732cfcef48f3a77dea6b15a177c0",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D70_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e27d4c8c66da49ddaa8b6c5dc5fe4806",
+      "job": "cd7f3ca5d67745738b3f694c6e1a0189",
+      "sha256": "5910ee44d0674af326d389426974dbea233a9df62d8de796a5d6722c2fca978d",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D50_2026 (1).pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "dfee0a9a0f4b40139ddda8412ea5577c",
+      "job": "58533ab23977490e900d954bdc165f6f",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D60_123.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ba18b04399c74a988b26488a5f2472b6",
+      "job": "274fb5f1d21840fb88fda5d2350e3a23",
+      "sha256": "0a1729ff5372d0e9d175311c5fa621d7df0de90f2251a672ca329a628896700b",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D70_42.pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d5d94c90616142c4ba97cfb15bc1ec04",
+      "job": "d97c30f436f24e87aa83efc77dbf4a6d",
+      "sha256": "e6c14d26eac097f8549e83fafcd04727153f4965b1ba6f352829848840888b47",
+      "bytes": 126664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D70_123 (1).pt",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b4d8d68d09b8441eb613c6653cfe67e4",
+      "job": "b9c9358e721a421bb6d03c13630fb3fe",
+      "sha256": "d86b8164278c220908a4cd08b93008445435c45e2bed3dfa873e2c1f64497e36",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Raw_D50_seed42_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "fa68466392a74cb98efb73905a88d119",
+      "job": "2686425cf60244568cd199b49411aaf2",
+      "sha256": "8fca50af2aebfb741a3bb37981280a20753f593d9744faac2ca2612a914c9760",
+      "bytes": 3137,
+      "download": "LOCAL_ARTIFACT/Raw_D50_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "aae9e1f2c32e4f7f8516a62cf75f6e59",
+      "job": "1af952cf1402460c98ded7b2db046fa4",
+      "sha256": "962471b43ccf1ee92910e1f9919c0f6f81f8d0e1b935956565cdfc1e4efeb58d",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Raw_D50_seed123_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c580831d781c4a68ac9dd84ed86f9632",
+      "job": "b1088e3fca854279bdf20c72d12b567c",
+      "sha256": "5db2412d6e99b89d3435acf4feff8948ab3ddd49d5c9712843c17bb725c82718",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Raw_D50_seed2026_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b8e674954c634b60a18522b271662ac6",
+      "job": "e93cf9a6fed34f01a5034ee2d2af275b",
+      "sha256": "da1acff5c9defdd68bfa1435c4b43e8d43ed10fcc7cbcb77a85c4482d5f5bda3",
+      "bytes": 65536,
+      "download": "LOCAL_ARTIFACT/2.bin",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b51a2694f60843b391e9147ed80a8519",
+      "job": "7ebd94df7a034f66aeaef7f29e9fc41c",
+      "sha256": "d86b8164278c220908a4cd08b93008445435c45e2bed3dfa873e2c1f64497e36",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Raw_D60_seed42_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ce89f5b55e814c03b0dd593d046bdadf",
+      "job": "f728e72f70d8454b8bfaff2648b4335c",
+      "sha256": "42ee3c353bd21dfcb6c63ae33f93dd94aea13ed02a9ea22c3937a68e88505ca7",
+      "bytes": 3109,
+      "download": "LOCAL_ARTIFACT/Raw_D60_seed123_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ba028baabc8d41ee98b222c8e3d050d6",
+      "job": "67baf333e0d04a90befa1277e2f4f894",
+      "sha256": "ac32e587c08925897c80a703080b055606911082361fbb25198873cfca8b72d0",
+      "bytes": 65536,
+      "download": "LOCAL_ARTIFACT/4.bin",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e46613ec11904aad9d941ef43a9a82f0",
+      "job": "22eb2ad677bb47119cd292515dc244b8",
+      "sha256": "209ce50a3020e26dc3968a8a8ff9dabaf8b8e40674cb825cacc6583cc4b598fb",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Raw_D60_seed2026_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "efb5c7fa86e54531ae2495cb196484e8",
+      "job": "ea7f9fadfa2146f2902e89f13c53e9af",
+      "sha256": "ac5f57d984b20f78b36a294e26cc99512a1196eb96e4c30d7cec153813e93e1b",
+      "bytes": 65536,
+      "download": "LOCAL_ARTIFACT/5.bin",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e654f690d2c9423fb8cb2b8064d395e9",
+      "job": "2ac773834a1f452ca455a20f3edab04f",
+      "sha256": "7d7f2ec25efa642733d2eee0c1d5274cabbcf9e3cb90368ec3bbce1c32260939",
+      "bytes": 3122,
+      "download": "LOCAL_ARTIFACT/Raw_D60_seed2026_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "aedf77d23cc94019a1cf878379d848fd",
+      "job": "ef467f09c90b4bd89443ff6c44316d0b",
+      "sha256": "980bfc5b0d2ff1d6a4bebb644e91291c02bffcb3d585038612728976c17f1a9e",
+      "bytes": 3137,
+      "download": "LOCAL_ARTIFACT/Raw_D70_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ed549fbb562b409abe2e011d241e3776",
+      "job": "e99fb1bc1bd14464b8e75dd93a5e22e7",
+      "sha256": "d6312404025546bab2911029c9a805d7c14bccd158c1aa95498289da1763e6b3",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Raw_D70_seed123_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ad2ce62fc09642d685042c9364166d79",
+      "job": "084e4ae5e7dd42d99a42031a301309dd",
+      "sha256": "f0f0033be86ea33e9e4c17438cb0906f33ee6408e1f751bf6ce97c9dc7771067",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Raw_D70_seed2026_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b6ce92621f964058a86670c0b796d1f7",
+      "job": "b8e4675c8e4b43b9bc17825c0c459456",
+      "sha256": "70526cd0090741fe4014201a862ed1142ca3c6a30c7ccdfa016f1343dceb7688",
+      "bytes": 3122,
+      "download": "LOCAL_ARTIFACT/Raw_D70_seed2026_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d59d5adc891e45ea9bf526c9fb1c57b9",
+      "job": "efd44cc4a905467c95f36aaddf757eba",
+      "sha256": "721c8f9b85de922ef3cc6a182fb01fafb128b0e3ce58feaf60f00c2289338d03",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D50_seed42_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f3785365af0f494ca78b5da2c3cf5a6b",
+      "job": "e10ebca4cf9f4801aecf0d1e5f0fb8b5",
+      "sha256": "ad0b79e27feccdaa68088f8ec987c7837d2ecb11b39badad0b657f805015dff5",
+      "bytes": 3138,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D50_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e4c16ee6ecc8489e9a07f3dbc2efd29d",
+      "job": "eae47485ee8748da93bfcb417b801f9c",
+      "sha256": "6c9785f5ed21cd9f01275a00a8fe8e7360c50fc5e777d5ac46f415c28e1540f6",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D50_seed2026_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f3f0cd8861444779887357d85d928e7c",
+      "job": "75eac0f647034925b75bcf8d11dcd375",
+      "sha256": "381c82e9d32aeedaa86857fda96f9dcebf5d4677f217ee0e747e4a7cb950530e",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D60_seed42_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "fcefb7b0bd804d82b6669d2ebfacea26",
+      "job": "6530f946d20c424d885077218fb6a676",
+      "sha256": "f70c8dad0a4ae719fb302938310a7a46cc5e61d33285d0c9f398db06f451d4b7",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D60_seed42_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "bbee0e3210e34e7392a25fe575883eb3",
+      "job": "300a4293a95447728366a0804c90df3e",
+      "sha256": "c8c127c8b63199eb33acf6c03b135df5072087c48920081eaff350f9f7c0cf1d",
+      "bytes": 3138,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D60_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b5f7f73dba1547bc8eef36a3495d250d",
+      "job": "f9fcdde474204be0957a4dd7c943ee87",
+      "sha256": "bb9dd89cccc0d7cba84093195a2245d17682632750d3b99ddd63839da4cf4819",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D60_seed2026_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "fc74a2d7f3554adaab3abb8512f20e32",
+      "job": "db7970982d764daebb608f98da9f6583",
+      "sha256": "fbe6447221a1e525df3f8b825e6a2a986520c85806e3373d5c5f9c4b1a8b6aaf",
+      "bytes": 3140,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D60_seed2026_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "afbd973359514acb933ad5349b0ef807",
+      "job": "36a9d4d01e384460bbb5c190eb80f700",
+      "sha256": "6d1574e0de581a8668e355e0308c722e35622a3e12a82736993d71132e8a4427",
+      "bytes": 3146,
+      "download": "LOCAL_ARTIFACT/Pretrained-H_D70_seed123_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d14baa8d8a114c7c91c69df57216a8ef",
+      "job": "9dc33f9ea998426585d05e76d2eb32e6",
+      "sha256": "ebbf3a9cf66aaabfead8fad40488eceb444ac65b2148ee2c7564f8bb5b2094fe",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D50_seed42_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b8d3dbd0e4114a7fbc8f953d906cc071",
+      "job": "5fca56801ffb4b96a6fa2ca700656107",
+      "sha256": "c7aaf10d829a78db2cab5e4cae5dab494f30c902cf43157e4b9b89a11fd5256d",
+      "bytes": 3130,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D50_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "a93299927a6848e78e604a0d21a19e00",
+      "job": "5d0942007f9f42dd9b0da774fd550e0d",
+      "sha256": "20af352e40588f36795b8d0ef8b898ba5241df68bff4dcec79929f157aa8b683",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D50_seed2026_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f5feb412f6ef456094973705619f79af",
+      "job": "89781d51b7f748ae8b49da2705e19d7c",
+      "sha256": "eb05e268266d7ed38682c34936835bf3ef539bd660d4af6e7990941ccb72faed",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D60_seed42_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c886e8452aa74139a5c5c824889a7ae5",
+      "job": "03d9b8f9b77843f4aba939a96684f80c",
+      "sha256": "ebbf3a9cf66aaabfead8fad40488eceb444ac65b2148ee2c7564f8bb5b2094fe",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D60_seed42_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ec95a51802854de29ae2076d65a31139",
+      "job": "c709c3a303d94311bfa8147990d6598f",
+      "sha256": "a6deb89aadaf1ef0b7ff6a87d827de78fabbc63013d8b7db6eade6ab7fa45f42",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D60_seed123_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "cb0c6d3222214373992efb4710146328",
+      "job": "d9bf1c81f2ac414aa3e76a8606eb4788",
+      "sha256": "0f2c46fe07c33394683cb6cb299206abdede866792b2d86e4170c84d9da52b83",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D60_seed123_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c749c4ddfff74fbaa86ff6083eb9d99c",
+      "job": "18f887e7319042789a441a57c97d2508",
+      "sha256": "15616025ce0180ec6db5aa777641780d4515c5ed6d5d78653fe5f472d62d22d4",
+      "bytes": 3130,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D60_seed123_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d935d95946684fc1832d0f316f0e2c91",
+      "job": "0b6548c02aec4b8ab31d1240de9fbed1",
+      "sha256": "ebbf3a9cf66aaabfead8fad40488eceb444ac65b2148ee2c7564f8bb5b2094fe",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D70_seed42_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "da2541e307be4b72b4177b48e73209ff",
+      "job": "0a2c9897ba3241deb7eb03775bed3e46",
+      "sha256": "7f16ea55ada1bba519a7ee6c083b2b78df2055e4774f79cea1fe443c6018a646",
+      "bytes": 3130,
+      "download": "LOCAL_ARTIFACT/Pretrained-Q_D70_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "b0ac3cfc922d4afdbff5a4baf775e976",
+      "job": "19968f35065644a78f42b17908e1bbe7",
+      "sha256": "2028fe1d99588e7445cb02d519bf12e3d70e2bd41220932d8c266e9c1895e1df",
+      "bytes": 3124,
+      "download": "LOCAL_ARTIFACT/Random-H_D50_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "bd3013e6eddc41d48d6044a95cf27d02",
+      "job": "80302b531560455c84d4dcde6ea7793f",
+      "sha256": "363ea74bcdd3cbbeddf8adab888cb22e4cdc891744b740af6f7428b865f5c46a",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-H_D60_seed42_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ca7804aff0d94da6969f16dc44234d7c",
+      "job": "49565e879e2441369a2b61cd23f13cee",
+      "sha256": "c58dcc3848e6bccb6981d1c03b7d0d900009d5351b2688370567b2494ee49458",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_seed42_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ac254f4b875b45b3a5a5b45827d8f670",
+      "job": "7ef442002c9647ab864732aeed3e2e3c",
+      "sha256": "363ea74bcdd3cbbeddf8adab888cb22e4cdc891744b740af6f7428b865f5c46a",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_seed42_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c5c4962568d0494eaac0a87e6e217efa",
+      "job": "5199ec20a1ba444fad314f43a0b6086b",
+      "sha256": "6da9de38c75f60cde20426d1ef85d79ecc642e0c4ecf0a0a264505c257873d63",
+      "bytes": 3124,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_seed42_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c0e0b2dbe56949278241b42dfc66294a",
+      "job": "f6487a300b4f47bab7ed76e4f4dba6ba",
+      "sha256": "cfb3a76c3b47b565c36803973e108fff2130c56cce767ec1742f4d76917a1874",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-Q_D50_seed42_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f6d677fe1ec44880972012ac87009723",
+      "job": "a16387a7583743cfa009e0be3876d8b9",
+      "sha256": "cfb3a76c3b47b565c36803973e108fff2130c56cce767ec1742f4d76917a1874",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-Q_D60_seed42_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "fd868d4d713e4720b69f5b15ac54af22",
+      "job": "ec97062cf2dc4cdf8b316e1e1994114a",
+      "sha256": "c518e7adb33e1cc0bce38f9abca95ed9eac2101b03017d1585abc254070eaff7",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Random-Q_D70_seed42_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "da1cc0bbb4614f08be55edb110f674ef",
+      "job": "4e9d32a695a24f8ca27fa470cb3fa04a",
+      "sha256": "3cb6cc46113cbdc27bcd16882d4d1f7623905792ce23d454561f46985ad968f2",
+      "bytes": 3130,
+      "download": "LOCAL_ARTIFACT/Random-H_D50_seed123_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ae4d8483c6cb4c91b5a98f30504c7310",
+      "job": "e719decfcb0f48578ae7dd3d21a91ff2",
+      "sha256": "545949df9ec2a5ea69f44f505ba4d1d37c9658b9745642d5d8ac95198331487a",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Random-H_D60_seed123_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c80ee725859044e1a6ad6abfd606c268",
+      "job": "ee7d98db4e88452b866fa0b9c0bd5680",
+      "sha256": "bbaff98653d6de7b11ec2ccd60b8bfffa3adf90ce2047dcdd21c19904e6a462d",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_seed123_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ccbe89480cc143f7ab345ab898273e2a",
+      "job": "fe02b26bfe084837af0d1d5922dc0f4b",
+      "sha256": "545949df9ec2a5ea69f44f505ba4d1d37c9658b9745642d5d8ac95198331487a",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_seed123_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "fe2fa2e4f20746268662698962d80862",
+      "job": "1a5d9a4b083441678a6bda1ef47d5c03",
+      "sha256": "faf98696b0daa141f9808a127b3b143550cab12116103523753b2559dcf9dd6b",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_seed123_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "be22847d009c4804bcc17167fd5345ca",
+      "job": "f2f3758ea4fa4d70a84c93c6215a40e1",
+      "sha256": "d4394dd3152ac2df478f86387099e84f65c5ff98413a613c85bc9e3493c7c237",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Random-Q_D50_seed123_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e806e4fe07b94d979fdb8485ca81b200",
+      "job": "1a3d1b39ed4747408b746e8949706ba7",
+      "sha256": "e2202ee429ad22c2309e71e2838f230f4fedcaa8ae6b83e806419c8d36fe05e1",
+      "bytes": 3132,
+      "download": "LOCAL_ARTIFACT/Random-Q_D50_seed123_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ca77c4120a0149b09c6b6388310a59ba",
+      "job": "5eca4cb79de4465ca5b818a99a8f85d0",
+      "sha256": "13b462bfbe25434c8ffe231b7f4c650fc41f0d3af392e670a7f944d84c70b851",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Random-Q_D60_seed123_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ab7d07c1b2ea4508889a8a7727b17987",
+      "job": "8eaeda77aa22473bb2bed16eb737cba7",
+      "sha256": "1b30decee705d654f399dd6673987ee24fccb353fe2706a792a60720fb395dbf",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-Q_D60_seed123_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f4c3d51b802a49f5820daacbfbca1b11",
+      "job": "6c3bf29154d64035a2fdab46a86ac9ff",
+      "sha256": "1b30decee705d654f399dd6673987ee24fccb353fe2706a792a60720fb395dbf",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-Q_D70_seed123_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "bcebc48bca63424fa301d52ac49d78ce",
+      "job": "6480c8f31b5b419e8c18f2b68b6c51d6",
+      "sha256": "6d8c913fe82ea80e4181cc9317fc7b22aa81b7632d8c8fa3c078f8d39c214790",
+      "bytes": 3132,
+      "download": "LOCAL_ARTIFACT/Random-Q_D70_seed123_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ac6999d6d52744488df0c3bda31833b7",
+      "job": "6c5835aee6094d73831826f7ab31a880",
+      "sha256": "12f3851ac54edb961ec0c4708f9787cdc33a4db530d11b92aa23de301e873225",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Random-H_D50_seed2026_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d779f4d02dec45919e47d9c4b34658f1",
+      "job": "b94dfade63044c4e8d7a0dcb3787e2fc",
+      "sha256": "8c96d171dd28d7c82e26011aab3c550f729b7ceb6c854bbab7ca3a48a83af97e",
+      "bytes": 3200,
+      "download": "LOCAL_ARTIFACT/Random-H_D50_seed2026_unit.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "e8fc190d63424286b3b55c36479f81b2",
+      "job": "a5acad3046944b40a90c9d5ea6a25fd5",
+      "sha256": "39c2d7b9ff37c21a9f96e32f2dff3e8d691d21858ecaf291af0d938b044cf48f",
+      "bytes": 3128,
+      "download": "LOCAL_ARTIFACT/Random-H_D50_seed2026_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c4d1be41253a42bf8195c74f9defc759",
+      "job": "3ed0f33733454d75a8f7ce8547078f80",
+      "sha256": "12f3851ac54edb961ec0c4708f9787cdc33a4db530d11b92aa23de301e873225",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Random-H_D60_seed2026_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "f4a1d32d4e3345a6945c1a1010a7839a",
+      "job": "da37b5f19ea64f14bc1ce80f06971a44",
+      "sha256": "c2279e461389ee10d283c92bed1cda46fb3ae085caeed5b3ae4d591ff1840a9b",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-H_D60_seed2026_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "ffeb49b2b19843eba8c16edbe72f83e2",
+      "job": "d35fdd67ecca483eaf791de0d0d7c02b",
+      "sha256": "c2279e461389ee10d283c92bed1cda46fb3ae085caeed5b3ae4d591ff1840a9b",
+      "bytes": 1152,
+      "download": "LOCAL_ARTIFACT/Random-H_D70_seed2026_angles_deg.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "d2d3dc7ab4314a90bb93322232c9b37b",
+      "job": "34f4d46d12204a87bdeb59dc07d1c3a8",
+      "sha256": "177fd1d2b8ca3d9f8cfd381c2fdfae5c8af37ca399f14e141f6756c131b4b85c",
+      "bytes": 1664,
+      "download": "LOCAL_ARTIFACT/Random-Q_D50_seed2026_raw.npy",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    },
+    {
+      "catalog_id": "c5506f1caf2b4ce3bda8701c506f1721",
+      "job": "ab5266c293884a909d1e566ce59992d5",
+      "sha256": "915df0bb2b1ff1c1c735a26b682962dffc258766bf26492c7202aa79df71a75e",
+      "bytes": 3132,
+      "download": "LOCAL_ARTIFACT/Random-Q_D60_seed2026_metrics.json",
+      "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED"
+    }
+  ],
+  "all_response_paths_correlated_to_exact_source_request": true,
+  "browser_access_scope": "Project-specific download metadata only; read-only",
+  "seconds": 2.0929999999934807
+}

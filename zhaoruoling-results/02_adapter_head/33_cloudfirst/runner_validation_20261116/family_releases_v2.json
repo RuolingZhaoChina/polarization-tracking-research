@@ -1,0 +1,30 @@
+[
+  {
+    "family": "Pretrained",
+    "result": {
+      "already_released": true,
+      "content_read": false
+    }
+  },
+  {
+    "family": "Random_42",
+    "result": {
+      "already_released": true,
+      "content_read": false
+    }
+  },
+  {
+    "family": "Random_123",
+    "result": {
+      "already_released": true,
+      "content_read": false
+    }
+  },
+  {
+    "family": "Random_2026",
+    "result": {
+      "already_released": true,
+      "content_read": false
+    }
+  }
+]

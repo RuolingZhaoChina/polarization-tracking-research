@@ -1,0 +1,36 @@
+{
+    "recorded_at":  "2026-11-22T17:46:01.3012610+08:00",
+    "status":  "PAUSED_BEFORE_FIRST_DOWNLOAD_RAM_UNSTABLE",
+    "cloud_destination":  "/FiO-Polarization-Research/Experiment-33/features/Pretrained/",
+    "cloud_folder_displayed_count":  333,
+    "expected_files":  333,
+    "verified_files":  0,
+    "verified_bytes":  0,
+    "download_failures":  0,
+    "hash_mismatches":  null,
+    "missing_files":  null,
+    "RAM_samples_GiB":  [
+                            2.304,
+                            2.321,
+                            2.377,
+                            1.923,
+                            1.874
+                        ],
+    "current_available_RAM_GiB":  1.952,
+    "disks":  [
+                  {
+                      "DeviceID":  "C:",
+                      "FreeSpace":  114908315648
+                  },
+                  {
+                      "DeviceID":  "D:",
+                      "FreeSpace":  295973576704
+                  }
+              ],
+    "temporary_download_folder":  "LOCAL_ARTIFACT/baidu-verify-onefile-20261122",
+    "temporary_download_files":  0,
+    "original_cache_unchanged":  true,
+    "training_remains_paused":  true,
+    "deletions_performed":  0,
+    "note":  "The initial 2 GiB preflight passed, but available RAM dropped below 2 GiB before transfer submission. No download was submitted; native destination dialog canceled."
+}

@@ -1,0 +1,212 @@
+{
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "source_registration_sha256": "277adde5805f48b98741af1aea69e40ca079298f9c0ade4e4c0da131177f8f27",
+  "recordings": [
+    {
+      "r": 0,
+      "file_key": "+1nm",
+      "recording": "100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat",
+      "source_sha256": "b0b8c43819c1c5a7e2727a7c5ba41451743bf123f1f3d34e179f0eeb6470be05",
+      "N": 100000,
+      "limit_exclusive": 80000,
+      "global_base": 0,
+      "offset_nm": 1.0,
+      "delta": 0.07142857142857142,
+      "excluded_count": 0,
+      "label_storage_note": "MAT variables deserialized; only rows below floor(.8*N) processed"
+    },
+    {
+      "r": 1,
+      "file_key": "-5nm",
+      "recording": "400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat",
+      "source_sha256": "5e8b0b680b896b853519f64b5bb4495af1fc30a6daf1766b333800b154785ed2",
+      "N": 400000,
+      "limit_exclusive": 320000,
+      "global_base": 80000,
+      "offset_nm": -5.0,
+      "delta": -0.35714285714285715,
+      "excluded_count": 0,
+      "label_storage_note": "MAT variables deserialized; only rows below floor(.8*N) processed"
+    },
+    {
+      "r": 2,
+      "file_key": "+5nm",
+      "recording": "400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat",
+      "source_sha256": "9929b45ccbba99f5d9fda4014134c34ead14deccc409c23f11cc82378b71576b",
+      "N": 400000,
+      "limit_exclusive": 320000,
+      "global_base": 400000,
+      "offset_nm": 5.0,
+      "delta": 0.35714285714285715,
+      "excluded_count": 0,
+      "label_storage_note": "MAT variables deserialized; only rows below floor(.8*N) processed"
+    },
+    {
+      "r": 3,
+      "file_key": "+10nm",
+      "recording": "400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat",
+      "source_sha256": "f6d4098101884dd165ad16181714937f1dc08c8980e4744b0d6e66f28cf31771",
+      "N": 400000,
+      "limit_exclusive": 320000,
+      "global_base": 720000,
+      "offset_nm": 10.0,
+      "delta": 0.7142857142857143,
+      "excluded_count": 0,
+      "label_storage_note": "MAT variables deserialized; only rows below floor(.8*N) processed"
+    },
+    {
+      "r": 4,
+      "file_key": "+14nm",
+      "recording": "400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat",
+      "source_sha256": "d416a492485cb66adc8f2bf90d1cfd0996e08eb759b120340fb7cef4beaffa39",
+      "N": 400000,
+      "limit_exclusive": 320000,
+      "global_base": 1040000,
+      "offset_nm": 14.0,
+      "delta": 1.0,
+      "excluded_count": 0,
+      "label_storage_note": "MAT variables deserialized; only rows below floor(.8*N) processed"
+    }
+  ],
+  "counts": {
+    "D50": {
+      "fit": {
+        "total": 679680,
+        "per_recording": [
+          39936,
+          159936,
+          159936,
+          159936,
+          159936
+        ]
+      },
+      "dev": {
+        "total": 170000,
+        "per_recording": [
+          10000,
+          40000,
+          40000,
+          40000,
+          40000
+        ]
+      },
+      "eval": {
+        "total": 170000,
+        "per_recording": [
+          10000,
+          40000,
+          40000,
+          40000,
+          40000
+        ]
+      }
+    },
+    "D60": {
+      "fit": {
+        "total": 815680,
+        "per_recording": [
+          47936,
+          191936,
+          191936,
+          191936,
+          191936
+        ]
+      },
+      "dev": {
+        "total": 204000,
+        "per_recording": [
+          12000,
+          48000,
+          48000,
+          48000,
+          48000
+        ]
+      },
+      "eval": {
+        "total": 170000,
+        "per_recording": [
+          10000,
+          40000,
+          40000,
+          40000,
+          40000
+        ]
+      }
+    },
+    "D70": {
+      "fit": {
+        "total": 951680,
+        "per_recording": [
+          55936,
+          223936,
+          223936,
+          223936,
+          223936
+        ]
+      },
+      "dev": {
+        "total": 238000,
+        "per_recording": [
+          14000,
+          56000,
+          56000,
+          56000,
+          56000
+        ]
+      },
+      "eval": {
+        "total": 170000,
+        "per_recording": [
+          10000,
+          40000,
+          40000,
+          40000,
+          40000
+        ]
+      }
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "deployments": [
+    "D50",
+    "D60",
+    "D70"
+  ],
+  "arms": [
+    "Raw",
+    "Random-H",
+    "Random-Q",
+    "Pretrained-H",
+    "Pretrained-Q"
+  ],
+  "LRs": [
+    0.001,
+    0.003
+  ],
+  "updates_per_candidate": 5000,
+  "batch_size": 128,
+  "all_valid_origins": true,
+  "subsampling": false,
+  "cache_origin_counts": {
+    "Pretrained": 1358212,
+    "Random_42": 1276700,
+    "Random_123": 1276411,
+    "Random_2026": 1276081
+  },
+  "cache_note": "All dev/eval plus actual registered sampled fit origins; unused fit rows remain fully eligible for the frozen sampler",
+  "resource_projection": {
+    "feature_float32_bytes": 95614230528,
+    "development_prediction_bytes": 11016000000,
+    "checkpoint_allowance_bytes": 1863234000,
+    "other_allowance_bytes": 2000000000,
+    "projected_new_bytes": 110493464528,
+    "free_bytes_before_execution": 111054843904,
+    "remaining_after_projection_bytes": 561379376
+  },
+  "preparation_seconds": 74.21150470001157,
+  "training_started": false
+}

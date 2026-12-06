@@ -1,0 +1,31 @@
+{
+  "artifact_root": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33",
+  "all_five_in_sync": true,
+  "independent_web_downloads_verified": true,
+  "hydration_and_cache_release_passed": true,
+  "created_files_removed": true,
+  "status": "storage_canary_passed",
+  "manifest_hashes_verified": true,
+  "manifest_count": 73,
+  "cloud_remaining_bytes_verified": true,
+  "cloud_remaining_bytes": 990000000000,
+  "cloud_remaining_bytes_is_conservative_lower_bound": true,
+  "cloud_remaining_bytes_is_exact_API_measurement": false,
+  "cloud_quota_evidence": "cloud_quota_retry_evidence.json",
+  "cloud_total_displayed": "1 TB",
+  "cloud_used_displayed": "<0.1 GB",
+  "free_space_bytes": {
+    "LOCAL_ARTIFACT/": 105442115584,
+    "LOCAL_ARTIFACT/": 110983921664
+  },
+  "both_drives_above_10GB": true,
+  "guard_tests_passed": 26,
+  "training_started": false,
+  "canary_ledger": "canary_f8be576dee32.json",
+  "temporary_canaries_remaining": 0,
+  "authenticated_web_verification_method": "Existing signed-in Edge tab through Windows UI Automation",
+  "web_cleanup_verified": true,
+  "storage_ready": true,
+  "benchmark_started": false,
+  "note": "Storage ready only. Current user instruction still prohibits benchmark execution."
+}

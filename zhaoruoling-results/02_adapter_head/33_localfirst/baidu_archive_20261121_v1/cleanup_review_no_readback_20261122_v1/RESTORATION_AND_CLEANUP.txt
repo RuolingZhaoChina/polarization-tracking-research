@@ -1,0 +1,48 @@
+Experiment 33: uploaded archive and proposed cleanup — 2026-11-22
+
+CURRENT STATUS
+UPLOADED_NOT_INDEPENDENTLY_HASH_VERIFIED.
+The download/readback verification workflow is stopped by user instruction.
+No cache deletion is authorized yet. No training may resume as part of this cleanup.
+Earlier UPLOAD_PLAN.json and one-file verification reports are historical; ARCHIVE_STATUS.json in this directory is the current status record.
+
+CLOUD ARCHIVE
+Official Baidu Netdisk account display name: see ACCOUNT_QUOTA_CONFIRMED_v2.json in the parent directory.
+Cloud destination: /FiO-Polarization-Research/Experiment-33/features/Pretrained/
+Client displays 333 cloud items, Pretrained upload completed, 0 active uploads and 0 active downloads.
+No failed-upload entries are visible. A separate skipped-file count is not exposed.
+333 displayed items are consistent with 332 shards plus index.json. Not every name or exact remote byte count was independently enumerated.
+Rounded visible cloud size samples match local inventory: ordinary shards 72.00 MB, final shard 42.82 MB, index.json 136.37 KB.
+No independent cloud hash verification has passed. Missing/corrupt objects remain a possible restoration failure.
+The client shows two completed shard download records from the earlier attempt. They are outside this deletion plan; preserve them. Earlier zero-download statements were inaccurate.
+
+PRESERVED RESTORATION MATERIAL (OUTSIDE CACHE)
+SHA256_MANIFEST.csv: 333 exact filenames, byte sizes, SHA-256 hashes.
+Manifest SHA-256: abb61b44912e38160190f0c46021aac8cc75f5eb4657ea9171f693e53b49ebd3
+RESTORATION_INDEX.json: byte-identical copy of the original index.json, verified against the manifest.
+Verify-Restoration.ps1: offline, read-only verifier for a future restored cache. It downloads and deletes nothing.
+PROPOSED_DELETION_FILES.csv: exact approved-scope inventory; currently only proposed.
+ARCHIVE_STATUS.json and PNG evidence record checks and limitations.
+Retain this entire review directory and the parent audit directory.
+
+FUTURE RESTORATION (ONLY WHEN NEEDED; DO NOT RUN NOW)
+1. Keep training stopped. Open the official signed Baidu desktop client and use the confirmed account.
+2. Check cloud destination and sufficient local space: at least 25,034,745,725 bytes for restored files, plus 10 GB free reserve on the destination drive; keep C: above 10 GB free too. Ensure adequate RAM.
+3. Download the contents of the cloud Pretrained folder into a NEW, empty local staging folder via the official client. Do not download into an existing cache or overwrite existing results. Confirm client completion and no active/failed transfers.
+4. Ensure staging contains exactly shard_00000.npy through shard_00331.npy and index.json directly under its root. Avoid an accidental nested Pretrained/Pretrained folder.
+5. Open Windows PowerShell in THIS review directory. Run:
+   .\Verify-Restoration.ps1 -CachePath 'LOCAL_ARTIFACT/restored-Pretrained' -ReportPath '.\RESTORATION_VALIDATION.json'
+   Replace the staging path with the actual restored path. Use a new report filename for each attempt. The script uses built-in PowerShell; no Python or packages are required.
+6. Require passed=true, verified_files=333, verified_bytes=25034745725, zero failures and zero unexpected entries. If any check fails, preserve files, keep training paused and report the problem. Do not regenerate features or alter the registered protocol as an automatic fallback.
+7. Only after a successful restoration check, separately authorize placement into the configured cache location or an approved cache-path configuration. Do not modify Protocol v3 or frozen manifests. A cache restoration does not authorize training restart.
+Original cache location:
+LOCAL_ARTIFACT/Pretrained
+
+PROPOSED DELETION (NOT EXECUTED; FINAL USER APPROVAL REQUIRED)
+Target only the original cache directory printed above.
+Exact scope: 332 .npy shards plus index.json listed in PROPOSED_DELETION_FILES.csv; 333 files, 25,034,745,725 logical bytes (25.034746 decimal GB; approximately 25.036 GB allocated as previously measured).
+Before deletion: confirm explicit user approval acknowledges the archive has NOT been independently hash-verified; confirm training is paused and no process holds the cache open; resolve the absolute target; reject reparse points; recheck exact filenames, sizes and hashes against the preserved manifest; stop on any unexpected entry or mismatch.
+Delete only the individually listed local files using literal paths, then remove only the empty Pretrained directory. Do not recursively delete a parent directory. Record deletion results and actual free-space change outside the cache.
+Never delete feature-cache siblings, other feature families, checkpoints, predictions, results, selections, logs, source code, Protocol v3, 73 frozen manifests, the 508 preserved original artifacts, recovery checkpoints, Baidu cloud objects or the archive audit directory.
+The two earlier downloaded shard copies and the empty verification directory are not included.
+After deletion the remaining benchmark cannot use this cache until restored and validated. No training restart is authorized.

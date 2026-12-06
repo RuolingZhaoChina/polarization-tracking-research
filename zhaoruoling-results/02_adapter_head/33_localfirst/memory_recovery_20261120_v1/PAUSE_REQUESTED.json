@@ -1,0 +1,28 @@
+{
+  "time": 1795168430.3297818,
+  "cooperative_pause_requested": true,
+  "marker": "LOCAL_ARTIFACT/PAUSE_REQUESTED",
+  "checkpoint": {
+    "id": "4bcf5cef3f4645d283edf248751901fe",
+    "category": "checkpoints",
+    "relative": "Pretrained-H_D70_seed123_lr0.003/step4000.pt",
+    "path": "LOCAL_ARTIFACT/step4000.pt",
+    "temp": "LOCAL_ARTIFACT/.step4000.pt.4bcf5cef3f4645d283edf248751901fe.partial",
+    "bytes": 394696,
+    "sha": "5bcde9ece8d07314ebe604bf27f97f13c8ead587fa6ae3ada33ee03dc82af026",
+    "state": "queued",
+    "replica": null,
+    "proof": null,
+    "error": null
+  },
+  "checkpoint_sha256_matches": true,
+  "native_save_reload_validation_passed": true,
+  "forced_process_signal": false,
+  "memory_at_request": {
+    "total": 16873545728,
+    "available": 470659072,
+    "percent": 97.2,
+    "used": 16402886656,
+    "free": 470659072
+  }
+}

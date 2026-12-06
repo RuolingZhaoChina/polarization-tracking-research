@@ -1,0 +1,73 @@
+{
+  "status": "PROPOSAL_NOT_AUTHORIZED_TO_EXECUTE",
+  "original_completed_candidates": 33,
+  "original_selected_groups": 16,
+  "primary": {
+    "deployment": "D50",
+    "seed": 42,
+    "updates_per_LR": 1000,
+    "learning_rates": [
+      0.001,
+      0.003
+    ],
+    "dev_per_recording": 1000,
+    "eval_per_recording": 1000,
+    "fit_contexts": 113516,
+    "total_random_contexts": 123516,
+    "random_HQ_float32_bytes": 2276646912,
+    "new_head_candidates": 6,
+    "new_head_updates": 6000,
+    "initial_head_and_sampler_seeds_unchanged": true
+  },
+  "new_candidates": [
+    {
+      "arm": "Random-H",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.001,
+      "updates": 1000
+    },
+    {
+      "arm": "Random-H",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.003,
+      "updates": 1000
+    },
+    {
+      "arm": "Random-Q",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.001,
+      "updates": 1000
+    },
+    {
+      "arm": "Random-Q",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.003,
+      "updates": 1000
+    },
+    {
+      "arm": "Pretrained-Q",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.001,
+      "updates": 1000
+    },
+    {
+      "arm": "Pretrained-Q",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.003,
+      "updates": 1000
+    }
+  ],
+  "original_pending_candidate": "Pretrained-H_D70_seed123_lr0.003 update4000; do not resume",
+  "full_pretrained_extraction_seconds": 24981.580812700005,
+  "full_pretrained_contexts": 1358212,
+  "smoke_random_extraction_seconds": 105.97,
+  "smoke_random_contexts": 1920,
+  "estimated_random_extraction_hours_from_full_pretrained_rate": 0.6310635141522364,
+  "estimated_random_extraction_hours_from_random_smoke_rate": 1.8936618229166666
+}

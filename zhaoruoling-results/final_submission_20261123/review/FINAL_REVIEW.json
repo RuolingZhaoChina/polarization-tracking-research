@@ -1,0 +1,146 @@
+{
+  "passed": true,
+  "numerical_claims_checked": 33,
+  "source_tables": 41,
+  "source_figure_sets": 13,
+  "presentation_charts": 2,
+  "images_verified": [
+    {
+      "file": "appendix\\analysis_only\\figures\\01_refresh_pooled.png",
+      "width": 1710,
+      "height": 684
+    },
+    {
+      "file": "appendix\\analysis_only\\figures\\02_refresh_by_recording.png",
+      "width": 1800,
+      "height": 720
+    },
+    {
+      "file": "appendix\\analysis_only\\figures\\03_calibration_diagnostics.png",
+      "width": 1800,
+      "height": 720
+    },
+    {
+      "file": "appendix\\analysis_only\\figures\\04_rolling_temporal_blocks.png",
+      "width": 1440,
+      "height": 1260
+    },
+    {
+      "file": "appendix\\analysis_only\\figures\\05_selected_development_comparison.png",
+      "width": 1980,
+      "height": 792
+    },
+    {
+      "file": "appendix\\analysis_only\\figures\\06_recording_matched_gaps.png",
+      "width": 1530,
+      "height": 810
+    },
+    {
+      "file": "appendix\\analysis_only\\figures\\07_saved_error_distributions.png",
+      "width": 1980,
+      "height": 648
+    },
+    {
+      "file": "appendix\\analysis_only\\figures\\08_rolling_failure_rates.png",
+      "width": 1530,
+      "height": 720
+    },
+    {
+      "file": "appendix\\experiment34\\figures\\01_saved_learning_curves.png",
+      "width": 1870,
+      "height": 646
+    },
+    {
+      "file": "appendix\\experiment34\\figures\\02_norm_and_direction.png",
+      "width": 1700,
+      "height": 680
+    },
+    {
+      "file": "appendix\\experiment34\\figures\\03_lag_sensitivity.png",
+      "width": 1870,
+      "height": 629
+    },
+    {
+      "file": "appendix\\experiment34\\figures\\04_axis_permutations.png",
+      "width": 1870,
+      "height": 646
+    },
+    {
+      "file": "appendix\\experiment34\\figures\\05_coordinate_loss_decomposition.png",
+      "width": 1700,
+      "height": 680
+    },
+    {
+      "file": "assets\\development_presentation.png",
+      "width": 1768,
+      "height": 612
+    },
+    {
+      "file": "assets\\refresh_presentation.png",
+      "width": 1870,
+      "height": 595
+    }
+  ],
+  "pdf_files": [
+    {
+      "file": "01_Research_Report.pdf",
+      "pages": 10,
+      "extracted_characters": 19542
+    },
+    {
+      "file": "02_Professor_Presentation.pdf",
+      "pages": 8,
+      "extracted_characters": 3813
+    },
+    {
+      "file": "03_Executive_Summary.pdf",
+      "pages": 1,
+      "extracted_characters": 2779
+    },
+    {
+      "file": "04_Five_Minute_Speaking_Script.pdf",
+      "pages": 2,
+      "extracted_characters": 4826
+    },
+    {
+      "file": "05_Results_Appendix_Guide.pdf",
+      "pages": 9,
+      "extracted_characters": 6997
+    }
+  ],
+  "text_outside_pdf_bounds": [],
+  "powerpoint_text_overflows": [],
+  "source_snapshot_files_rehashed": 752,
+  "original_files_changed": [],
+  "git_index_unchanged": true,
+  "git_status_unchanged": true,
+  "no_raw_data_or_checkpoint_payloads_bundled": true,
+  "script_notes_match": true,
+  "speaking_pacing": {
+    "author": "Ruoling Zhao (\u8d75\u82e5\u4f36)",
+    "date": "23 November 2026",
+    "spoken_word_count": 581,
+    "estimated_words_per_minute": 116.2,
+    "slides": 8,
+    "versions": {
+      "python_docx": "1.2.0",
+      "python_pptx": "1.0.2",
+      "matplotlib": "3.11.2",
+      "numpy": "1.26.4"
+    },
+    "models_loaded": false,
+    "training_updates": 0
+  },
+  "training_updates": 0,
+  "new_model_predictions": 0,
+  "features_extracted": 0,
+  "native_office_rendering_completed": false,
+  "pdf_companions_independently_rendered": true,
+  "visual_review": {
+    "slides": 8,
+    "report_pages": 10,
+    "appendix_pages": 9,
+    "method": "Rasterized PDF contact sheets inspected; no clipping or unreadable figure detected.",
+    "limitation": "Independent PDF render, not a native Office preview."
+  }
+}

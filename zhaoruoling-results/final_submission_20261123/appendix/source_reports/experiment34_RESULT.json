@@ -1,0 +1,69 @@
+{
+  "status": "EXPERIMENT34_ANALYSIS_ONLY_COMPLETE",
+  "matched_pairs": 7,
+  "saved_selection_records_reconstructed": 1400,
+  "checkpoints_inspected_without_torch": 14,
+  "new_model_predictions": 0,
+  "training_updates": 0,
+  "features_extracted": 0,
+  "original_files_modified": 0,
+  "analysis_seconds": 89.28380600002129,
+  "peak_working_set_bytes": 116224000,
+  "input_files_verified": 1585,
+  "verdicts": [
+    {
+      "potential_issue": "Representation H/Q slot and origin indexing",
+      "verdict": "PARTIALLY VERIFIED",
+      "evidence": "Code maps encoder token3 to H cache slot0, token5 to Q slot1; metadata agrees; every dev origin maps uniquely and synthetic boundary/reordering sentinels pass. Historical validation records pass.",
+      "limitations": "No full-cache semantic parity or fresh native extraction was performed; a latent semantic cache bug cannot be ruled out solely from metadata."
+    },
+    {
+      "potential_issue": "Checkpoint/LR selection and unequal search budgets",
+      "verdict": "PASS",
+      "evidence": "Rebuilt all14 selections from 1,400 saved score records; each group/arm has both LRs and50 checkpoints. Exact selected LR/update and ranking agree.",
+      "limitations": "Development scores remain selection-biased; passed selection logic does not produce held-out evidence."
+    },
+    {
+      "potential_issue": "Wrong checkpoint, architecture or optimizer state",
+      "verdict": "PASS",
+      "evidence": "All14 checkpoint descriptors match arm/deployment/seed/update and sampler hash; exact31,171/31,075 parameter counts, finite weights/moments, registered AdamW settings and optimizer step counts. No model was instantiated.",
+      "limitations": "No fresh checkpoint-to-prediction forward parity is permitted; prior reload-parity records are historical evidence."
+    },
+    {
+      "potential_issue": "Wrong development subset, duplicate rows, recording mixing or fit/dev boundary",
+      "verdict": "PASS",
+      "evidence": "All three deployment ID/target lists match ordered label rows and integer boundaries; target histories end at j\u22121 without crossing recording starts. Every stored minibatch target is in the fitting manifest.",
+      "limitations": "Original MAT-to-label correspondence is supported by pinned preparation code/hash provenance, not freshly reloaded raw recordings."
+    },
+    {
+      "potential_issue": "Degrees/radians, angular formula, clipping or pooled/macro aggregation",
+      "verdict": "PASS",
+      "evidence": "Original selected mean/P95 reproduced to 1.07e-14 degrees, known-angle tests included, macro and pooled kept distinct.",
+      "limitations": "Development selection optimism remains; this is not deployment evaluation."
+    },
+    {
+      "potential_issue": "Prediction normalization or near-zero/nonfinite outputs",
+      "verdict": "PASS",
+      "evidence": "No invalid vectors; positive-scaling invariance max difference 4.57e-12 degrees. Renormalizing stored labels changes individual angles by at most 0.00616755 degrees.",
+      "limitations": "Small target float32 norm rounding exists; report its measured effect rather than replacing original scores."
+    },
+    {
+      "potential_issue": "One-step/patch-size temporal shift",
+      "verdict": "DIAGNOSTIC",
+      "evidence": "Using common interior rows, H maximum improvement across tested shifts \u00b11/2/16/64/128 is 0.0769 degrees. Exact subset/history bookkeeping passes.",
+      "limitations": "Post-hoc lag scans cannot prove acquisition-time alignment; autocorrelated labels can improve under arbitrary shifts. No correction is applied."
+    },
+    {
+      "potential_issue": "Simple output channel permutation",
+      "verdict": "DIAGNOSTIC",
+      "evidence": "H maximum post-hoc improvement across all6 output-axis permutations is 0.0000 degrees; see per-group CSV. Stored labels, outputs and head metadata use S1,S2,S3 order.",
+      "limitations": "Permutation sensitivity is not proof of an axis bug; flexible post-hoc remapping is outcome-dependent and not a new scientific result."
+    },
+    {
+      "potential_issue": "Optimization underfitting, representation information loss or inductive mismatch",
+      "verdict": "UNRESOLVED MECHANISM",
+      "evidence": "Saved training/development MSE and directional/radial decompositions describe error but cannot isolate the mechanism.",
+      "limitations": "No random-backbone controls or Q runs, no new predictions and no retraining are available; avoid attributing the gap causally to pretraining."
+    }
+  ]
+}

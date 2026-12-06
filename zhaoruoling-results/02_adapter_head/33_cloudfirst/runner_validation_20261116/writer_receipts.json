@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "actual_writer": "local_store.LocalStore methods through RunnerStore bindings",
+  "records": [
+    {
+      "family": "Pretrained",
+      "role": "feature",
+      "path": "LOCAL_ARTIFACT/shard_00000.npy",
+      "bytes": 75497600,
+      "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "job": "2a453a34955347728e5bd4677ee7dde5",
+      "remote_upload_verified": false,
+      "catalog_id": "ffe567246602457d8c09ac1725bba0f8"
+    },
+    {
+      "family": "Random_42",
+      "role": "feature",
+      "path": "LOCAL_ARTIFACT/shard_00000.npy",
+      "bytes": 75497600,
+      "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "job": "14052e088c2948f7a3c0f8ff804734d1",
+      "remote_upload_verified": false,
+      "catalog_id": "e6c20afd382a4a26a413e78fdde815e6"
+    },
+    {
+      "family": "Random_123",
+      "role": "feature",
+      "path": "LOCAL_ARTIFACT/shard_00000.npy",
+      "bytes": 75497600,
+      "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "job": "357bab0e6ddb45268ca00c3fc29340b8",
+      "remote_upload_verified": false,
+      "catalog_id": "f65d1c6b37d44931a832c5410a91e2b9"
+    },
+    {
+      "family": "Random_2026",
+      "role": "feature",
+      "path": "LOCAL_ARTIFACT/shard_00000.npy",
+      "bytes": 75497600,
+      "sha256": "95186aaa0cb08188d26aca2554ec561f36f9de54f0eaba1ae58e9746dd98bfd4",
+      "job": "4093120100c44fa5ab47b195567f2a56",
+      "remote_upload_verified": false,
+      "catalog_id": "b0327b6132e447fabb1eb3e6945d14e3"
+    },
+    {
+      "role": "protected-checkpoint",
+      "path": "LOCAL_ARTIFACT/protected_step3900.pt",
+      "bytes": 381454,
+      "sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+      "job": "69e8cc90e6b04760ad543e361d21cf11",
+      "remote_upload_verified": false,
+      "catalog_id": "fd0fcb4144d44ed091183f75b035f584"
+    },
+    {
+      "role": "prediction",
+      "path": "LOCAL_ARTIFACT/synthetic_predictions.npy",
+      "bytes": 1664,
+      "sha256": "274780c2a7fa7017c67e1dc5891894af3bb62929a60e90546fa7a527fbe81326",
+      "job": "2e98ed23f1314966a0566c54e13119d1",
+      "remote_upload_verified": false,
+      "catalog_id": "20305273261d4eaebd263c5e169719df"
+    },
+    {
+      "role": "log",
+      "path": "LOCAL_ARTIFACT/synthetic_updates.csv",
+      "bytes": 26,
+      "sha256": "48c5217bd95e07dbef4eaa6fed97595c42074a07e3df3cc93896178b3f5fbfb4",
+      "job": "57019f23d56e40e68c330a25d9272334",
+      "remote_upload_verified": false,
+      "catalog_id": "ca8c24dc313b44bcbbcfffbb6366fd2d"
+    },
+    {
+      "role": "metadata",
+      "path": "LOCAL_ARTIFACT/synthetic_validation.json",
+      "bytes": 145,
+      "sha256": "a8052a8f2e9eeaea2d79683500ccfbe30b000d064f21dd40627ef879fae08112",
+      "job": "a011c230bab44e8ba64b0756a902862d",
+      "remote_upload_verified": false,
+      "catalog_id": "9614c38ed9a6476ebf5713b1c0a71c56"
+    }
+  ],
+  "producer_pid": 55256,
+  "backups_were_queued_without_cloud_wait": true,
+  "training_updates": 0
+}

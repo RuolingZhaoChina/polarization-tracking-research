@@ -1,0 +1,66 @@
+{
+  "source_revision": "80f62c71e87fe4506fb08647ac814a82725ba45d",
+  "source_version": "2.3.1",
+  "installed_source_hashes": {
+    "chronos2/model.py": {
+      "source": "13ed6b3e1010e1b60fad45cd078da5ff1cda23cdfcaf9055a996276219d9e3c1",
+      "installed": "13ed6b3e1010e1b60fad45cd078da5ff1cda23cdfcaf9055a996276219d9e3c1"
+    },
+    "chronos2/pipeline.py": {
+      "source": "9fad1e4fb7251471463a40408a32d25d31b23b7afb88069911f095071b9b0599",
+      "installed": "9fad1e4fb7251471463a40408a32d25d31b23b7afb88069911f095071b9b0599"
+    },
+    "chronos2/dataset.py": {
+      "source": "90b34b05af99069972a33aa780019ab2fca7514e907b68921a2d5c9205584e0a",
+      "installed": "90b34b05af99069972a33aa780019ab2fca7514e907b68921a2d5c9205584e0a"
+    },
+    "chronos2/config.py": {
+      "source": "d4ffa61c796ee87b340540e7f8131008aedcf7b1c580321053dec51d609d3101",
+      "installed": "d4ffa61c796ee87b340540e7f8131008aedcf7b1c580321053dec51d609d3101"
+    },
+    "chronos2/layers.py": {
+      "source": "73493f306ecfaa21fa57636ff46321ccb5d50ded02a382598cf759dbfc9dd60f",
+      "installed": "73493f306ecfaa21fa57636ff46321ccb5d50ded02a382598cf759dbfc9dd60f"
+    }
+  },
+  "checkpoint_repo": "amazon/chronos-2",
+  "checkpoint_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "checkpoint_files_sha256": {
+    "config.json": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "model.safetensors": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+  },
+  "parameter_sha256": "a862ae6ef5cc2fe4c31f8e1d4ab7b293a72895bc2c68f1676d7d476f6c278b33",
+  "registration_file": "evanliang-results/configs/frozen_chronos_vs_drift_v1.json",
+  "registration_sha256": "277adde5805f48b98741af1aea69e40ca079298f9c0ade4e4c0da131177f8f27",
+  "recording": "data/100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat",
+  "recording_sha256": "b0b8c43819c1c5a7e2727a7c5ba41451743bf123f1f3d34e179f0eeb6470be05",
+  "variables_read": [
+    "s1_txp",
+    "s2_txp",
+    "s3_txp"
+  ],
+  "prefix_rows": 2048,
+  "origins_zero_based": [
+    1023,
+    1087,
+    2047
+  ],
+  "context_length": 64,
+  "delta_lambda_nm_metadata": 1,
+  "PAX_read": false,
+  "training": false,
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_threads": 4,
+  "torch_version": "2.4.1+cpu",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "git_head": "0765d25fdcee7e9f78e7a7382cecdcf62df2b938",
+  "script_sha256": "7964fd99406a90004680d2e5578e722d14362387625b06bc32ecca580f3a540e",
+  "tolerances": {
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  "window_normalization": "unit Stokes per historical row; native per-channel instance normalization internally"
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-14 Asia/Shanghai",
+  "status": "assessment_only_restart_blocked",
+  "training_started": false,
+  "original_artifacts_verified": 508,
+  "original_source_hashes_unchanged": true,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "prior_resume_equivalence_passed": true,
+  "historical_independent_cloud_archive_sha256_verified": true,
+  "current_new_backup_remote_sha256_verified": false,
+  "current_free_bytes": {
+    "LOCAL_ARTIFACT/": 100054048768,
+    "LOCAL_ARTIFACT/": 118750527488
+  },
+  "single_D_full_retention": {
+    "estimated_artifacts_bytes": 110493464528,
+    "remaining_bytes": 8257062960,
+    "required_minimum_free_bytes": 10000000000,
+    "passed": false
+  },
+  "proposed_split_drive": {
+    "D_features_bytes": 95614230528,
+    "D_other_allowance": 2000000000,
+    "D_original_copy_allowance": 483266511,
+    "D_scratch_reserve": 8000000000,
+    "D_projected_free": 12653030449,
+    "C_predictions_bytes": 11016000000,
+    "C_checkpoints_bytes": 1863234000,
+    "C_other_allowance": 2000000000,
+    "C_backup_replica_cap": 8000000000,
+    "C_projected_free": 77174814768,
+    "projection_passed": true,
+    "implemented": false,
+    "execution_validated": false
+  },
+  "preserved_resume": {
+    "candidate": "Raw_D50_seed123_lr0.001",
+    "checkpoint_update": 3900,
+    "next_update": 3901,
+    "completed_candidates_preserved": 2,
+    "unfinished_candidates": 88,
+    "remaining_optimizer_updates_from_checkpoint": 436100
+  },
+  "automatic_approval_rejection": "Proposed zero-local-data readback rejected because eviction preceded SHA-256 verification of cloud bytes. No command executed; no copies evicted. Use independent authenticated download instead.",
+  "restart_blockers": [
+    "Full-retention D-only placement leaves less than 10 GB",
+    "Split-drive local store and separate asynchronous backup/recovery have not been implemented and tested",
+    "A new independent remote readback must pass before restart"
+  ],
+  "scientific_conclusions": null
+}

@@ -1,0 +1,9 @@
+{
+  "job": "6b09c33cfc1643029d21b95e09e89031",
+  "relative": "Raw_D50_seed2026_lr0.001/step2300.pt",
+  "url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+  "requested": 1794993970.9178534,
+  "expected_bytes": 395912,
+  "expected_sha256": "3f462affad36541b4a21af866149c514dc62032526e17dfbca48594bc4d3ae0f",
+  "attempt": 1
+}

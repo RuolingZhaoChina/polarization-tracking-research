@@ -1,0 +1,62 @@
+[
+  {
+    "check": "protocol_unchanged",
+    "passed": true
+  },
+  {
+    "check": "prepared_D50_dev_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D50_eval_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D50_fit_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D60_dev_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D60_eval_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D60_fit_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D70_dev_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D70_eval_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D70_fit_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_txp_unit.npy",
+    "passed": true
+  },
+  {
+    "check": "pinned_torch",
+    "passed": true
+  },
+  {
+    "check": "source_revision",
+    "passed": true
+  },
+  {
+    "check": "backbone_config.json",
+    "passed": true
+  },
+  {
+    "check": "backbone_model.safetensors",
+    "passed": true
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "verified_objects": 4,
+  "feature_shards": 3,
+  "feature_bytes": 226492800,
+  "protected_checkpoint_verified": true,
+  "objects": [
+    {
+      "id": "0e4a5d506e5d44249705e44133c5726d",
+      "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "bytes": 75497600,
+      "proof": {
+        "bytes": 75497600,
+        "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+        "download": "LOCAL_ARTIFACT/synthetic_00.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114.zip",
+          "archive_sha256": "02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d",
+          "acquired_at": 1794751988.9821782,
+          "archive_member": "cloudfirst-validation-20261114/0e4a5d506e5d44249705e44133c5726d/synthetic_00.npy"
+        },
+        "verified_at": 1794751989.707232,
+        "independent_cloud": true
+      }
+    },
+    {
+      "id": "920782a6dfb24ee6a7ca35ae31f5bfc6",
+      "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "bytes": 75497600,
+      "proof": {
+        "bytes": 75497600,
+        "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+        "download": "LOCAL_ARTIFACT/synthetic_01.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114.zip",
+          "archive_sha256": "02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d",
+          "acquired_at": 1794751988.9821782,
+          "archive_member": "cloudfirst-validation-20261114/920782a6dfb24ee6a7ca35ae31f5bfc6/synthetic_01.npy"
+        },
+        "verified_at": 1794751990.445242,
+        "independent_cloud": true
+      }
+    },
+    {
+      "id": "9f5989253e6f41de8c18a018dbf06354",
+      "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "bytes": 75497600,
+      "proof": {
+        "bytes": 75497600,
+        "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+        "download": "LOCAL_ARTIFACT/synthetic_02.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114.zip",
+          "archive_sha256": "02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d",
+          "acquired_at": 1794751988.9821782,
+          "archive_member": "cloudfirst-validation-20261114/9f5989253e6f41de8c18a018dbf06354/synthetic_02.npy"
+        },
+        "verified_at": 1794751991.1900346,
+        "independent_cloud": true
+      }
+    },
+    {
+      "id": "07ebacde67b445b78db92e974fe9678a",
+      "sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+      "bytes": 381454,
+      "proof": {
+        "bytes": 381454,
+        "sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+        "download": "LOCAL_ARTIFACT/protected_step3900.pt",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114.zip",
+          "archive_sha256": "02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d",
+          "acquired_at": 1794751988.9821782,
+          "archive_member": "cloudfirst-validation-20261114/07ebacde67b445b78db92e974fe9678a/protected_step3900.pt"
+        },
+        "verified_at": 1794751991.2583413,
+        "independent_cloud": true
+      }
+    }
+  ],
+  "archive": {
+    "method": "authenticated-onedrive-web-download",
+    "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+    "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114.zip",
+    "archive_sha256": "02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d",
+    "acquired_at": 1794751988.9821782
+  },
+  "evictions_performed": 0,
+  "all_sources_and_replicas_retained": true
+}

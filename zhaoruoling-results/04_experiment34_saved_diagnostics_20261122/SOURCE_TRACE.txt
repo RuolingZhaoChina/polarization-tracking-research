@@ -1,0 +1,20 @@
+zhaoruoling-results\02_adapter_head\33_full_benchmark\prepare.py:80: gid=j+rec['global_base']; ids.append(gid); ys.append(ylist[r][j]); group_lengths.append(len(j))
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:38: return [{'arm':a,'deployment':d,'seed':seed,'lr':lr,'updates':5000} for arms,seeds in families for a in arms for d in DEPS for seed in seeds for lr in LRS]
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:78: return np.array(self.txp[ids[:,None]+np.arange(-64,0)[None,:]],copy=True)
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:97: result=np.empty((len(ids),3,768),dtype=np.float32);token=0 if arm.endswith('-H') else 1
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:104: result[mask]=self.maps[shard][pos[mask]%ROWS_PER_SHARD,token]
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:171: head=initial_head(kind,seed);count=sum(p.numel() for p in head.parameters())
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:196: scores=[]
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:198: for lr in LRS:
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:203: head=initial_head(arm,seed);initial=V.digest_parameters(head)
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:204: opt=torch.optim.AdamW(head.parameters(),lr=lr,betas=(.9,.999),eps=1e-8,weight_decay=1e-4,foreach=False,fused=False)
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:314: data[k:k+len(items),0]=E[:,:,3,:].numpy();data[k:k+len(items),1]=E[:,:,5,:].numpy()
+zhaoruoling-results\02_adapter_head\33_full_benchmark\run_benchmark.py:363: head=initial_head(arm,seed);head.load_state_dict(saved['head_state_dict'])
+zhaoruoling-results\02_adapter_head\33_full_benchmark\resume_20261113.py:60: replacements=[("for seed in seeds:\n                scores=[]", "for seed in seeds:\n                if all(f'{arm}_{dep}_seed{seed}_lr{lr:g}' in self.done for lr in LRS):continue\n                scores=self.existing_scores(arm,dep,seed)"),
+zhaoruoling-results\02_adapter_head\33_training_smoke\33_training_smoke.py:105: def choose(candidates):
+zhaoruoling-results\02_adapter_head\33_training_smoke\33_training_smoke.py:194: for lr in LRS:
+zhaoruoling-results\02_adapter_head\33_training_smoke\33_training_smoke.py:394: hs.append(E[:,:,3,:].clone()); qs.append(E[:,:,5,:].clone())
+zhaoruoling-results\02_adapter_head\33_training_smoke\33_training_smoke.py:443: arm_curves=[]; arm_scores=[]
+zhaoruoling-results\02_adapter_head\33_training_smoke\33_training_smoke.py:445: for lr in LRS:
+zhaoruoling-results\02_adapter_head\33_training_smoke\33_training_smoke.py:450: optimizer=torch.optim.AdamW(head.parameters(),lr=lr,betas=(.9,.999),eps=1e-8,weight_decay=1e-4,foreach=False,fused=False)
+zhaoruoling-results\02_adapter_head\33_localfirst\continuation_20261118_v1\continuation.py:51: scores=[]

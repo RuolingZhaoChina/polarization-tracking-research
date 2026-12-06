@@ -1,0 +1,30 @@
+{
+    "status":  "BLOCKED_BEFORE_DOWNLOAD_LOW_AVAILABLE_RAM",
+    "recorded_at":  "2026-11-22T17:30:13.4245479+08:00",
+    "cloud_destination":  "/FiO-Polarization-Research/Experiment-33/features/Pretrained/",
+    "expected_shards":  332,
+    "expected_files":  333,
+    "expected_bytes":  25034745725,
+    "local_source_file_count":  333,
+    "local_source_bytes":  25034745725,
+    "upload_client_status":  "Pretrained marked completed; active uploads 0",
+    "individual_cloud_inventory_confirmed":  false,
+    "failed_or_skipped_individual_uploads":  "Not independently established by folder-level completion",
+    "available_RAM_GiB_samples":  [
+                                      0.723,
+                                      0.413
+                                  ],
+    "C_free_bytes":  114987515904,
+    "D_free_bytes":  296063811584,
+    "independently_downloaded_files":  0,
+    "SHA256_verified_files":  0,
+    "verified_bytes":  0,
+    "hash_mismatches":  null,
+    "missing_cloud_files":  null,
+    "verification_outcome":  "Not performed; mismatches and missing files unknown",
+    "training_processes_found":  0,
+    "training_remains_paused":  true,
+    "original_cache_deleted":  false,
+    "cleanup_authorized":  false,
+    "next_step":  "Free physical RAM using user-selected applications, then recheck resources before bounded official-client downloads."
+}

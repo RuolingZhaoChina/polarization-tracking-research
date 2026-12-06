@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/backup_worker.py", line 134, in <module>
+    if __name__=='__main__':sys.exit(main() or 0)
+                                     ^^^^^^
+  File "LOCAL_ARTIFACT/backup_worker.py", line 128, in main
+    try:job=u.publish_one()
+            ^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/backup_worker.py", line 31, in publish_one
+    self.guard.check('replica',2*r['bytes']);self.guard.check('readback',r['bytes'])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/local_store.py", line 92, in check
+    occupied=sum(inspect_file(p)['allocated_bytes'] for p in root.rglob('*') if p.is_file() and not p.is_symlink()) if root.exists() else 0
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/local_store.py", line 92, in <genexpr>
+    occupied=sum(inspect_file(p)['allocated_bytes'] for p in root.rglob('*') if p.is_file() and not p.is_symlink()) if root.exists() else 0
+                 ^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/cloud_metadata.py", line 23, in inspect_file
+    if handle==ctypes.c_void_p(-1).value:raise ctypes.WinError(ctypes.get_last_error())
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] ϵͳ\xd5Ҳ\xbb\xb5\xbdָ\xb6\xa8\xb5\xc4\xceļ\xfe\xa1\xa3

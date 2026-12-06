@@ -1,0 +1,248 @@
+[
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/corrected/31_failure_diagnostics.py",
+    "change": "created",
+    "bytes": 8221,
+    "sha256": "fbb4e0728665ee9bdf9cb5d589864b16cc4289d1d6f0c67a149cfebae546b453"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/corrected/32_calibration_refresh_ablation.py",
+    "change": "created",
+    "bytes": 6840,
+    "sha256": "353d0fe73a81a7b92a3f3ab048c1d45fe297a28dc2779a14505c9d61069ed4e8"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/corrected/cleanup_and_validate.py",
+    "change": "created",
+    "bytes": 34080,
+    "sha256": "110d91fa6ace43b425c2b27ce39f08d1631a8ac2fa0fefaf683624e8aceaaae3"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/corrected/README.md",
+    "change": "created",
+    "bytes": 1036,
+    "sha256": "2a3f11acd843adfe3a552c04993f0747e7986856425da73387724f634533cfee"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/31_failure_diagnostics.py",
+    "change": "created",
+    "bytes": 7708,
+    "sha256": "a2f238e7f07db85b0a884e53a1a3976ac27b319929adc1d6f30026091841aa7a"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/README.md",
+    "change": "created",
+    "bytes": 1407,
+    "sha256": "fa8d0c24cfa4c7f9f62f6515e2c4be5d65f742add0c25af7e3a87f5ef01ff51a"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/requirements.txt",
+    "change": "created",
+    "bytes": 22,
+    "sha256": "a86b3768306405f1d6e923efa139ddc0911499d60f9be81e3a3daa8c64b59651"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_calibration_conditioning.csv",
+    "change": "created",
+    "bytes": 1431086,
+    "sha256": "3baaa412e50a26ada3766d461f5a8c7e2720fc23afe0a941256208b4317083b5"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_failure_diagnostics_report.md",
+    "change": "created",
+    "bytes": 2847,
+    "sha256": "6cc92f4ff77ab3d0a9f4b78f55f28c4786f6388f576246088f0fbd32de15aa06"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_failure_diagnostics_summary.csv",
+    "change": "created",
+    "bytes": 812,
+    "sha256": "cfb18608a104da8c0d6c6ef66aa2a18773fb921d76cf575cb73e09908de83494"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_local_map_error_by_origin.csv.gz",
+    "change": "created",
+    "bytes": 9361995,
+    "sha256": "99e16d3cb8790ae81b385888bfcb34f2d3b69bc3fffbc49e0bf1163188db40a5"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/32_calibration_refresh_ablation.py",
+    "change": "created",
+    "bytes": 6166,
+    "sha256": "74e5c912bda79c4c2a9da3a68ab54da6a636f9a62bb78fc2145719cfa5aa23cf"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/results/32_calibration_refresh_overall.csv",
+    "change": "created",
+    "bytes": 422,
+    "sha256": "33194c03922656a2d876ec0fafe8043abaf2457586161717006c24b3f7a663fa"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/results/32_calibration_refresh_predictions.csv.gz",
+    "change": "created",
+    "bytes": 37165953,
+    "sha256": "d023f37c55eb041813aa1b69108e71c6cdb58cd49bd4e6a9658690604f23d1d1"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/results/32_calibration_refresh_summary.csv",
+    "change": "created",
+    "bytes": 3133,
+    "sha256": "4af7f21636455d51dba856668befd95c985063846bed8044ee2edd1e4033f777"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/personal_README_original.md",
+    "change": "created",
+    "bytes": 850,
+    "sha256": "750cd467f0ea016a9c3e6abe8162c07ec5a644e15dc8c8a940a17f101c3ecefe"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/README.md",
+    "change": "created",
+    "bytes": 778,
+    "sha256": "7a086928fd476f339a1e119712673e93735761a162a901ba8726ef5dc5465a87"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/sha256_manifest.json",
+    "change": "created",
+    "bytes": 4725,
+    "sha256": "e3da934c025a2380d902c0b5e179fc16f729811ce3d62f22fe261a47cf48a47c"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/historical/SHA256SUMS.txt",
+    "change": "created",
+    "bytes": 1454,
+    "sha256": "0395e4f5683f569a08d0409be58559750731485fe08307205f4c7b221454e0bf"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/README.md",
+    "change": "modified",
+    "bytes": 1796,
+    "sha256": "0bb34988fda999e274daeff568b5741611f9dff17cbec1ff3d67bfff8e40c752"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/31_failure_diagnostics.log",
+    "change": "created",
+    "bytes": 2366,
+    "sha256": "8f7b30101f19c2c4c58861006390f2709785cce7fe9d9738266214d1d92dd7dc"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/32_calibration_refresh_ablation.log",
+    "change": "created",
+    "bytes": 2883,
+    "sha256": "16b1c3b70fbba385bedccc45232edda97902129a1b51dcadb79776a7967379ca"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_calibration_conditioning.csv",
+    "change": "created",
+    "bytes": 1144699,
+    "sha256": "ffc66e6bb6e8bc901c8514d3a312a59411ea3bcb8413f6b35d745b2100653121"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_correlations.csv",
+    "change": "created",
+    "bytes": 782,
+    "sha256": "19b93ca7c9d4608419e37bfbe14ccbbad013b872857bffa80b6ed5211c76a400"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_diagnostic_associations.png",
+    "change": "created",
+    "bytes": 70487,
+    "sha256": "fb868fd6cbfc6dae0a1974e4eb86bee59aaf6c10b192e9a3a571064a58d705fc"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_failure_diagnostics_report.md",
+    "change": "created",
+    "bytes": 4410,
+    "sha256": "0ef33114a839ba416eb259a625620bb9ff2580b72863f29948512b04d0d15ca1"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_failure_diagnostics_summary.csv",
+    "change": "created",
+    "bytes": 872,
+    "sha256": "52f1eae4d35bc7bc140db042e249096ff1bda13c18a2297834de1f6732a77473"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_local_map_error_by_origin.csv.gz",
+    "change": "created",
+    "bytes": 37748938,
+    "sha256": "96ba0c7ff4b6431ce7cbb7642fd7cd65cfc985d04636fe70cd70e6ef0f0bb812"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_overall.csv",
+    "change": "created",
+    "bytes": 148,
+    "sha256": "a5f4f0264f517f0f1dd3cf2d5bbe5d20b0b0ce380eea3c4ccd0f0cb435f74c27"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_per_recording_errors.png",
+    "change": "created",
+    "bytes": 50024,
+    "sha256": "d7a9ad1ad393f3d05bfbc31b62bf10811e38e1f896a299bbb8830b7af1fe6c34"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_calibration_refresh_overall.csv",
+    "change": "created",
+    "bytes": 472,
+    "sha256": "55ead8c1f94cd33bbe33415fd1782e8df9774f0f7ecf165eec535a08e440948a"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_calibration_refresh_predictions.csv.gz",
+    "change": "created",
+    "bytes": 151099475,
+    "sha256": "ed6b313e0a1085e01d477d090edff7cd9a18d150346a9b136fe43481492726d5"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_calibration_refresh_report.md",
+    "change": "created",
+    "bytes": 4845,
+    "sha256": "e72f73e3d1999541293886019932a553a5c00f25cc1150dbf09771e66410935e"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_calibration_refresh_summary.csv",
+    "change": "created",
+    "bytes": 3390,
+    "sha256": "574f7a71f6f75b61cd2e3638d7372acfaa617433cd141797795db0d81aa6d486"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_per_recording_refresh.png",
+    "change": "created",
+    "bytes": 127629,
+    "sha256": "608f8b60d57781609da6cb4841484d58cdeadf5d02a62e12b0381dae96004ddf"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_pooled_refresh.png",
+    "change": "created",
+    "bytes": 47170,
+    "sha256": "f6186f9d309de79f653e1087dcab2a59ea31967290a23f872a2310f448372f92"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/review.patch",
+    "change": "created",
+    "bytes": 74144,
+    "sha256": "7f998fcc52036a3281844bf3e9972b96f805ccc3b6c37767cf682edfcd55ce89"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/run_manifest.json",
+    "change": "created",
+    "bytes": 3031,
+    "sha256": "f314555d56674eae51994fd11926d3dd33d9617a99dd6f3b021bbb04b0e73f9d"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/scope_verification.json",
+    "change": "created",
+    "bytes": 349,
+    "sha256": "47a84cf9c9d27e24172a222bc4465a7f7a69f6ab94b0633b6ccceb8a4d409bc8"
+  },
+  {
+    "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/validation.json",
+    "change": "created",
+    "bytes": 1259,
+    "sha256": "234278ae88ef308fe232b223fa4f5377ab986a5c135b12019949a17d04b4bbf2"
+  },
+  {
+    "path": "zhaoruoling-results/README.md",
+    "change": "modified",
+    "bytes": 938,
+    "sha256": "40f7f5581ac0bd78b094786f5737457e24a6e3c4f8f0be3efff19ffa63260535"
+  }
+]

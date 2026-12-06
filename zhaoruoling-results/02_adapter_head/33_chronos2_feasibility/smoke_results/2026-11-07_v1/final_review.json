@@ -1,0 +1,12 @@
+{
+  "all_217_existing_tracked_hashes_match": true,
+  "all_42_smoke_checks_pass": true,
+  "script_matches_run_provenance": true,
+  "index_unchanged_and_empty": true,
+  "tracked_diff_empty": true,
+  "all_untracked_paths_within_personal_smoke_directory": true,
+  "local_weight_and_environment_ignored": [
+    "\"zhaoruoling-results\\\\02_adapter_head\\\\33_chronos2_feasibility\\\\.venv\\\\pyvenv.cfg\"",
+    "\"zhaoruoling-results\\\\02_adapter_head\\\\33_chronos2_feasibility\\\\.local\\\\checkpoint\\\\model.safetensors\""
+  ]
+}

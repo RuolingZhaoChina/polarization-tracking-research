@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "checks": {
+    "rolling": {
+      "rows31": 509995,
+      "rows32": 2039980,
+      "strict_target_boundaries": true,
+      "same_origins_all_strides": true,
+      "stride250_saved_errors_exact": true,
+      "summaries_recomputed": true,
+      "correlations_recomputed": true,
+      "sampled_independent_angle_max_difference_deg": 1.2711075247917591e-11
+    },
+    "experiment33": {
+      "completed_candidates": 33,
+      "selected_groups": 16,
+      "matched_pairs": 7,
+      "hash_verified_completed_logs": 33,
+      "hash_verified_selected_checkpoints": 16,
+      "hash_verified_selected_predictions": 16,
+      "full_dev_arrays_aligned": true,
+      "original_summary_max_difference_deg": 1.0658141036401503e-14,
+      "sampled_independent_atan2_max_difference_deg": 0.00015772561786087103,
+      "no_invalid_predictions": true,
+      "no_models_loaded": true,
+      "no_evaluation_labels_read": true
+    },
+    "preservation": {
+      "consumed_files_rehashed": 160,
+      "changed_files": [],
+      "protocol_v3_unchanged": true,
+      "frozen_manifest_count": 73,
+      "all_consumed_inputs_unchanged": true,
+      "original_results_overwritten": false
+    }
+  }
+}

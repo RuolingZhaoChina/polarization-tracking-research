@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "actual_verified_shard_mmap_protected": true,
+  "lease_closed_with_mmap": true,
+  "evictions": 0
+}

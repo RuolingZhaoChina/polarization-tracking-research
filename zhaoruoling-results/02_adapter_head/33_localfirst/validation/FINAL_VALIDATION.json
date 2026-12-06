@@ -1,0 +1,83 @@
+{
+  "implementation_validation_passed": true,
+  "restart_ready": true,
+  "training_authorized": false,
+  "training_started": false,
+  "allow_training_config": false,
+  "running_benchmark_pids": [],
+  "utc": "2026-11-14T14:39:32.717003+00:00",
+  "roots": {
+    "D": "LOCAL_ARTIFACT/2026-11-07_v1",
+    "C": "LOCAL_ARTIFACT/2026-11-07_v1",
+    "backup": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\localfirst_20261114_v1"
+  },
+  "source_sha256": {
+    "backup_worker.py": "6f1664aab7f71b772e8fd4001fff7b52726ce0f8646993da8d48846fadf1fea9",
+    "finalize_localfirst.py": "803b90b35db1a076d30c4341d764da60979f592ab29e36a82ad372a3eb6f2aa0",
+    "local_store.py": "c368a68b9da53c0c068fdee86c3e7edd932838184533fa47e0d08f718698d4e3",
+    "localfirst_runner.py": "906e511d491dea0fe5e19b7f9088d455a173db27e6187a90ad56a3536941c736",
+    "prepare_originals.py": "7e4d688bb21022ea29b4228cb6914063d541081056daf96d95a0661c2d891fda",
+    "validate_extra.py": "0bb513f4090f527d80f1a676ee360c5aa0c1d3e0b22105271099679dacd05813",
+    "validate_final_safety.py": "5ee2f3aec2c307fef521bbb06bb9eae9528930ef0bb942e1159b683da0879323",
+    "validate_resume.py": "d10e45049e979c2600e85482ee0878698ab46fe1f698a300e51ab5a3a30275e8",
+    "validate_store.py": "89422d5d0c5c211e193cace8586a7645114a334a38539746d1590b070aedb476",
+    "verify_live_backup.py": "e31b851e8a767f11024d1be0dc122efe3a2c1aea94ca5405c5196c4d8cc5d91f"
+  },
+  "dependency_sha256": {
+    "LOCAL_ARTIFACT/run_benchmark.py": "8cee8c18209e1e2ff3fa84280a726c30add3b7a9050a7fac784d3c89b30e240f",
+    "LOCAL_ARTIFACT/resume_20261113.py": "0418af13509352b3351366670342da7fa1c2c4fa08f827f8c11aab0d34e07284",
+    "LOCAL_ARTIFACT/storage.py": "63f78366819e12778eedf03e5041037a88162e6300d725d3f9117efc0c774262",
+    "LOCAL_ARTIFACT/storage_config.json": "7cd2b45e3581015fc71e5ed0bcc5f43f6e1aea1e3f4e36abbbdb0650b74f2243",
+    "LOCAL_ARTIFACT/33_training_smoke.py": "616f90badd21f711017724f5e1843e9a8a12d9ad9392a80736e18a74cb404f17",
+    "LOCAL_ARTIFACT/frozen_chronos_vs_drift_v1.json": "277adde5805f48b98741af1aea69e40ca079298f9c0ade4e4c0da131177f8f27"
+  },
+  "configuration_sha256": "34e1251edc3129b9264345f2a03d64b3933bd509d5ef76d81f0635eff5b7e934",
+  "original_artifacts_preserved_and_copied": 508,
+  "original_artifacts_bytes": 483266511,
+  "original_historical_sources_unchanged": true,
+  "historical_recovery_evidence_unchanged": true,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "completed_candidates_preserved": 2,
+  "verified_resume_candidate": "Raw_D50_seed123_lr0.001",
+  "verified_checkpoint_update": 3900,
+  "next_update": 3901,
+  "next_minibatch_row_zero_based": 3900,
+  "remaining_registered_candidates_including_partial": 88,
+  "remaining_trajectory_updates_from_checkpoint": 436100,
+  "checkpoint_validations_preserved": 139,
+  "safety_checks_passed": 43,
+  "additional_rng_source_and_no_hydration_tests_passed": true,
+  "independently_verified_cloud_canaries": 5,
+  "all_sources_replicas_and_readbacks_retained": true,
+  "zero_local_data_readback_used": false,
+  "actual_reclaims": 0,
+  "graph_backend_live_tested": false,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 101045805056,
+    "LOCAL_ARTIFACT/": 118262845440
+  },
+  "projection": {
+    "D_registered_feature_bytes": 95614230528,
+    "D_scratch_reserve_bytes": 8000000000,
+    "D_other_allowance_bytes": 2000000000,
+    "D_expected_remaining_free_bytes": 12648614912,
+    "C_prediction_bytes": 11016000000,
+    "C_checkpoint_allowance_bytes": 1863234000,
+    "C_backup_plus_readback_cap_bytes": 8000000000,
+    "C_other_allowance_bytes": 2000000000,
+    "C_expected_remaining_free_bytes": 78166571056,
+    "original_copies_already_allocated_bytes": 483266511
+  },
+  "historical_rng_state_saved": false,
+  "historical_rng_limitation": "Historical global RNG state is unrecoverable. Raw continuation consumes no RNG and matches bitwise under different global RNG states. Future RNG snapshots round-trip exactly.",
+  "resume_test_seconds": 4.409404599999107,
+  "resume_test_end_rss_bytes": 383807488,
+  "isolated_diagnostic_updates": 186,
+  "benchmark_updates_executed_this_task": 0,
+  "scientific_conclusions": null,
+  "git_staged_committed_pushed": false
+}

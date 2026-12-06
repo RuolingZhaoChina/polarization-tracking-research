@@ -1,0 +1,15 @@
+{
+  "time": 1795168663.4791536,
+  "worker_process_alive": false,
+  "training_loop_acknowledged_operator_pause": true,
+  "saved_progress_unchanged": true,
+  "cpu_seconds_over_two_seconds": null,
+  "available_GiB": 2.9174346923828125,
+  "physical_used_percent": 81.4,
+  "worker_working_set_GiB": null,
+  "safe_checkpoint_update": 4000,
+  "next_resume_update": 4001,
+  "no_process_signals_sent": true,
+  "no_other_applications_closed": true,
+  "no_automatic_restart": true
+}

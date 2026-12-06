@@ -1,0 +1,27 @@
+{
+  "category": "checkpoints",
+  "relative": "Raw_D70_seed123_lr0.003/step2200.pt",
+  "original_path": "LOCAL_ARTIFACT/step2200.pt",
+  "original_job": {
+    "id": "043d6c2854c643979f811b7af6a636a3",
+    "category": "checkpoints",
+    "relative": "Raw_D70_seed123_lr0.003/step2200.pt",
+    "path": "LOCAL_ARTIFACT/step2200.pt",
+    "temp": "LOCAL_ARTIFACT/.step2200.pt.043d6c2854c643979f811b7af6a636a3.partial",
+    "bytes": 395912,
+    "sha": "ba8f50473c2f98760bb12c201e7af390495265496269aec7897a71941e0b1dcd",
+    "state": "queued",
+    "replica": null,
+    "proof": null,
+    "error": null
+  },
+  "original_size": 395912,
+  "original_sha256": "ba8f50473c2f98760bb12c201e7af390495265496269aec7897a71941e0b1dcd",
+  "original_mtime_ns": 1795097372722610900,
+  "replay_sha256": "ba8f50473c2f98760bb12c201e7af390495265496269aec7897a71941e0b1dcd",
+  "comparison": "exact-serialized-bytes",
+  "identical": true,
+  "time": 1795097556.9474516,
+  "overwritten": false,
+  "remote_verification_claimed": false
+}

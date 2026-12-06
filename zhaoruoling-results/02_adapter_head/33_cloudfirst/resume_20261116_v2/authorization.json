@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "user": "Ruoling Zhao",
+  "scope": "Current explicit authorization to resume unchanged Protocol v3 from update3900; v1 startup stopped before any numerical worker; metadata-only repair validated before this retry",
+  "resume_candidate": "Raw_D50_seed123_lr0.001",
+  "resume_update": 3900,
+  "remaining_candidates": 88,
+  "approval_basis": "User current-turn explicit resume authorization; no numerical or scientific setting changed",
+  "recorded_epoch": 1794840940.122611
+}

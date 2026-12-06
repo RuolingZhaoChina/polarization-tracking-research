@@ -1,0 +1,18 @@
+{
+  "job": "47ed425951a94e89a698758a87a2fb03",
+  "sha256": "7e4ccbb3cb86f05c6d28a432aee92645250cd770d2b617d7ff1baca6a03bb41e",
+  "bytes": 325222,
+  "independent_download": "LOCAL_ARTIFACT/47ed425951a94e89a698758a87a2fb03-37194cddaac94814b93be0f3c254be9d-training_updates.csv",
+  "provenance": {
+    "method": "authenticated-onedrive-web-download",
+    "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+    "download_path": "LOCAL_ARTIFACT/training_updates.csv",
+    "requested_at": 1794993014.814645,
+    "evidence_path": "LOCAL_ARTIFACT/47ed425951a94e89a698758a87a2fb03_1794993014815157000.json",
+    "source_attribution": "Exact download URL, requested timestamp, completed browser state=1 and fresh target path; no credentials read"
+  },
+  "source_retained": true,
+  "replica_retained": true,
+  "eviction_performed": false,
+  "verified_at": 1794993019.0371342
+}

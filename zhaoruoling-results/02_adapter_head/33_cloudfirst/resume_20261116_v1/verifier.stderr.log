@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/services.py", line 104, in <module>
+    try:(uploader if role=='uploader' else verifier)()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/services.py", line 88, in verifier
+    check_stop();cleanup_restored_readbacks(service)
+    ^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/common.py", line 25, in check_stop
+    R.require(not STOP.exists(),'Shared safety stop: '+(STOP.read_text(encoding='utf-8') if STOP.exists() else ''))
+  File "LOCAL_ARTIFACT/cache.py", line 9, in require
+    if not ok:raise SafetyError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^^
+local_store.SafetyError: Shared safety stop: {
+  "role": "uploader",
+  "error": "[WinError 5] \u62d2\u7edd\u8bbf\u95ee\u3002: 'LOCAL_ARTIFACT/uploader_status.json.19944.new' -> 'LOCAL_ARTIFACT/uploader_status.json'",
+  "utc_epoch": 1794840490.8327,
+  "automatic_retry": false,
+  "training_must_stop": true
+}

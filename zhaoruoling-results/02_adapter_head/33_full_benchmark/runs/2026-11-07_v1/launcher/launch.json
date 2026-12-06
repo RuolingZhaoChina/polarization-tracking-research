@@ -1,0 +1,11 @@
+{
+    "PID":  30196,
+    "StartedUTC":  "2026-11-08T14:21:28.5616812Z",
+    "RunId":  "2026-11-07_v1",
+    "RegisteredCandidates":  90,
+    "Protocol":  "v3",
+    "Stdout":  "LOCAL_ARTIFACT/console.stdout.log",
+    "Stderr":  "LOCAL_ARTIFACT/console.stderr.log",
+    "ScientificConclusion":  null,
+    "GitMutations":  false
+}

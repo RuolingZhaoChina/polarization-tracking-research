@@ -1,0 +1,43 @@
+{
+    "status":  "BLOCKED_INTERACTIVE_AUTHENTICATION",
+    "user_report":  "Sign-in window appeared, then closed automatically",
+    "scope_requested":  "Files.ReadWrite",
+    "permission_type":  "Delegated",
+    "application_name":  "Microsoft Graph Command Line Tools",
+    "application_client_id":  "14d82eec-204b-4c2f-b7e8-296a70dab67e",
+    "client_id_source":  "Observed Microsoft-Windows-AAD events for default SDK application; not supplied to Connect-MgGraph",
+    "expected_tenant":  "7d76d361-8277-4708-a477-64e8366cd1bc",
+    "tenant_confirmed_by_public_discovery_for":  [
+                                                     "northwestern.edu",
+                                                     "u.northwestern.edu",
+                                                     "ads.northwestern.edu"
+                                                 ],
+    "visible_console_retry_failed":  true,
+    "last_sdk_error":  {
+                           "stage":  "interactive_authentication",
+                           "fully_qualified_error_id":  "Microsoft.Graph.PowerShell.Authentication.Cmdlets.ConnectMgGraph",
+                           "error_details":  "",
+                           "tokens_recorded":  false,
+                           "exceptions":  [
+                                              {
+                                                  "type":  "Azure.Identity.AuthenticationFailedException",
+                                                  "message":  "InteractiveBrowserCredential authentication failed: User canceled authentication. "
+                                              },
+                                              {
+                                                  "type":  "Microsoft.Identity.Client.MsalClientException",
+                                                  "message":  "User canceled authentication. ",
+                                                  "ErrorCode":  "authentication_canceled",
+                                                  "CorrelationId":  "4c1bbee7-1c74-442f-8aae-c889a611384c"
+                                              }
+                                          ]
+                       },
+    "administrator_approval_denial_observed":  false,
+    "graph_authenticated_context_obtained":  false,
+    "graph_file_operations":  0,
+    "upload_test_executed":  false,
+    "source_artifact_unchanged":  true,
+    "all_local_copies_retained":  true,
+    "original_sdk_broker_preference_restored":  true,
+    "training_started":  false,
+    "stage_commit_push":  false
+}

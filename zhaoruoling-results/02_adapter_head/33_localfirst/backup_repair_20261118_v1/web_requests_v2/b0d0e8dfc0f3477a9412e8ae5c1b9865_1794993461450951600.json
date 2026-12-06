@@ -1,0 +1,9 @@
+{
+  "job": "b0d0e8dfc0f3477a9412e8ae5c1b9865",
+  "relative": "Raw_D50_seed123_lr0.003/step2800_dev_raw.npy",
+  "url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+  "requested": 1794993461.4509516,
+  "expected_bytes": 2040128,
+  "expected_sha256": "c22feb947dded1ea9a88a5b0a88e3bfd18e67b09cd418063374154b4c369888c",
+  "attempt": 1
+}

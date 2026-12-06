@@ -1,0 +1,9 @@
+{
+    "version":  "2.41.2",
+    "source":  "https://www.powershellgallery.com/api/v2/package/Microsoft.Graph.Authentication/2.41.2",
+    "package_sha256":  "A4F41CAB6FC3CE0891A9295F191A218E0CFE692F21C6395763F339260C00D98C",
+    "publisher":  "Microsoft Corporation",
+    "main_module_signatures_valid":  true,
+    "installed_privately":  true,
+    "global_module_installation":  false
+}

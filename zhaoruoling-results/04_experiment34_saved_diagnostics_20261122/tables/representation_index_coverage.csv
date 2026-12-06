@@ -1,0 +1,4 @@
+deployment,n_dev_ids,unique_ids,all_in_pretrained_cache,minimum_shard,maximum_shard,mapping_reconstructs_original_positions
+D50,170000,170000,True,9,302,True
+D60,204000,204000,True,11,312,True
+D70,238000,238000,True,13,321,True

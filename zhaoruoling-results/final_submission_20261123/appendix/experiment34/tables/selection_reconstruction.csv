@@ -1,0 +1,15 @@
+arm,deployment,seed,score_records,selected_lr,selected_update,reconstructed_lr,reconstructed_update,matches,initial_states_same_across_LRs
+Raw,D50,42,100,0.003,4200,0.003,4200,True,True
+Pretrained-H,D50,42,100,0.003,4700,0.003,4700,True,True
+Raw,D50,123,100,0.001,3000,0.001,3000,True,True
+Pretrained-H,D50,123,100,0.003,4700,0.003,4700,True,True
+Raw,D50,2026,100,0.003,2500,0.003,2500,True,True
+Pretrained-H,D50,2026,100,0.003,4500,0.003,4500,True,True
+Raw,D60,42,100,0.003,2700,0.003,2700,True,True
+Pretrained-H,D60,42,100,0.003,4500,0.003,4500,True,True
+Raw,D60,123,100,0.001,5000,0.001,5000,True,True
+Pretrained-H,D60,123,100,0.003,4400,0.003,4400,True,True
+Raw,D60,2026,100,0.003,4900,0.003,4900,True,True
+Pretrained-H,D60,2026,100,0.003,4900,0.003,4900,True,True
+Raw,D70,42,100,0.001,3100,0.001,3100,True,True
+Pretrained-H,D70,42,100,0.003,5000,0.003,5000,True,True

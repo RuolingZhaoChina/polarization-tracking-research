@@ -1,0 +1,35 @@
+{
+  "verified": true,
+  "observed_time": 1795101872.0315752,
+  "launch_shell_exited": true,
+  "reporter_alive_after_shell_exit": true,
+  "reporter_pid": 43668,
+  "worker_pid": 52112,
+  "worker_creation_time_unchanged": 1795097650.8150306,
+  "original_monitor_pid": 52440,
+  "cycles_observed": 4,
+  "sample_intervals_seconds": [
+    29.961,
+    30.038,
+    29.987
+  ],
+  "heartbeat_advanced_seconds": 89.98585772514343,
+  "report_path": "LOCAL_ARTIFACT/PROGRESS.md",
+  "report_bytes": 2462,
+  "persistent_history_records": 4,
+  "candidate_events": 17,
+  "validated_training_sources_unchanged": true,
+  "latest": {
+    "candidate": "Raw_D70_seed2026_lr0.003",
+    "update": 3100,
+    "completed_candidates": 17,
+    "raw_completed": 17,
+    "stage": "development_inference",
+    "safety_reasons": [],
+    "free_bytes": {
+      "LOCAL_ARTIFACT/": 107686252544,
+      "LOCAL_ARTIFACT/": 121340325888
+    }
+  },
+  "limitation": "This verifies detachment and continued operation after the launch shell exited; no process can verify a future instant after this message from within the current turn. No reboot auto-restart is configured."
+}

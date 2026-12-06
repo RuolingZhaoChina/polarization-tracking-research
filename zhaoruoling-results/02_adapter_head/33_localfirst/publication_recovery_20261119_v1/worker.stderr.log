@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/publication_continuation.py", line 70, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "LOCAL_ARTIFACT/publication_continuation.py", line 63, in main
+    try:ctypes.windll.kernel32.SetThreadExecutionState(0x80000001);job=Continuation(local);job.execute()
+                                                                                           ^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/publication_continuation.py", line 37, in execute
+    return B.Benchmark.execute(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/run_benchmark.py", line 467, in execute
+    feat=self.build_cache('Pretrained');self.train_group(feat,['Pretrained-H','Pretrained-Q'],SEEDS);feat.close();self.archive_cache('Pretrained')
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<publication-aware-registered-training-loop>", line 32, in train_group
+  File "LOCAL_ARTIFACT/publication_continuation.py", line 47, in get
+    local=Config.load();require(not (HERE/'PAUSE_REQUESTED').exists(),'Operator pause');require(not (local.d_root/'state/INTEGRITY_FAILURE.json').exists(),'Local integrity failure')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/local_store.py", line 13, in require
+    if not ok:raise SafetyError(message)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+local_store.SafetyError: Operator pause

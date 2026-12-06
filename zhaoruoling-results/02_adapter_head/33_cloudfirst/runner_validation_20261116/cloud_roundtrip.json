@@ -1,0 +1,184 @@
+{
+  "passed": true,
+  "freshly_published_objects": 8,
+  "feature_families": 4,
+  "independently_verified": [
+    {
+      "family": "Pretrained",
+      "role": "feature",
+      "catalog_id": "ffe567246602457d8c09ac1725bba0f8",
+      "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "proof": {
+        "bytes": 75497600,
+        "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+        "download": "LOCAL_ARTIFACT/shard_00000.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/ffe567246602457d8c09ac1725bba0f8/shard_00000.npy"
+        },
+        "verified_at": 1794836295.7676592,
+        "independent_cloud": true
+      }
+    },
+    {
+      "family": "Random_42",
+      "role": "feature",
+      "catalog_id": "e6c20afd382a4a26a413e78fdde815e6",
+      "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "proof": {
+        "bytes": 75497600,
+        "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+        "download": "LOCAL_ARTIFACT/shard_00000.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/e6c20afd382a4a26a413e78fdde815e6/shard_00000.npy"
+        },
+        "verified_at": 1794836299.937828,
+        "independent_cloud": true
+      }
+    },
+    {
+      "family": "Random_123",
+      "role": "feature",
+      "catalog_id": "f65d1c6b37d44931a832c5410a91e2b9",
+      "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "proof": {
+        "bytes": 75497600,
+        "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+        "download": "LOCAL_ARTIFACT/shard_00000.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/f65d1c6b37d44931a832c5410a91e2b9/shard_00000.npy"
+        },
+        "verified_at": 1794836303.9339936,
+        "independent_cloud": true
+      }
+    },
+    {
+      "family": "Random_2026",
+      "role": "feature",
+      "catalog_id": "b0327b6132e447fabb1eb3e6945d14e3",
+      "sha256": "95186aaa0cb08188d26aca2554ec561f36f9de54f0eaba1ae58e9746dd98bfd4",
+      "proof": {
+        "bytes": 75497600,
+        "sha256": "95186aaa0cb08188d26aca2554ec561f36f9de54f0eaba1ae58e9746dd98bfd4",
+        "download": "LOCAL_ARTIFACT/shard_00000.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/b0327b6132e447fabb1eb3e6945d14e3/shard_00000.npy"
+        },
+        "verified_at": 1794836308.089763,
+        "independent_cloud": true
+      }
+    },
+    {
+      "family": null,
+      "role": "protected-checkpoint",
+      "catalog_id": "fd0fcb4144d44ed091183f75b035f584",
+      "sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+      "proof": {
+        "bytes": 381454,
+        "sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+        "download": "LOCAL_ARTIFACT/protected_step3900.pt",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/fd0fcb4144d44ed091183f75b035f584/protected_step3900.pt"
+        },
+        "verified_at": 1794836308.6818163,
+        "independent_cloud": true
+      }
+    },
+    {
+      "family": null,
+      "role": "prediction",
+      "catalog_id": "20305273261d4eaebd263c5e169719df",
+      "sha256": "274780c2a7fa7017c67e1dc5891894af3bb62929a60e90546fa7a527fbe81326",
+      "proof": {
+        "bytes": 1664,
+        "sha256": "274780c2a7fa7017c67e1dc5891894af3bb62929a60e90546fa7a527fbe81326",
+        "download": "LOCAL_ARTIFACT/synthetic_predictions.npy",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/20305273261d4eaebd263c5e169719df/synthetic_predictions.npy"
+        },
+        "verified_at": 1794836309.2338846,
+        "independent_cloud": true
+      }
+    },
+    {
+      "family": null,
+      "role": "log",
+      "catalog_id": "ca8c24dc313b44bcbbcfffbb6366fd2d",
+      "sha256": "48c5217bd95e07dbef4eaa6fed97595c42074a07e3df3cc93896178b3f5fbfb4",
+      "proof": {
+        "bytes": 26,
+        "sha256": "48c5217bd95e07dbef4eaa6fed97595c42074a07e3df3cc93896178b3f5fbfb4",
+        "download": "LOCAL_ARTIFACT/synthetic_updates.csv",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/ca8c24dc313b44bcbbcfffbb6366fd2d/synthetic_updates.csv"
+        },
+        "verified_at": 1794836309.7829416,
+        "independent_cloud": true
+      }
+    },
+    {
+      "family": null,
+      "role": "metadata",
+      "catalog_id": "9614c38ed9a6476ebf5713b1c0a71c56",
+      "sha256": "a8052a8f2e9eeaea2d79683500ccfbe30b000d064f21dd40627ef879fae08112",
+      "proof": {
+        "bytes": 145,
+        "sha256": "a8052a8f2e9eeaea2d79683500ccfbe30b000d064f21dd40627ef879fae08112",
+        "download": "LOCAL_ARTIFACT/synthetic_validation.json",
+        "acquisition": {
+          "method": "authenticated-onedrive-web-download",
+          "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+          "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+          "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+          "downloaded_at": 1794836291.7639115,
+          "archive_member": "cloudfirst-validation-20261114/9614c38ed9a6476ebf5713b1c0a71c56/synthetic_validation.json"
+        },
+        "verified_at": 1794836310.3268974,
+        "independent_cloud": true
+      }
+    }
+  ],
+  "acquisition": {
+    "method": "authenticated-onedrive-web-download",
+    "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+    "download_path": "LOCAL_ARTIFACT/cloudfirst-validation-20261114 (1).zip",
+    "archive_sha256": "bf7e449b5b1a634362cddebeaaff9069b7085aeaaafe491f7d2b9cb95075aef5",
+    "downloaded_at": 1794836291.7639115
+  },
+  "seconds": 60.375,
+  "deletions_before_verification": 0
+}

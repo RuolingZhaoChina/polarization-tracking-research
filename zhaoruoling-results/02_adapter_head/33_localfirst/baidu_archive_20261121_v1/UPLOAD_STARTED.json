@@ -1,0 +1,15 @@
+{
+    "recorded_at":  "2026-11-21T23:27:51.7192065+08:00",
+    "status":  "uploading_not_remote_verified",
+    "method":  "official-baidu-netdisk-client",
+    "destination":  "/FiO-Polarization-Research/Experiment-33/features/Pretrained/",
+    "source_files":  333,
+    "source_bytes":  25034745725,
+    "client_progress":  "365.88 MB / 23.32 GB",
+    "client_speed":  "12.80 MB/s",
+    "originals_preserved":  true,
+    "training_paused":  true,
+    "independent_download_verified":  false,
+    "source_manifest_sha256":  "abb61b44912e38160190f0c46021aac8cc75f5eb4657ea9171f693e53b49ebd3",
+    "evidence":  "upload_started_native_client.png"
+}

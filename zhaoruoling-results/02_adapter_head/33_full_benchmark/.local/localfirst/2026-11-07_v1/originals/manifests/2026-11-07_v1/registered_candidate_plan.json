@@ -1,0 +1,632 @@
+[
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Pretrained-Q",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-H",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.001,
+    "updates": 5000
+  },
+  {
+    "arm": "Random-Q",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.003,
+    "updates": 5000
+  }
+]

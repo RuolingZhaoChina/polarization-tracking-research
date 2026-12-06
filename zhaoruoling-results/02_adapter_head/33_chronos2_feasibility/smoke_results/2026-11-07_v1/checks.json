@@ -1,0 +1,242 @@
+[
+  {
+    "check": "source_revision",
+    "passed": true
+  },
+  {
+    "check": "source_worktree_clean",
+    "passed": true
+  },
+  {
+    "check": "installed_source_chronos2/model.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_chronos2/pipeline.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_chronos2/dataset.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_chronos2/config.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_chronos2/layers.py",
+    "passed": true
+  },
+  {
+    "check": "parameter_count",
+    "passed": true,
+    "count": 119477664
+  },
+  {
+    "check": "parameter_digest",
+    "passed": true,
+    "sha256": "a862ae6ef5cc2fe4c31f8e1d4ab7b293a72895bc2c68f1676d7d476f6c278b33"
+  },
+  {
+    "check": "frozen_eval",
+    "passed": true
+  },
+  {
+    "check": "recording_sha256",
+    "passed": true
+  },
+  {
+    "check": "valid_txp_prefix",
+    "passed": true,
+    "shape": [
+      2048,
+      3
+    ]
+  },
+  {
+    "check": "embedding_shape",
+    "passed": true,
+    "shape": [
+      3,
+      3,
+      6,
+      768
+    ]
+  },
+  {
+    "check": "finite_embeddings",
+    "passed": true
+  },
+  {
+    "check": "H_Q_shapes",
+    "passed": true
+  },
+  {
+    "check": "token_layout",
+    "passed": true,
+    "history_patches": 4,
+    "H_index": 3,
+    "REG_index": 4,
+    "Q_index": 5,
+    "output_patch_size": 16
+  },
+  {
+    "check": "no_known_future",
+    "passed": true
+  },
+  {
+    "check": "public_embed_equals_encode",
+    "passed": true,
+    "max_abs_error": 1.0728836059570312e-06,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "H_native_encoder",
+    "passed": true,
+    "max_abs_error": 7.152557373046875e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "Q_native_encoder",
+    "passed": true,
+    "max_abs_error": 4.76837158203125e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "Q_native_projection_input",
+    "passed": true,
+    "max_abs_error": 4.76837158203125e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "Q_reconstructs_native_quantiles",
+    "passed": true,
+    "max_abs_error": 1.7881393432617188e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "native_quantiles_shape_finite",
+    "passed": true
+  },
+  {
+    "check": "public_native_median_parity",
+    "passed": true,
+    "max_abs_error": 0.0,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "future_mutation_history_identical",
+    "passed": true
+  },
+  {
+    "check": "future_observations_invariant_H",
+    "passed": true,
+    "max_abs_error": 7.152557373046875e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "future_observations_invariant_Q",
+    "passed": true,
+    "max_abs_error": 4.76837158203125e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "unknown_future_zero_equals_absent",
+    "passed": true,
+    "max_abs_error": 0.0,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "unknown_future_values_invariant",
+    "passed": true,
+    "max_abs_error": 0.0,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_alone_H",
+    "passed": true,
+    "max_abs_error": 7.152557373046875e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_alone_Q",
+    "passed": true,
+    "max_abs_error": 4.76837158203125e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_reordered_H",
+    "passed": true,
+    "max_abs_error": 1.0728836059570312e-06,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_reordered_Q",
+    "passed": true,
+    "max_abs_error": 9.5367431640625e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_other_tasks_mutated_H",
+    "passed": true,
+    "max_abs_error": 0.0,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_other_tasks_mutated_Q",
+    "passed": true,
+    "max_abs_error": 0.0,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_separate_batches_H",
+    "passed": true,
+    "max_abs_error": 7.152557373046875e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "batch_independence_separate_batches_Q",
+    "passed": true,
+    "max_abs_error": 4.76837158203125e-07,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  {
+    "check": "history_sensitivity_H",
+    "passed": true
+  },
+  {
+    "check": "history_sensitivity_Q",
+    "passed": true
+  },
+  {
+    "check": "parameter_digest_unchanged",
+    "passed": true
+  },
+  {
+    "check": "no_parameter_gradients",
+    "passed": true
+  },
+  {
+    "check": "existing_tracked_files_unchanged",
+    "passed": true,
+    "count": 217
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "observed": 1795273356.2642667,
+  "account_display_name": "???????",
+  "official_client_executable_version": "8.6.0.102",
+  "client_signature_verified": true,
+  "storage_display": {
+    "used": "142.0G",
+    "total": "10.0T"
+  },
+  "sufficient_capacity_for_25GB": true,
+  "destination": "/FiO-Polarization-Research/Experiment-33/features/Pretrained/",
+  "destination_user_approved": true,
+  "source_files": 333,
+  "source_shards": 332,
+  "portable_manifest_sha256": "abb61b44912e38160190f0c46021aac8cc75f5eb4657ea9171f693e53b49ebd3",
+  "upload_started": false,
+  "independent_download_verified": false,
+  "current_UI_blocker": "Native client is not the foreground application; guarded input was refused. Waiting for user readiness.",
+  "training_paused": true,
+  "local_deletion_permitted": false
+}

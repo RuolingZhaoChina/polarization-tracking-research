@@ -1,0 +1,10 @@
+{
+    "passed":  false,
+    "phase":  "replica release",
+    "catalog_id":  "ffe567246602457d8c09ac1725bba0f8",
+    "failure":  "Explicit Cloud Files helper exceeded 45-second exclusive-handle timeout",
+    "affected_test_stopped":  true,
+    "primary_retained":  true,
+    "training_started":  false,
+    "next_attempt":  "Existing Catalog.release_verified_replica: attrib then metadata-only poll, without competing exclusive-handle request"
+}

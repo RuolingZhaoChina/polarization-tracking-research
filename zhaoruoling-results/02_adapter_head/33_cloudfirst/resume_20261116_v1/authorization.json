@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "user": "Ruoling Zhao",
+  "scope": "Resume unchanged Protocol v3; preserve completed candidates; independent async backup with SHA verification and 10 GB guards; no stage commit push",
+  "resume_candidate": "Raw_D50_seed123_lr0.001",
+  "resume_update": 3900,
+  "remaining_candidates": 88,
+  "approval_recorded_epoch": 1794839995.2648718
+}

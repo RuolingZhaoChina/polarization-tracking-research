@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "four_family_fresh_cloud_restoration": [
+    {
+      "family": "Pretrained",
+      "catalog_id": "ffe567246602457d8c09ac1725bba0f8",
+      "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "bytes": 75497600,
+      "fresh_download": "LOCAL_ARTIFACT/shard_00000.npy",
+      "restored_and_verified": true,
+      "local_primary_safely_evicted_again": true,
+      "synced_replica_allocated_bytes": 0,
+      "acquisition": {
+        "method": "authenticated-onedrive-web-download",
+        "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+        "download_path": "LOCAL_ARTIFACT/shard_00000.npy",
+        "request_utc": "2026-11-16T14:22:33.4429062Z",
+        "download_after_primary_and_synced_replica_eviction": true,
+        "source_attribution": "Exact completed project download record; read-only; no cookies/tokens"
+      }
+    },
+    {
+      "family": "Random_42",
+      "catalog_id": "e6c20afd382a4a26a413e78fdde815e6",
+      "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "bytes": 75497600,
+      "fresh_download": "LOCAL_ARTIFACT/shard_00000 (1).npy",
+      "restored_and_verified": true,
+      "local_primary_safely_evicted_again": true,
+      "synced_replica_allocated_bytes": 0,
+      "acquisition": {
+        "method": "authenticated-onedrive-web-download",
+        "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+        "download_path": "LOCAL_ARTIFACT/shard_00000 (1).npy",
+        "request_utc": "2026-11-16T14:22:33.4429062Z",
+        "download_after_primary_and_synced_replica_eviction": true,
+        "source_attribution": "Exact completed project download record; read-only; no cookies/tokens"
+      }
+    },
+    {
+      "family": "Random_123",
+      "catalog_id": "f65d1c6b37d44931a832c5410a91e2b9",
+      "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "bytes": 75497600,
+      "fresh_download": "LOCAL_ARTIFACT/shard_00000 (2).npy",
+      "restored_and_verified": true,
+      "local_primary_safely_evicted_again": true,
+      "synced_replica_allocated_bytes": 0,
+      "acquisition": {
+        "method": "authenticated-onedrive-web-download",
+        "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+        "download_path": "LOCAL_ARTIFACT/shard_00000 (2).npy",
+        "request_utc": "2026-11-16T14:22:33.4429062Z",
+        "download_after_primary_and_synced_replica_eviction": true,
+        "source_attribution": "Exact completed project download record; read-only; no cookies/tokens"
+      }
+    },
+    {
+      "family": "Random_2026",
+      "catalog_id": "b0327b6132e447fabb1eb3e6945d14e3",
+      "sha256": "95186aaa0cb08188d26aca2554ec561f36f9de54f0eaba1ae58e9746dd98bfd4",
+      "bytes": 75497600,
+      "fresh_download": "LOCAL_ARTIFACT/shard_00000 (3).npy",
+      "restored_and_verified": true,
+      "local_primary_safely_evicted_again": true,
+      "synced_replica_allocated_bytes": 0,
+      "acquisition": {
+        "method": "authenticated-onedrive-web-download",
+        "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+        "download_path": "LOCAL_ARTIFACT/shard_00000 (3).npy",
+        "request_utc": "2026-11-16T14:22:33.4429062Z",
+        "download_after_primary_and_synced_replica_eviction": true,
+        "source_attribution": "Exact completed project download record; read-only; no cookies/tokens"
+      }
+    }
+  ],
+  "retained_old_readback_used": false,
+  "optimizer_steps": 0,
+  "seconds": 150.875,
+  "free_bytes": {
+    "C": 106258116608,
+    "D": 117930516480
+  }
+}

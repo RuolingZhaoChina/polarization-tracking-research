@@ -1,0 +1,10 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "common.py": "70005cdaa4697e8916de40b8033eeddedba1bbb041bd894b2ff5e6e829277a25",
+    "services.py": "a31393de9e21b1d789c13fb3ecd682caa7514bf3318fa89c58a56455a4ed401e",
+    "supervisor.py": "7a3afeeed90348b8461b1779abb5bb63db7fb76f8c79653a223d5a3dab2a65f3",
+    "worker.py": "5aeb0d230972ba5917ee8e655937c1bed83c0b8273921b1e2d690a74f46875c7"
+  },
+  "registered_numerical_sources_unchanged": true
+}

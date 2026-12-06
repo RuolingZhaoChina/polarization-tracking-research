@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "audit_preservation.py": "f7d995034efe847728b1a4fde32e261194bfa5e4b905804e9f4d5c08f8e11d69",
+    "finalize.py": "06745a461c7b4bdd3515b725b75e8396e3321662771b9f7fd121fb1250510898",
+    "prepare_runner_artifacts.py": "7304d93b1663cafc2125e9415a0cfdf2bf695090748ec7229c30b59c87dc3810",
+    "runner_binding.py": "88bfd792644987779b7b91bcaa0a9f27e191041faf2c4093b7cae98089e70f43",
+    "runtime.py": "73e96b4a23cc2c284f414a5e93fe7d232591e61bdd7e4a336d9d3559f14f0ff2",
+    "test_async.py": "60b997b20aadfdc7bd933f876d6e50f85b3a31e8ac281531af5e35e2850f9086",
+    "test_cache_pressure.py": "91f86ae5930c8f98dae75a6096c995deecbb9c55f7729cfc476289dd880378a4",
+    "test_post_eviction_cloud_restore.py": "76d094284f9a250db290efebd88adc80733099f90f0a684749d21f6a75bfa08f",
+    "test_runner_recovery.py": "c193eb98048486f783e83c01a1782f186c5a221419033e12e908785121bf4b15",
+    "test_runtime_guards.py": "0793ba17948823ad0bdf45989875de9fbf8b34f9900c94a6f0c4e3e27433112a",
+    "verify_bounded_web_retry.py": "8993144f0722ef5342f50edd697e7a25a77c6e7105453bc51dfa0897efb28cbf",
+    "verify_cloud.py": "1c2929a38c5da144d81fe19ce2951131afae01f1517641da414fb0036e3d1108",
+    "verify_final_cloud.py": "173fae4283e208dad0b4e322b4c123f936cea5b10852b9f1db167b7e72c8de6e"
+  },
+  "registered_sources": {
+    "registered_training_source": "906e511d491dea0fe5e19b7f9088d455a173db27e6187a90ad56a3536941c736",
+    "benchmark_source": "8cee8c18209e1e2ff3fa84280a726c30add3b7a9050a7fac784d3c89b30e240f"
+  }
+}

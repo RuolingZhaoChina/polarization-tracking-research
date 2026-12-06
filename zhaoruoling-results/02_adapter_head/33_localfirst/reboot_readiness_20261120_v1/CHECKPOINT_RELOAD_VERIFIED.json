@@ -1,0 +1,41 @@
+{
+  "verified_at": 1795169638.9833698,
+  "checkpoint_reload_passed": true,
+  "head_strict_load": true,
+  "AdamW_state_loaded": true,
+  "AdamW_update": 4000,
+  "Torch_NumPy_Python_RNG_reload_passed": true,
+  "checkpoint_path": "LOCAL_ARTIFACT/step4000.pt",
+  "checkpoint_sha256": "5bcde9ece8d07314ebe604bf27f97f13c8ead587fa6ae3ada33ee03dc82af026",
+  "checkpoint_SHA256_matches": true,
+  "candidate": {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "candidate": "Pretrained-H_D70_seed123_lr0.003",
+    "update": 4000
+  },
+  "saved_update": 4000,
+  "next_resume_update": 4001,
+  "head_parameters": 31075,
+  "local_checkpoints_SHA256_verified": 1552,
+  "original_artifacts_SHA256_verified": 508,
+  "completed_candidates_preserved": 33,
+  "selections_preserved": 16,
+  "protocol_and_73_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "live_log_last_update": "4003",
+  "inflight_update_records_preserved": [
+    4001,
+    4002,
+    4003
+  ],
+  "head_optimizer_rng_source": "Actual validated checkpoint; no state regenerated",
+  "existing_files_modified": false,
+  "Windows_restart_initiated": false,
+  "waiting_for_user_confirmation": true
+}

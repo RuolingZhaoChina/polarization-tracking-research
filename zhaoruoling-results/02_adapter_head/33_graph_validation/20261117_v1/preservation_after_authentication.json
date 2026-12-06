@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "original_artifacts_unchanged": 508,
+  "preserved_copies_unchanged": 508,
+  "completed_candidates_preserved": 2,
+  "protected_checkpoint_update": 3900,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "experiment_33_started": false,
+  "no_stage_commit_push": true,
+  "free_bytes": {
+    "C": 105660030976,
+    "D": 117324058624
+  }
+}

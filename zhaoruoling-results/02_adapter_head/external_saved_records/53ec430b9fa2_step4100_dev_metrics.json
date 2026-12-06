@@ -1,0 +1,96 @@
+{
+  "aggregate": {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.001,
+    "candidate": "Raw_D70_seed42_lr0.001",
+    "update": 4100,
+    "macro_mean_angle_deg": 19.72996290157415,
+    "macro_avg_recording_p95_deg": 36.36720880516742,
+    "macro_raw_mse": 0.05745355835161712,
+    "macro_raw_rmse": 0.23969471907327689,
+    "pooled_mean_angle_deg": 22.165183085061482,
+    "pooled_p95_angle_deg": 49.71198827532322,
+    "pooled_raw_mse": 0.06656454251565448,
+    "pooled_raw_rmse": 0.258001051384785,
+    "n": 238000,
+    "invalid_count": 0,
+    "seed_sd": null
+  },
+  "per_recording": [
+    {
+      "recording_index": 0,
+      "n": 14000,
+      "mean_angle_deg": 5.9303818618126,
+      "p95_angle_deg": 11.87078068502195,
+      "raw_mse": 0.0058246480887387654,
+      "raw_rmse": 0.07631938213022145,
+      "invalid_count": 0,
+      "prediction_norm_min": 0.7908635105538024,
+      "prediction_norm_median": 0.9859889967371924,
+      "prediction_norm_p95": 1.0833028538483271,
+      "prediction_norm_max": 1.1700028602224972
+    },
+    {
+      "recording_index": 1,
+      "n": 56000,
+      "mean_angle_deg": 33.19786920161496,
+      "p95_angle_deg": 56.65174017468787,
+      "raw_mse": 0.1194145813101585,
+      "raw_rmse": 0.34556414934156365,
+      "invalid_count": 0,
+      "prediction_norm_min": 0.6397984827419256,
+      "prediction_norm_median": 0.922185210623565,
+      "prediction_norm_p95": 1.0237369918540384,
+      "prediction_norm_max": 1.099413821446102
+    },
+    {
+      "recording_index": 2,
+      "n": 56000,
+      "mean_angle_deg": 22.74694480693626,
+      "p95_angle_deg": 38.7158487156353,
+      "raw_mse": 0.05979221456942901,
+      "raw_rmse": 0.24452446619802487,
+      "invalid_count": 0,
+      "prediction_norm_min": 0.8535653582378772,
+      "prediction_norm_median": 0.9928281636466616,
+      "prediction_norm_p95": 1.0536259226867906,
+      "prediction_norm_max": 1.1054031192602103
+    },
+    {
+      "recording_index": 3,
+      "n": 56000,
+      "mean_angle_deg": 10.152271414623145,
+      "p95_angle_deg": 17.68697298908224,
+      "raw_mse": 0.013127895502587366,
+      "raw_rmse": 0.11457702868632685,
+      "invalid_count": 0,
+      "prediction_norm_min": 0.8054454134826257,
+      "prediction_norm_median": 1.0001300288839654,
+      "prediction_norm_p95": 1.0972201459314312,
+      "prediction_norm_max": 1.1371700120741506
+    },
+    {
+      "recording_index": 4,
+      "n": 56000,
+      "mean_angle_deg": 26.6223472228838,
+      "p95_angle_deg": 56.91070146140975,
+      "raw_mse": 0.08910845228717196,
+      "raw_rmse": 0.29851038890995396,
+      "invalid_count": 0,
+      "prediction_norm_min": 0.7789360258530965,
+      "prediction_norm_median": 0.9691111046815255,
+      "prediction_norm_p95": 1.0681031385644375,
+      "prediction_norm_max": 1.1331915806611401
+    }
+  ],
+  "independent_recomputation": {
+    "macro_mean_angle_deg": 19.72996290157415,
+    "macro_avg_recording_p95_deg": 36.36720880516743,
+    "macro_raw_mse": 0.05745355835161712,
+    "pooled_mean_angle_deg": 22.165183085061482,
+    "pooled_p95_angle_deg": 49.71198827532322,
+    "pooled_raw_mse": 0.06656454251565445
+  }
+}

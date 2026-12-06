@@ -1,0 +1,41 @@
+{
+  "time": 1795129306.366857,
+  "monitor_pid": 52440,
+  "worker_pid": 52112,
+  "worker_alive": true,
+  "completed_candidates": 20,
+  "candidate": "Pretrained-H_D50_seed123_lr0.001",
+  "update": 200,
+  "stage": "development_inference",
+  "status": "running",
+  "latest_validated_checkpoint": {
+    "candidate": "Pretrained-H_D50_seed123_lr0.001",
+    "update": 100,
+    "path": "LOCAL_ARTIFACT/step0100.pt",
+    "sha256": "6657beec7646fee3e10e5d7523693fe4d97f1235b97e2dfd6070858d54d0f1b3"
+  },
+  "backup_verification": {
+    "remote-verified": {
+      "files": 303,
+      "bytes": 239698014
+    },
+    "awaiting-readback": {
+      "files": 897,
+      "bytes": 812939084
+    },
+    "queued": {
+      "files": 1769,
+      "bytes": 26457653977
+    }
+  },
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 101350215680,
+    "LOCAL_ARTIFACT/": 95921901568
+  },
+  "failed_checks": [],
+  "failure_record_exists": false,
+  "event": "candidate_complete",
+  "finished_candidate": "Pretrained-H_D50_seed42_lr0.003",
+  "finished_checkpoint_update": 5000,
+  "finished_artifacts_verified": 152
+}

@@ -1,0 +1,69 @@
+{
+  "status": "STOPPED_BEFORE_NUMERICAL_RESTART",
+  "numerical_worker_pid": null,
+  "training_started": false,
+  "new_optimizer_updates": 0,
+  "resume_candidate": "Raw_D50_seed123_lr0.001",
+  "verified_update": 3900,
+  "two_completed_candidates_preserved": true,
+  "remaining_candidates": 88,
+  "failure": {
+    "role": "verifier",
+    "error": "OneDrive failed to synchronize object 191679ae8e734bae9c1b10c9cfa69c63",
+    "utc_epoch": 1794841576.5418675,
+    "automatic_retry": false,
+    "training_must_stop": true
+  },
+  "new_canaries_retained": [
+    {
+      "job": "72122ec22308452b8d88995e5750a5a8",
+      "state": "awaiting-readback",
+      "path": "LOCAL_ARTIFACT/resume_20261116_service_canary.json",
+      "replica": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\191679ae8e734bae9c1b10c9cfa69c63\\resume_20261116_service_canary.json",
+      "sha256": "9975669d56e085d514f65363354f342ecf4070eca2db9b57d5981cbaeb627140"
+    },
+    {
+      "job": "a4b47ccac496446eb759ea352ebdee7f",
+      "state": "awaiting-readback",
+      "path": "LOCAL_ARTIFACT/resume_20261116_v2_service_canary.json",
+      "replica": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\88b22464bfac41bb913ca56ff736715e\\resume_20261116_v2_service_canary.json",
+      "sha256": "9975669d56e085d514f65363354f342ecf4070eca2db9b57d5981cbaeb627140"
+    }
+  ],
+  "active_new_runtime_processes": [],
+  "original_artifacts_verified": 508,
+  "historical_copies_verified": 508,
+  "reviewed_evidence_hashes_verified": 49,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "checkpoint_sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+  "metadata_fix_validation": {
+    "passed": true,
+    "old_windows_sharing_failure_reproduced": true,
+    "transient_default_reader_lock_retried_successfully": true,
+    "concurrent_readers": 4,
+    "atomic_status_replacements": 300,
+    "complete_JSON_reads": 332314,
+    "reader_errors": [],
+    "persistent_lock_fails_closed": true,
+    "last_good_status_retained": true,
+    "failed_temporary_metadata_retained": true,
+    "registered_training_method_identical": true,
+    "registered_restore_method_identical": true,
+    "prior_validation_hashes_unchanged": 49,
+    "frozen_manifests_verified": 73,
+    "training_started": false
+  },
+  "free_bytes": {
+    "C": 106624823296,
+    "D": 117925416960
+  },
+  "no_stage_commit_push": true,
+  "no_automatic_numerical_retry": true,
+  "observed_onedrive_client_status": "Finding changes; both new canary replicas remained non-placeholder/unacknowledged at bounded timeout",
+  "canary_independent_web_diagnostic": "No completed canary download or matching download record was observed",
+  "time": 1794841772.8690288
+}

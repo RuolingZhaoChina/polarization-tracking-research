@@ -1,0 +1,2114 @@
+[
+  {
+    "check": "protocol_pin",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_dev_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_eval_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_fit_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r0_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r0_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r0_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r1_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r1_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r1_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r2_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r2_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r2_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r3_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r3_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r3_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r4_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r4_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_r4_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_seed123_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_seed2026_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D50_seed42_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_dev_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_eval_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_fit_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r0_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r0_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r0_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r1_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r1_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r1_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r2_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r2_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r2_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r3_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r3_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r3_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r4_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r4_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_r4_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_seed123_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_seed2026_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D60_seed42_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_dev_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_eval_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_fit_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r0_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r0_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r0_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r1_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r1_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r1_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r2_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r2_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r2_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r3_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r3_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r3_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r4_dev_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r4_eval_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_r4_fit_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_seed123_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_seed2026_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_D70_seed42_minibatches.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_data_origins.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_Pretrained_cache_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_r0_excluded_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_r1_excluded_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_r2_excluded_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_r3_excluded_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_r4_excluded_targets.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_Random_123_cache_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_Random_2026_cache_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_Random_42_cache_ids.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_manifest_lock.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_protocol_v3.md",
+    "passed": true
+  },
+  {
+    "check": "original_copy_run_benchmark.py",
+    "passed": true
+  },
+  {
+    "check": "original_copy_benchmark_io.py",
+    "passed": true
+  },
+  {
+    "check": "original_copy_storage.py",
+    "passed": true
+  },
+  {
+    "check": "original_copy_storage_config.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_seed42_Raw.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_seed42_representation.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_seed123_Raw.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_seed123_representation.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_seed2026_Raw.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_seed2026_representation.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_registered_candidate_plan.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step5000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step5000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step5000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_training_updates.csv",
+    "passed": true
+  },
+  {
+    "check": "original_copy_candidate_validation.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step4900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step5000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step5000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step5000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_training_updates.csv",
+    "passed": true
+  },
+  {
+    "check": "original_copy_candidate_validation.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_Raw_D50_seed42.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step0900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step1900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step2900.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3000.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3100.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3200.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3300.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3400.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3500.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3600.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3700.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3800.pt",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900_dev_raw.npy",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900_dev_metrics.json",
+    "passed": true
+  },
+  {
+    "check": "original_copy_step3900.pt",
+    "passed": true
+  },
+  {
+    "check": "prepared_D50_dev_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D50_eval_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D50_fit_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D60_dev_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D60_eval_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D60_fit_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D70_dev_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D70_eval_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_D70_fit_labels.npy",
+    "passed": true
+  },
+  {
+    "check": "prepared_txp_unit.npy",
+    "passed": true
+  },
+  {
+    "check": "torch_pin",
+    "passed": true
+  },
+  {
+    "check": "source_pin",
+    "passed": true
+  },
+  {
+    "check": "backbone_source_model.py",
+    "passed": true
+  },
+  {
+    "check": "backbone_source_pipeline.py",
+    "passed": true
+  },
+  {
+    "check": "backbone_source_dataset.py",
+    "passed": true
+  },
+  {
+    "check": "backbone_source_config.py",
+    "passed": true
+  },
+  {
+    "check": "backbone_source_layers.py",
+    "passed": true
+  },
+  {
+    "check": "backbone_config.json",
+    "passed": true
+  },
+  {
+    "check": "backbone_model.safetensors",
+    "passed": true
+  }
+]

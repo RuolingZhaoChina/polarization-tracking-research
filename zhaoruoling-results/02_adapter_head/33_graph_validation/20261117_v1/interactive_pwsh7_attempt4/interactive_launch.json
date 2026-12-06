@@ -1,0 +1,10 @@
+{
+    "powershell_pid":  52540,
+    "scope":  "Files.ReadWrite",
+    "flow":  "interactive browser only",
+    "default_microsoft_application":  true,
+    "client_id_supplied":  false,
+    "source_script_sha256":  "78E587434174BB42C0FB796B5C6926F48607488F4726C9F1AF4EB841ED2C561E",
+    "previous_attempt":  "Canceled during interactive authentication; no Graph file operations",
+    "started_utc":  "2026-11-17T14:54:25.1584002Z"
+}

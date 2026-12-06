@@ -1,0 +1,16 @@
+deployment,recording,n,first_target,last_target,expected_lower,expected_upper_exclusive,history_last_is_target_minus1,global_id_alignment
+D50,100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat,10000,40000,49999,40000,50000,True,True
+D50,400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat,40000,160000,199999,160000,200000,True,True
+D50,400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat,40000,160000,199999,160000,200000,True,True
+D50,400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat,40000,160000,199999,160000,200000,True,True
+D50,400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat,40000,160000,199999,160000,200000,True,True
+D60,100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat,12000,48000,59999,48000,60000,True,True
+D60,400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat,48000,192000,239999,192000,240000,True,True
+D60,400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat,48000,192000,239999,192000,240000,True,True
+D60,400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat,48000,192000,239999,192000,240000,True,True
+D60,400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat,48000,192000,239999,192000,240000,True,True
+D70,100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat,14000,56000,69999,56000,70000,True,True
+D70,400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat,56000,224000,279999,224000,280000,True,True
+D70,400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat,56000,224000,279999,224000,280000,True,True
+D70,400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat,56000,224000,279999,224000,280000,True,True
+D70,400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat,56000,224000,279999,224000,280000,True,True

@@ -1,0 +1,7 @@
+{
+  "approved_to_start": false,
+  "reason": "V1 launch was stopped before numerical worker; heartbeat fix prepared for review",
+  "resume_candidate": "Raw_D50_seed123_lr0.001",
+  "resume_update": 3900,
+  "no_training_restarted": true
+}

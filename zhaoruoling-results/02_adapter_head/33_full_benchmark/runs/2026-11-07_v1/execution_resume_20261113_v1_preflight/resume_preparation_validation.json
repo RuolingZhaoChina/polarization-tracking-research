@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "restored_update": 3900,
+  "optimizer_steps": 3900,
+  "parameter_count": 31171,
+  "preserved_training_log_rows": 3900,
+  "preserved_development_checkpoint_scores": 39,
+  "protocol_hyperparameters_unchanged": true,
+  "modified_loop_scope": "completed-group skip, previous scores, isolated log path, checkpoint restore and start index only",
+  "optimizer_updates_executed": 0
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "interactive_authentication",
+  "fully_qualified_error_id": "Microsoft.Graph.PowerShell.Authentication.Cmdlets.ConnectMgGraph",
+  "error_details": "",
+  "tokens_recorded": false,
+  "exceptions": [
+    {
+      "type": "Azure.Identity.AuthenticationFailedException",
+      "message": "InteractiveBrowserCredential authentication failed: User canceled authentication. "
+    },
+    {
+      "type": "Microsoft.Identity.Client.MsalClientException",
+      "message": "User canceled authentication. ",
+      "ErrorCode": "authentication_canceled",
+      "CorrelationId": "4c1bbee7-1c74-442f-8aae-c889a611384c"
+    }
+  ]
+}

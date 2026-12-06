@@ -1,0 +1,65 @@
+[
+  {
+    "id": "0e4a5d506e5d44249705e44133c5726d",
+    "passed": true,
+    "result": {
+      "already_online_only": true,
+      "content_read": false,
+      "metadata": {
+        "logical_bytes": 75497600,
+        "allocated_bytes": 0,
+        "cloud_hresult": "0x0",
+        "cloud_info_available": true,
+        "on_disk_bytes": 0,
+        "validated_bytes": 0,
+        "modified_bytes": 0,
+        "pin_state": 2,
+        "in_sync_state": 1,
+        "file_id": 3377699721058341
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "920782a6dfb24ee6a7ca35ae31f5bfc6",
+    "passed": true,
+    "result": {
+      "already_online_only": true,
+      "content_read": false,
+      "metadata": {
+        "logical_bytes": 75497600,
+        "allocated_bytes": 0,
+        "cloud_hresult": "0x0",
+        "cloud_info_available": true,
+        "on_disk_bytes": 0,
+        "validated_bytes": 0,
+        "modified_bytes": 0,
+        "pin_state": 2,
+        "in_sync_state": 1,
+        "file_id": 2533274790926436
+      },
+      "passed": true
+    }
+  },
+  {
+    "id": "9f5989253e6f41de8c18a018dbf06354",
+    "passed": true,
+    "result": {
+      "already_online_only": true,
+      "content_read": false,
+      "metadata": {
+        "logical_bytes": 75497600,
+        "allocated_bytes": 0,
+        "cloud_hresult": "0x0",
+        "cloud_info_available": true,
+        "on_disk_bytes": 0,
+        "validated_bytes": 0,
+        "modified_bytes": 0,
+        "pin_state": 2,
+        "in_sync_state": 1,
+        "file_id": 3096224744347785
+      },
+      "passed": true
+    }
+  }
+]

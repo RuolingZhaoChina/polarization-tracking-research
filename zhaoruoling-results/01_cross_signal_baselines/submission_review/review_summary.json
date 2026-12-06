@@ -1,0 +1,19 @@
+{
+  "proposed_files": 46,
+  "new_files": 44,
+  "modified_files": 2,
+  "logical_upload_bytes": 3020937,
+  "logical_upload_MiB": 2.8809900283813477,
+  "largest_file": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_calibration_conditioning.csv",
+  "largest_file_bytes": 1431086,
+  "staged_files": 0,
+  "head": "e7959c1",
+  "all_proposed_paths_under_zhaoruoling_results": true,
+  "no_new_row_level_archives_in_proposal": true,
+  "no_proposed_raw_datasets_or_credentials": true,
+  "whitespace_findings": [],
+  "git_patch_bytes": 3107640,
+  "local_artifact_hash_manifest": "zhaoruoling-results/01_cross_signal_baselines/submission_metadata/local_artifacts.json",
+  "original_tracked_row_archive_note": "The pre-existing tracked Experiment31 row archive remains unchanged; no untracking/staging was performed.",
+  "proposed_patch_reverse_check_passed": true
+}

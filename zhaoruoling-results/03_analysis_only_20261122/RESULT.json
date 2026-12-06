@@ -1,0 +1,20 @@
+{
+  "status": "ANALYSIS_ONLY_COMPLETE",
+  "exploratory": true,
+  "original_benchmark_completed": 33,
+  "original_benchmark_registered": 90,
+  "original_benchmark_permanently_stopped": true,
+  "reduced_training_performed": false,
+  "matched_selected_development_pairs": 7,
+  "pretrained_h_higher_macro_mean_groups": 7,
+  "macro_mean_gap_min_deg": 27.033136883756985,
+  "macro_mean_gap_max_deg": 30.454265981422893,
+  "analysis_elapsed_seconds": 34.09309229999781,
+  "peak_process_working_set_bytes": 145940480,
+  "analysis_RSS_limit_bytes": 536870912,
+  "new_model_predictions_generated": 0,
+  "training_updates": 0,
+  "features_extracted": 0,
+  "files_deleted": 0,
+  "scientific_inputs_unchanged": true
+}

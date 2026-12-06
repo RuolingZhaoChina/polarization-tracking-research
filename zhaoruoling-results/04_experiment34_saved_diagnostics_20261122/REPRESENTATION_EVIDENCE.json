@@ -1,0 +1,49 @@
+{
+  "cache_metadata": {
+    "tag": "Pretrained",
+    "backbone_digest": "a862ae6ef5cc2fe4c31f8e1d4ab7b293a72895bc2c68f1676d7d476f6c278b33",
+    "origin_manifest_sha256": "c082eadaf180b35502d5c2f4f2b0d44ae752012f70fcbf52a04e7a7c3909616d",
+    "row_count": 1358212,
+    "rows_per_shard": 4096,
+    "shape_per_row": [
+      2,
+      3,
+      768
+    ],
+    "token_order": [
+      "H",
+      "Q"
+    ],
+    "channel_order": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "dtype": "float32",
+    "num_query_patches": 1,
+    "no_PAX_inputs": true,
+    "elapsed_seconds": 24981.580812700005
+  },
+  "past_feasibility_checks": 42,
+  "past_full_checks": 5793,
+  "relevant_recorded_full_checks": [
+    {
+      "check": "Pretrained_frozen_eval",
+      "passed": true
+    },
+    {
+      "check": "pretrained_registered_digest",
+      "passed": true
+    },
+    {
+      "check": "Pretrained_backbone_unchanged_after_extraction",
+      "passed": true
+    },
+    {
+      "check": "Pretrained_no_backbone_gradients",
+      "passed": true
+    }
+  ],
+  "feature_values_read": 0,
+  "limits": "Static code/metadata/ID checks and synthetic sentinels cannot independently prove every historical cached H value or its extraction. No model forward passes or feature recomputation authorized."
+}

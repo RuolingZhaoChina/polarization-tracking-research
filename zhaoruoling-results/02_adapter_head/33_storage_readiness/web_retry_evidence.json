@@ -1,0 +1,42 @@
+[
+    {
+        "Category":  "features",
+        "Filename":  "ex33-storage-canary-f8be576dee32-features.bin",
+        "VisibleInAuthenticatedWeb":  true,
+        "DownloadInvoked":  true,
+        "Method":  "Existing Edge tab via Windows UI Automation",
+        "Host":  "nuwildcat-my.sharepoint.com"
+    },
+    {
+        "Category":  "checkpoints",
+        "Filename":  "ex33-storage-canary-f8be576dee32-checkpoints.bin",
+        "VisibleInAuthenticatedWeb":  true,
+        "DownloadInvoked":  true,
+        "Method":  "Existing Edge tab via Windows UI Automation",
+        "Host":  "nuwildcat-my.sharepoint.com"
+    },
+    {
+        "Category":  "predictions",
+        "Filename":  "ex33-storage-canary-f8be576dee32-predictions.bin",
+        "VisibleInAuthenticatedWeb":  true,
+        "DownloadInvoked":  true,
+        "Method":  "Existing Edge tab via Windows UI Automation",
+        "Host":  "nuwildcat-my.sharepoint.com"
+    },
+    {
+        "Category":  "logs",
+        "Filename":  "ex33-storage-canary-f8be576dee32-logs.bin",
+        "VisibleInAuthenticatedWeb":  true,
+        "DownloadInvoked":  true,
+        "Method":  "Existing Edge tab via Windows UI Automation",
+        "Host":  "nuwildcat-my.sharepoint.com"
+    },
+    {
+        "Category":  "manifests",
+        "Filename":  "ex33-storage-canary-f8be576dee32-manifests.bin",
+        "VisibleInAuthenticatedWeb":  true,
+        "DownloadInvoked":  true,
+        "Method":  "Existing Edge tab via Windows UI Automation",
+        "Host":  "nuwildcat-my.sharepoint.com"
+    }
+]

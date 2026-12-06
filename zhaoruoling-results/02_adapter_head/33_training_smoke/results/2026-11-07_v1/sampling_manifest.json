@@ -1,0 +1,19 @@
+{
+  "seed": 400042,
+  "generator": "NumPy PCG64",
+  "draw_order": "recording then fitting-list index, per item per update",
+  "batch_shape": [
+    200,
+    128
+  ],
+  "sha256": "3cac1b44293b1c50211e14e2921c584089e446d90362e8ed8af6873230958627",
+  "draw_count_per_recording": [
+    5064,
+    5134,
+    5217,
+    5158,
+    5027
+  ],
+  "recording_probability": 0.2,
+  "shared_by_all_ten_candidates": true
+}

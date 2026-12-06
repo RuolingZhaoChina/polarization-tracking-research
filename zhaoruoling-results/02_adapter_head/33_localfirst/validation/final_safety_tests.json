@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "count": 7,
+  "checks": [
+    {
+      "check": "reclaim_refuses_unverified_primary",
+      "passed": true
+    },
+    {
+      "check": "reclaim_refuses_synced_but_unverified",
+      "passed": true
+    },
+    {
+      "check": "reclaim_refuses_synthetic_proof",
+      "passed": true
+    },
+    {
+      "check": "real_proof_authorizes_only_owned_replica_readback_NO_ACTION_EXECUTED",
+      "passed": true
+    },
+    {
+      "check": "queue_metadata_cap_20000",
+      "passed": true
+    },
+    {
+      "check": "run_CLI_refuses_before_final_approval",
+      "passed": true
+    },
+    {
+      "check": "no_benchmark_execution_created",
+      "passed": true
+    }
+  ],
+  "actual_file_reclaims": 0
+}

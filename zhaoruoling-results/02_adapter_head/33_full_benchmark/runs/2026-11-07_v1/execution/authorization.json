@@ -1,0 +1,34 @@
+{
+  "user_authorized_full_protocol_v3": true,
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "candidates": 90,
+  "arms": [
+    "Raw",
+    "Random-H",
+    "Random-Q",
+    "Pretrained-H",
+    "Pretrained-Q"
+  ],
+  "deployments": [
+    "D50",
+    "D60",
+    "D70"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "learning_rates": [
+    0.001,
+    0.003
+  ],
+  "updates": 5000,
+  "storage_config_sha256": "7cd2b45e3581015fc71e5ed0bcc5f43f6e1aea1e3f4e36abbbdb0650b74f2243",
+  "manifest_lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+  "source_files": {
+    "run_benchmark.py": "8cee8c18209e1e2ff3fa84280a726c30add3b7a9050a7fac784d3c89b30e240f",
+    "benchmark_io.py": "48c3cec97df5dfb11cb6456029edf74957bc613826377e95ed69a6c7d274c652",
+    "storage.py": "63f78366819e12778eedf03e5041037a88162e6300d725d3f9117efc0c774262"
+  }
+}

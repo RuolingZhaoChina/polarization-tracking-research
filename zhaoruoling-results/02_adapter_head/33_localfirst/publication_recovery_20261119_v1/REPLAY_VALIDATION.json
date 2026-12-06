@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "full_benchmark_started": false,
+  "prediction_comparison": {
+    "existing_path": "LOCAL_ARTIFACT/step2200_dev_raw.npy",
+    "existing_sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+    "replay_path": "LOCAL_ARTIFACT/isolated_replay_step2200_dev_raw.npy",
+    "replay_sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+    "shape": [
+      238000,
+      3
+    ],
+    "dtype": "float32",
+    "dtype_identical": true,
+    "array_exactly_equal": true,
+    "serialized_bytes_identical": true,
+    "max_absolute_difference": 0.0
+  },
+  "original_artifacts_audited": [
+    {
+      "category": "predictions",
+      "path": "LOCAL_ARTIFACT/step2200_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+      "mtime_ns": 1795007864245626600,
+      "original_receipt": {
+        "id": "792f5be496514b89b2c78af9069d661a",
+        "category": "predictions",
+        "relative": "Raw_D70_seed123_lr0.003/step2200_dev_raw.npy",
+        "path": "LOCAL_ARTIFACT/step2200_dev_raw.npy",
+        "temp": "LOCAL_ARTIFACT/.step2200_dev_raw.npy.792f5be496514b89b2c78af9069d661a.partial",
+        "bytes": 2856128,
+        "sha": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+        "state": "queued",
+        "replica": null,
+        "proof": null,
+        "error": null
+      }
+    }
+  ],
+  "prediction_receipt": {
+    "path": "LOCAL_ARTIFACT/step2200_dev_raw.npy",
+    "bytes": 2856128,
+    "sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+    "job": "792f5be496514b89b2c78af9069d661a",
+    "adopted_existing": true,
+    "provenance": "LOCAL_ARTIFACT/792f5be496514b89b2c78af9069d661a_beb59056d74b42f3b967080ea36f2348.json",
+    "remote_upload_verified": false
+  },
+  "metrics_receipt": {
+    "path": "LOCAL_ARTIFACT/step2200_dev_metrics.json",
+    "bytes": 3165,
+    "sha256": "7aa2d23e7012a945b5d5e48bc35a335d9dde9a890b02f93fc331cd66a6fb6ac7",
+    "job": "48121166c7c24219b4b77242cd3eac63",
+    "remote_upload_verified": false
+  },
+  "checkpoint_receipt": {
+    "path": "LOCAL_ARTIFACT/step2200.pt",
+    "bytes": 395912,
+    "sha256": "ba8f50473c2f98760bb12c201e7af390495265496269aec7897a71941e0b1dcd",
+    "job": "043d6c2854c643979f811b7af6a636a3",
+    "remote_upload_verified": false
+  },
+  "correct_head_optimizer_rng_saved": true,
+  "adamw_step": 2200,
+  "native_prediction_reload_parity": true,
+  "update2201_executed_in_isolation": true,
+  "update2201_loss_and_gradients": {
+    "coordinate_mse": 0.021877750754356384,
+    "gradient_norm_before_clip": 0.30219462513923645,
+    "gradient_norm_after_clip": 0.3021946320741342
+  },
+  "update2201_head_optimizer_rng_bitwise_equal": true,
+  "identical_adoption_test_passed": true,
+  "conflicting_versions_retained_test_passed": true,
+  "all_old_protected_hashes_reverified": true,
+  "completed_candidates_preserved": 15,
+  "saved_selections_preserved": 7,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "supervision_reads": [
+    {
+      "deployment": "D70",
+      "region": "fit",
+      "evaluation_authorized": false
+    },
+    {
+      "deployment": "D70",
+      "region": "dev",
+      "evaluation_authorized": false
+    }
+  ],
+  "deployment_evaluation_labels_read": false,
+  "wall_seconds": 27.112337800004752
+}

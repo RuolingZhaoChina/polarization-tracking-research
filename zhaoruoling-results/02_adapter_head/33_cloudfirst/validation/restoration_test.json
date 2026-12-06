@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "synthetic_shard_restored_from_fresh_cloud_download": true,
+  "restored_bytes": 75497600,
+  "restored_sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+  "shape": [
+    4096,
+    2,
+    3,
+    768
+  ],
+  "dtype": "float32",
+  "restored_checkpoint_from_independent_cloud_download": true,
+  "protected_checkpoint_head_optimizer_metadata_bitwise_equal": true,
+  "protected_checkpoint_never_evicted": true,
+  "checkpoint_update": 3900,
+  "checkpoint_sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+  "historical_rng_snapshot_present": false,
+  "benchmark_updates_executed": 0,
+  "acquisition": {
+    "method": "authenticated-onedrive-web-download",
+    "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+    "download_path": "LOCAL_ARTIFACT/0e4a5d506e5d44249705e44133c5726d.zip",
+    "archive_sha256": "7e80a4e310da3d1ec61d498fb3526bc6b6cc66dd154d256dab319ae8e0d818c7",
+    "acquired_at": 1794752430.7282534,
+    "fresh_download_after_eviction": true,
+    "archive_member": "0e4a5d506e5d44249705e44133c5726d/synthetic_00.npy"
+  }
+}

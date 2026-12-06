@@ -1,0 +1,39 @@
+[
+  {
+    "family": "Pretrained",
+    "result": {
+      "already_released": true,
+      "content_read": false
+    }
+  },
+  {
+    "family": "Random_42",
+    "result": {
+      "released": true,
+      "independent_verification_preceded_release": true,
+      "zero_local_data_readback_used": false,
+      "cloud_deleted": false,
+      "allocated_bytes_after": 0
+    }
+  },
+  {
+    "family": "Random_123",
+    "result": {
+      "released": true,
+      "independent_verification_preceded_release": true,
+      "zero_local_data_readback_used": false,
+      "cloud_deleted": false,
+      "allocated_bytes_after": 0
+    }
+  },
+  {
+    "family": "Random_2026",
+    "result": {
+      "released": true,
+      "independent_verification_preceded_release": true,
+      "zero_local_data_readback_used": false,
+      "cloud_deleted": false,
+      "allocated_bytes_after": 0
+    }
+  }
+]

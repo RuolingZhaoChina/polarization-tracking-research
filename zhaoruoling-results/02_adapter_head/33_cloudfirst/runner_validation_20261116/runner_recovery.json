@@ -1,0 +1,342 @@
+{
+  "passed": true,
+  "validation_only": true,
+  "actual_methods": [
+    "LocalStore.bytes/json/numpy/file",
+    "LocalResume.restore",
+    "LocalResume.evaluate_locked",
+    "Benchmark.predict",
+    "Features.get/close"
+  ],
+  "checks": [
+    {
+      "name": "Pretrained_verified_replica_release",
+      "passed": true
+    },
+    {
+      "name": "Pretrained_cold_before_runner_evaluation",
+      "passed": true
+    },
+    {
+      "name": "Random_42_verified_replica_release",
+      "passed": true
+    },
+    {
+      "name": "Random_42_cold_before_runner_evaluation",
+      "passed": true
+    },
+    {
+      "name": "Random_123_verified_replica_release",
+      "passed": true
+    },
+    {
+      "name": "Random_123_cold_before_runner_evaluation",
+      "passed": true
+    },
+    {
+      "name": "Random_2026_verified_replica_release",
+      "passed": true
+    },
+    {
+      "name": "Random_2026_cold_before_runner_evaluation",
+      "passed": true
+    },
+    {
+      "name": "actual_runner_restore_update3900",
+      "passed": true
+    },
+    {
+      "name": "actual_runner_head_restore_bitwise",
+      "passed": true
+    },
+    {
+      "name": "actual_runner_optimizer_restore_bitwise",
+      "passed": true
+    },
+    {
+      "name": "actual_runner_log_prefix_3900",
+      "passed": true
+    },
+    {
+      "name": "next_frozen_minibatch_128",
+      "passed": true
+    },
+    {
+      "name": "minibatch_manifest_SHA_pinned",
+      "passed": true
+    },
+    {
+      "name": "new_checkpoint_RNG_roundtrip",
+      "passed": true
+    },
+    {
+      "name": "RNG_weights_only_load_supported",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D50_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D50_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D50_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D60_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D60_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D60_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D70_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D70_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Raw_D70_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D50_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D50_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D50_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D60_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D60_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D60_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D70_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D70_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-H_D70_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D50_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D50_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D50_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D60_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D60_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D60_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D70_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D70_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Pretrained-Q_D70_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D50_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D60_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D70_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D50_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D60_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D70_seed42_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D50_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D60_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D70_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D50_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D60_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D70_seed123_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D50_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D60_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-H_D70_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D50_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D60_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "native_evaluation_final/Random-Q_D70_seed2026_independent_metrics",
+      "passed": true
+    },
+    {
+      "name": "all45_synthetic_evaluations_finalized",
+      "passed": true
+    },
+    {
+      "name": "no_label_reads_before_selection_lock",
+      "passed": true
+    },
+    {
+      "name": "all_four_families_restored_in_native_evaluation",
+      "passed": true
+    },
+    {
+      "name": "all_four_eval_caches_safely_released",
+      "passed": true
+    },
+    {
+      "name": "no_open_reader_leases",
+      "passed": true
+    },
+    {
+      "name": "protected_checkpoint_not_evicted",
+      "passed": true
+    },
+    {
+      "name": "prediction_restoration_bitwise",
+      "passed": true
+    }
+  ],
+  "eval_feature_restorations": [
+    {
+      "family": "Pretrained",
+      "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "download_proof": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3"
+    },
+    {
+      "family": "Random_42",
+      "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "download_proof": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa"
+    },
+    {
+      "family": "Random_123",
+      "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "download_proof": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70"
+    },
+    {
+      "family": "Random_2026",
+      "sha256": "95186aaa0cb08188d26aca2554ec561f36f9de54f0eaba1ae58e9746dd98bfd4",
+      "download_proof": "95186aaa0cb08188d26aca2554ec561f36f9de54f0eaba1ae58e9746dd98bfd4"
+    }
+  ],
+  "eval_turnovers": [
+    {
+      "family": "Pretrained",
+      "local_feature_shards_evicted": 1,
+      "independently_verified": true
+    },
+    {
+      "family": "Random_42",
+      "local_feature_shards_evicted": 1,
+      "independently_verified": true
+    },
+    {
+      "family": "Random_123",
+      "local_feature_shards_evicted": 1,
+      "independently_verified": true
+    },
+    {
+      "family": "Random_2026",
+      "local_feature_shards_evicted": 1,
+      "independently_verified": true
+    }
+  ],
+  "synthetic_selected_evaluations": 45,
+  "real_deployment_labels_accessed": false,
+  "optimizer_steps": 0,
+  "protected_checkpoint_update": 3900,
+  "historical_RNG_saved": false,
+  "new_checkpoint_RNG_serialization_passed": true,
+  "next_frozen_minibatch_SHA256": "60cdc2e515f5647b6241e57abe127a657a43ad0493df9619bc8645788feac522",
+  "free_bytes": {
+    "C": 105818103808,
+    "D": 117929279488
+  },
+  "seconds": 465.5493036999833,
+  "scope_limit": "One actual-size synthetic shard per family; real full-family peak capacity checked separately from frozen row counts. No predictive findings or training benchmark execution."
+}

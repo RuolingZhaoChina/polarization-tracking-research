@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "protected_file_count": 3677,
+  "failures": [],
+  "retained_fixture_families": 4,
+  "referenced_duplicate_downloads_retained": 298,
+  "validation_zips_preserved": 3,
+  "obsolete_cache_checkpoint_preserved": [
+    "LOCAL_ARTIFACT/protected_step3900.pt"
+  ],
+  "protected_recovery_checkpoints": {
+    "2100": "bb8c87c1505c48eadbec80a75d4e7544f8681479e31e8ec955f482b5332ecd0a",
+    "3900": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1"
+  },
+  "protocol_and_73_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "logical_bytes_removed": {
+    "C:": 2441213974,
+    "D:": 658595415
+  },
+  "measured_free_space_gain": {
+    "C": 2443292672,
+    "D": 660721664
+  },
+  "free_after_deletion": {
+    "D": 120407760896,
+    "C": 105560502272
+  },
+  "no_oneDrive_changes": true,
+  "no_training_or_browser_launches": true,
+  "no_staging_commits_or_pushes": true
+}

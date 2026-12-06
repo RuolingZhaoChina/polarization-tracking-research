@@ -1,0 +1,23 @@
+{
+  "status": "running",
+  "stage": "development_inference",
+  "registered_candidates": 90,
+  "completed_candidates": 15,
+  "completed_optimizer_updates": 77200,
+  "completed_checkpoints": 771,
+  "selections_locked": false,
+  "scientific_conclusion": null,
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "process_id": 51400,
+  "candidate": "Raw_D70_seed123_lr0.003",
+  "update": 2200,
+  "backup_independent": true,
+  "elapsed_seconds": 17238.333903499995,
+  "peak_rss_bytes": 398188544,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 103079804928,
+    "LOCAL_ARTIFACT/": 116400812032
+  },
+  "inference_rows": 229376,
+  "inference_total": 238000
+}

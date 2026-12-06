@@ -1,0 +1,9 @@
+{
+    "tag":  "v7.7.0",
+    "published_at":  "2026-11-10T20:18:47Z",
+    "asset_name":  "PowerShell-7.7.0-win-x64.zip",
+    "download_url":  "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0-win-x64.zip",
+    "checksum_url":  "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/hashes.sha256",
+    "release_url":  "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0",
+    "size":  115330228
+}

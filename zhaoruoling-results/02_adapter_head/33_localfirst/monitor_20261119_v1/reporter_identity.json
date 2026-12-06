@@ -1,0 +1,11 @@
+{
+  "pid": 43668,
+  "parent_pid": 5296,
+  "created": 1795101755.49181,
+  "interval_seconds": 30,
+  "worker_pid": 52112,
+  "original_monitor_pid": 52440,
+  "report": "LOCAL_ARTIFACT/PROGRESS.md",
+  "automatic_restart": false,
+  "browser_automation": false
+}

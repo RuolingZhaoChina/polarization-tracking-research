@@ -1,0 +1,10 @@
+{
+  "time": 1795169693.929209,
+  "experiment_processes_active": [],
+  "all_training_backup_verifier_monitor_services_stopped": true,
+  "pid52112_alive": false,
+  "existing_pause_marker_present": true,
+  "verification_helper_is_excluded_and_will_exit": true,
+  "Windows_restart_initiated": false,
+  "existing_artifacts_deleted_moved_or_modified": false
+}

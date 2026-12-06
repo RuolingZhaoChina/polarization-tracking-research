@@ -1,0 +1,11 @@
+{
+    "console_host_pid":  55356,
+    "scope":  "Files.ReadWrite",
+    "interactive_only":  true,
+    "default_microsoft_application":  true,
+    "client_id_supplied":  false,
+    "explicit_console_host":  true,
+    "post_authentication_northwestern_tenant_check_unchanged":  true,
+    "source_script_sha256":  "9605E68CF0AD42BFE3086C1C292FFA54FE245C824A136520EE89E85881F34B55",
+    "started_utc":  "2026-11-17T15:21:00.0814033Z"
+}

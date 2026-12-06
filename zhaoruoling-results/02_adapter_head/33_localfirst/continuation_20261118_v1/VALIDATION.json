@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "benchmark_started": false,
+  "isolated_optimizer_updates": 300,
+  "checkpoint_reproduction": "2000 -> 2100 bitwise head and AdamW",
+  "continuation_log_match": "2101..2200 exact MSE and gradient norms",
+  "continuation_head_bitwise_equal": true,
+  "continuation_optimizer_bitwise_equal": true,
+  "prediction_bitwise_equal": true,
+  "native_checkpoint_prediction_parity": true,
+  "saved_rng_restored_exactly": true,
+  "actual_restore_helper_tested": true,
+  "actual_candidate_skip_loop_tested": true,
+  "completed_candidates_skipped": 15,
+  "saved_selections_preserved": 7,
+  "development_score_count": 71,
+  "immutable_writer_overwrite_rejected": true,
+  "preserved_files_rehashed_after_test": 2455,
+  "interrupted_log_preserved": "LOCAL_ARTIFACT/interrupted_log_through_2200.csv",
+  "next_candidate": "Raw_D70_seed123_lr0.003",
+  "restored_update": 2100,
+  "next_update": 2101,
+  "remaining_candidates": 75,
+  "remaining_optimizer_updates": 372900,
+  "protocol_and_manifests_unchanged": true,
+  "evaluation_labels_read": false,
+  "supervision_reads": [
+    {
+      "deployment": "D70",
+      "region": "fit",
+      "evaluation_authorized": false
+    }
+  ],
+  "admission": {
+    "passed": true,
+    "completed_candidates": 15,
+    "saved_selections": 7,
+    "next_candidate": "Raw_D70_seed123_lr0.003",
+    "next_update": 2101,
+    "free_bytes": {
+      "LOCAL_ARTIFACT/": 103508389888,
+      "LOCAL_ARTIFACT/": 119748861952
+    },
+    "files_verified": 2455,
+    "manifests": {
+      "count": 73,
+      "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+      "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+    }
+  },
+  "wall_seconds": 70.05704239999977,
+  "source_sha256": {
+    "continuation.py": "d994b4a7c0d572f5dfab828a0412a7a24dd4c5d16645b27253da19a9cb54f4ab",
+    "validate_continuation.py": "c3136a176fe5b77b337a16f627e47d8ff08df2ec6fb8c06ed57078cdfb1a4205"
+  }
+}

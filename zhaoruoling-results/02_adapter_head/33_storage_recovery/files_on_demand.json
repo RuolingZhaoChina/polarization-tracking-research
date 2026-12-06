@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "scope": "Only the new features canary, after independent web SHA verification; no original artifact released",
+  "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\features\\2026-11-09-recovery-v1\\nested\\task\\features.npy",
+  "before": {
+    "logical_bytes": 1664,
+    "allocated_bytes": 4096,
+    "cloud_hresult": "0x0",
+    "cloud_info_available": true,
+    "on_disk_bytes": 1664,
+    "validated_bytes": 1664,
+    "modified_bytes": 0,
+    "pin_state": 0,
+    "in_sync_state": 1,
+    "file_id": 6192449487951549
+  },
+  "zero_local_bytes": {
+    "logical_bytes": 1664,
+    "allocated_bytes": 0,
+    "cloud_hresult": "0x0",
+    "cloud_info_available": true,
+    "on_disk_bytes": 0,
+    "validated_bytes": 0,
+    "modified_bytes": 0,
+    "pin_state": 2,
+    "in_sync_state": 1,
+    "file_id": 6192449487951549
+  },
+  "after_authenticated_provider_hydration": {
+    "logical_bytes": 1664,
+    "allocated_bytes": 4096,
+    "cloud_hresult": "0x0",
+    "cloud_info_available": true,
+    "on_disk_bytes": 1664,
+    "validated_bytes": 1664,
+    "modified_bytes": 0,
+    "pin_state": 0,
+    "in_sync_state": 1,
+    "file_id": 6192449487951549
+  },
+  "sha256": "336375fd1909774b5cc0bbdea20865dc537ea562b4ade5e32910f44c07d59cb8",
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 103168720896,
+    "LOCAL_ARTIFACT/": 110960242688
+  },
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  }
+}

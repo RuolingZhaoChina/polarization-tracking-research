@@ -1,0 +1,125 @@
+{
+  "objects": [
+    {
+      "id": "0e4a5d506e5d44249705e44133c5726d",
+      "path": "LOCAL_ARTIFACT/synthetic_00.npy",
+      "bytes": 75497600,
+      "sha": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "identity": "{\"dtype\": \"float32\", \"seed\": 20261114, \"shape\": [4096, 2, 3, 768], \"synthetic_storage_test\": true}",
+      "kind": "feature",
+      "pinned": 1,
+      "protected": 0,
+      "state": "REMOTE_VERIFIED",
+      "proof": "{\"bytes\": 75497600, \"sha256\": \"bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3\", \"download\": \"LOCAL_ARTIFACT/", \"acquisition\": {\"method\": \"authenticated-onedrive-web-download\", \"cloud_url\": \"PRIVATE_CLOUD_LOCATION_REDACTED \"download_path\": \"LOCAL_ARTIFACT/", \"archive_sha256\": \"02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d\", \"acquired_at\": 1794751988.9821782, \"archive_member\": \"cloudfirst-validation-20261114/0e4a5d506e5d44249705e44133c5726d/synthetic_00.npy\"}, \"verified_at\": 1794751989.707232, \"independent_cloud\": true}"
+    },
+    {
+      "id": "920782a6dfb24ee6a7ca35ae31f5bfc6",
+      "path": "LOCAL_ARTIFACT/synthetic_01.npy",
+      "bytes": 75497600,
+      "sha": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "identity": "{\"dtype\": \"float32\", \"seed\": 20261115, \"shape\": [4096, 2, 3, 768], \"synthetic_storage_test\": true}",
+      "kind": "feature",
+      "pinned": 1,
+      "protected": 0,
+      "state": "REMOTE_VERIFIED",
+      "proof": "{\"bytes\": 75497600, \"sha256\": \"780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa\", \"download\": \"LOCAL_ARTIFACT/", \"acquisition\": {\"method\": \"authenticated-onedrive-web-download\", \"cloud_url\": \"PRIVATE_CLOUD_LOCATION_REDACTED \"download_path\": \"LOCAL_ARTIFACT/", \"archive_sha256\": \"02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d\", \"acquired_at\": 1794751988.9821782, \"archive_member\": \"cloudfirst-validation-20261114/920782a6dfb24ee6a7ca35ae31f5bfc6/synthetic_01.npy\"}, \"verified_at\": 1794751990.445242, \"independent_cloud\": true}"
+    },
+    {
+      "id": "9f5989253e6f41de8c18a018dbf06354",
+      "path": "LOCAL_ARTIFACT/synthetic_02.npy",
+      "bytes": 75497600,
+      "sha": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "identity": "{\"dtype\": \"float32\", \"seed\": 20261116, \"shape\": [4096, 2, 3, 768], \"synthetic_storage_test\": true}",
+      "kind": "feature",
+      "pinned": 1,
+      "protected": 0,
+      "state": "REMOTE_VERIFIED",
+      "proof": "{\"bytes\": 75497600, \"sha256\": \"4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70\", \"download\": \"LOCAL_ARTIFACT/", \"acquisition\": {\"method\": \"authenticated-onedrive-web-download\", \"cloud_url\": \"PRIVATE_CLOUD_LOCATION_REDACTED \"download_path\": \"LOCAL_ARTIFACT/", \"archive_sha256\": \"02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d\", \"acquired_at\": 1794751988.9821782, \"archive_member\": \"cloudfirst-validation-20261114/9f5989253e6f41de8c18a018dbf06354/synthetic_02.npy\"}, \"verified_at\": 1794751991.1900346, \"independent_cloud\": true}"
+    },
+    {
+      "id": "07ebacde67b445b78db92e974fe9678a",
+      "path": "LOCAL_ARTIFACT/protected_step3900.pt",
+      "bytes": 381454,
+      "sha": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+      "identity": "{\"candidate\": \"Raw_D50_seed123_lr0.001\", \"historical_rng_saved\": false, \"update\": 3900}",
+      "kind": "checkpoint",
+      "pinned": 1,
+      "protected": 1,
+      "state": "REMOTE_VERIFIED",
+      "proof": "{\"bytes\": 381454, \"sha256\": \"834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1\", \"download\": \"LOCAL_ARTIFACT/", \"acquisition\": {\"method\": \"authenticated-onedrive-web-download\", \"cloud_url\": \"PRIVATE_CLOUD_LOCATION_REDACTED \"download_path\": \"LOCAL_ARTIFACT/", \"archive_sha256\": \"02f7c4aab582b64c18ce516aa637bc483cecc0c0d5009870079b857ae93b631d\", \"acquired_at\": 1794751988.9821782, \"archive_member\": \"cloudfirst-validation-20261114/07ebacde67b445b78db92e974fe9678a/protected_step3900.pt\"}, \"verified_at\": 1794751991.2583413, \"independent_cloud\": true}"
+    }
+  ],
+  "readers": [],
+  "events": [
+    {
+      "seq": 1,
+      "object_id": "0e4a5d506e5d44249705e44133c5726d",
+      "event": "registered",
+      "detail": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "stamp": 1794751167.225348
+    },
+    {
+      "seq": 2,
+      "object_id": "920782a6dfb24ee6a7ca35ae31f5bfc6",
+      "event": "registered",
+      "detail": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "stamp": 1794751167.7197852
+    },
+    {
+      "seq": 3,
+      "object_id": "9f5989253e6f41de8c18a018dbf06354",
+      "event": "registered",
+      "detail": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "stamp": 1794751168.2335243
+    },
+    {
+      "seq": 4,
+      "object_id": "07ebacde67b445b78db92e974fe9678a",
+      "event": "registered",
+      "detail": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+      "stamp": 1794751168.373322
+    },
+    {
+      "seq": 5,
+      "object_id": "0e4a5d506e5d44249705e44133c5726d",
+      "event": "remote-verified",
+      "detail": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "stamp": 1794751989.7130115
+    },
+    {
+      "seq": 6,
+      "object_id": "920782a6dfb24ee6a7ca35ae31f5bfc6",
+      "event": "remote-verified",
+      "detail": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+      "stamp": 1794751990.4492679
+    },
+    {
+      "seq": 7,
+      "object_id": "9f5989253e6f41de8c18a018dbf06354",
+      "event": "remote-verified",
+      "detail": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+      "stamp": 1794751991.191698
+    },
+    {
+      "seq": 8,
+      "object_id": "07ebacde67b445b78db92e974fe9678a",
+      "event": "remote-verified",
+      "detail": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+      "stamp": 1794751991.2608716
+    },
+    {
+      "seq": 9,
+      "object_id": "0e4a5d506e5d44249705e44133c5726d",
+      "event": "evicted-after-independent-verification",
+      "detail": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "stamp": 1794752078.2505372
+    },
+    {
+      "seq": 10,
+      "object_id": "0e4a5d506e5d44249705e44133c5726d",
+      "event": "restored-and-verified",
+      "detail": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+      "stamp": 1794752432.5116487
+    }
+  ]
+}

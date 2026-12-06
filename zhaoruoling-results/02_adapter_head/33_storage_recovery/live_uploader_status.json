@@ -1,0 +1,16 @@
+{
+  "job": "5849fbf7c100468694abf3ae11948ef0",
+  "state": "uploading",
+  "local_bundle": "LOCAL_ARTIFACT/nested-canary-bundle.zip",
+  "bundle_sha256": "058fb7dfb70f219bf27de52f5dfad0dfa9be0f33986bd12a08a005c4ab22e6d7",
+  "remote_publication": {
+    "transport": "onedrive-sync-plus-browser",
+    "local_publish_path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\2026-11-09-recovery-v1\\immutable-uploader\\5849fbf7c100468694abf3ae11948ef0.zip",
+    "sha256": "058fb7dfb70f219bf27de52f5dfad0dfa9be0f33986bd12a08a005c4ab22e6d7",
+    "bytes": 8892,
+    "remote_upload_verified": false
+  },
+  "remote_verified": false,
+  "reason": "Sync client is not connected; independent authenticated web readback has not succeeded",
+  "local_copies_released": false
+}

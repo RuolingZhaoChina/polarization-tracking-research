@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "named_checks": 197,
+  "per_update_checks": 2000,
+  "ten_candidates_200_updates_each": true,
+  "all_saved_run_checksums_verified": true,
+  "local_feature_cache_checksums_verified": true,
+  "twenty_checkpoints_verified": true,
+  "saved_script_matches_execution": true,
+  "twenty_dev_metric_records_640_targets_each": true,
+  "existing_file_hashes_match": 236,
+  "protocol_unchanged": true,
+  "index_empty": true,
+  "deployment_labels_extracted": 0,
+  "deployment_labels_scored": 0,
+  "full_benchmark_started": false
+}

@@ -1,0 +1,3 @@
+{"utc": "2026-11-09T14:52:35.641145+00:00", "job": "5c671d62ba78405194bd01d8e6acffc4", "state": "local-verified", "bytes": 368, "sha256": "7da0ca0295398a4f989b27676d7561808dd7ed4a898d6e2b1ee29eaead064328"}
+{"utc": "2026-11-09T14:52:36.025125+00:00", "job": "5c671d62ba78405194bd01d8e6acffc4", "state": "uploading", "transport": "SIMULATED-FAILURE"}
+{"utc": "2026-11-09T14:52:36.197740+00:00", "job": "5c671d62ba78405194bd01d8e6acffc4", "state": "uploading", "blocked": true, "error_type": "UploadBlocked"}

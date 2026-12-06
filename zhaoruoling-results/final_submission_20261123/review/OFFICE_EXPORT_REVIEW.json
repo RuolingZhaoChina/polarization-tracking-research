@@ -1,0 +1,33 @@
+{
+  "exports": [
+    {
+      "file": "01_Research_Report.docx",
+      "pdf": "01_Research_Report.pdf",
+      "renderer": "Independent ReportLab typesetting of DOCX paragraphs/tables/images; not native Word pagination"
+    },
+    {
+      "file": "03_Executive_Summary.docx",
+      "pdf": "03_Executive_Summary.pdf",
+      "renderer": "Independent ReportLab typesetting of DOCX paragraphs/tables/images; not native Word pagination"
+    },
+    {
+      "file": "04_Five_Minute_Speaking_Script.docx",
+      "pdf": "04_Five_Minute_Speaking_Script.pdf",
+      "renderer": "Independent ReportLab typesetting of DOCX paragraphs/tables/images; not native Word pagination"
+    },
+    {
+      "file": "05_Results_Appendix_Guide.docx",
+      "pdf": "05_Results_Appendix_Guide.pdf",
+      "renderer": "Independent ReportLab typesetting of DOCX paragraphs/tables/images; not native Word pagination"
+    },
+    {
+      "file": "02_Professor_Presentation.pptx",
+      "pdf": "02_Professor_Presentation.pdf",
+      "renderer": "Independent ReportLab render of slide geometry/text/images; not native PowerPoint rendering"
+    }
+  ],
+  "native_office_export_completed": false,
+  "native_export_limitation": "Word COM opened generated documents but explicit layout/PDF export remained unresponsive. Only own exports were canceled gracefully; editable files preserved.",
+  "fallback_renderer": "ReportLab 4.2.5; PDF content and page geometry checked independently",
+  "text_overflows": []
+}

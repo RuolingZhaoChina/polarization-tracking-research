@@ -1,0 +1,15 @@
+{
+  "author": "Ruoling Zhao (\u8d75\u82e5\u4f36)",
+  "date": "23 November 2026",
+  "spoken_word_count": 581,
+  "estimated_words_per_minute": 116.2,
+  "slides": 8,
+  "versions": {
+    "python_docx": "1.2.0",
+    "python_pptx": "1.0.2",
+    "matplotlib": "3.11.2",
+    "numpy": "1.26.4"
+  },
+  "models_loaded": false,
+  "training_updates": 0
+}

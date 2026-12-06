@@ -1,0 +1,10 @@
+{
+    "powershell_pid":  20816,
+    "runtime":  "Microsoft-signed portable PowerShell 7.7.0",
+    "scope":  "Files.ReadWrite",
+    "interactive_browser_only":  true,
+    "default_application_unchanged":  true,
+    "client_id_supplied":  false,
+    "script_sha256":  "78E587434174BB42C0FB796B5C6926F48607488F4726C9F1AF4EB841ED2C561E",
+    "started_utc":  "2026-11-17T14:46:25.5580477Z"
+}

@@ -1,0 +1,9 @@
+{
+    "version":  "v7.7.0",
+    "archive_sha256":  "7C74E03B20A75B59715847439D046A6214B1863EE79B187872980F139BB4A05F",
+    "matches_official_release_checksum":  true,
+    "signature_status":  "Valid",
+    "signer":  "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+    "portable_only":  true,
+    "system_installation_changed":  false
+}

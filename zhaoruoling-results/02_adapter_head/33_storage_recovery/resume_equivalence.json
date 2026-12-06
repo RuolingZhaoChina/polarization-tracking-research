@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "scope": "Isolated implementation replay, not a benchmark candidate or model-selection result",
+  "source_checkpoint": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\Raw_D50_seed123_lr0.001\\step3900.pt",
+  "source_checkpoint_sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+  "reproduced_saved_checkpoint_bitwise_from_update": 3800,
+  "reproduced_to_update": 3900,
+  "original_log_rows_matched": "3801..3943",
+  "resume_equivalence_updates": "3901..3943",
+  "isolated_replay_optimizer_updates": 186,
+  "head_state_bitwise_equal": true,
+  "adamw_state_bitwise_equal": true,
+  "prediction_bitwise_equal": true,
+  "native_saved_prediction_parity": true,
+  "historical_rng_states_saved": false,
+  "rng_recovery_assessment": "Raw head has only Linear/GELU; frozen minibatches; no scheduler, dropout, shuffle, stochastic transforms or gradient accumulation. Replay consumes no Torch/NumPy/Python RNG. Deliberately different RNG states yield bitwise identical continuation. Historical RNG state cannot be reconstructed but is irrelevant to this candidate continuation.",
+  "backbone_loaded_or_trained": false,
+  "evaluation_labels_read": false,
+  "supervision_reads": [
+    {
+      "deployment": "D50",
+      "region": "fit",
+      "evaluation_authorized": false
+    }
+  ],
+  "torch_version": "2.4.1+cpu",
+  "threads": 4,
+  "float_precision": "float32",
+  "wall_seconds": 4.645161600026768,
+  "rss_bytes": 380268544,
+  "frozen_manifests_after": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "benchmark_started": false
+}

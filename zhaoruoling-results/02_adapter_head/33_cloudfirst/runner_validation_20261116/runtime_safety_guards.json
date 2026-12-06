@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "C_floor_blocks_admission",
+      "passed": true
+    },
+    {
+      "name": "D_floor_blocks_admission",
+      "passed": true
+    },
+    {
+      "name": "queue_rejects_before_artifact_write",
+      "passed": true
+    }
+  ],
+  "only_test_instances_changed": true,
+  "persistent_configuration_changed": false,
+  "training_updates": 0
+}

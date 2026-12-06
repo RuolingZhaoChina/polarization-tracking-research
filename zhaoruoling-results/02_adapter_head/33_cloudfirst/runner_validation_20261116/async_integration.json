@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "separate_producer_and_backup_processes",
+      "passed": true
+    },
+    {
+      "name": "uploads_overlap_active_producer",
+      "passed": true
+    },
+    {
+      "name": "all6_handoffs_await_independent_readback",
+      "passed": true
+    },
+    {
+      "name": "partial_transfer_retained",
+      "passed": true
+    },
+    {
+      "name": "primary_retained_after_interrupt",
+      "passed": true
+    },
+    {
+      "name": "resume_appended_without_replacing_prefix",
+      "passed": true
+    }
+  ],
+  "published": [
+    {
+      "job": "6516d9f5ebc54e508977c1a636a1be87",
+      "catalog_id": "f21b569da1eb443795f8d8ed44d7edd8",
+      "target": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\f21b569da1eb443795f8d8ed44d7edd8\\0.bin",
+      "sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "bytes": 65536,
+      "published_at": 1794836778.2788815
+    },
+    {
+      "job": "cd26e1f716464b16b977f3b9c36df042",
+      "catalog_id": "7c6b8dc9512c4b238a26dbe524e6b085",
+      "target": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\7c6b8dc9512c4b238a26dbe524e6b085\\1.bin",
+      "sha256": "916b144867c340614f515c7b0e5415c74832d899c05264ded2a277a6e81d81ff",
+      "bytes": 65536,
+      "published_at": 1794836783.4628797
+    },
+    {
+      "job": "e93cf9a6fed34f01a5034ee2d2af275b",
+      "catalog_id": "b8e674954c634b60a18522b271662ac6",
+      "target": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\b8e674954c634b60a18522b271662ac6\\2.bin",
+      "sha256": "da1acff5c9defdd68bfa1435c4b43e8d43ed10fcc7cbcb77a85c4482d5f5bda3",
+      "bytes": 65536,
+      "published_at": 1794836785.8556976
+    },
+    {
+      "job": "4e5cf61eec814f5aae7425ab5d1fdbde",
+      "catalog_id": "2de9785d8e8d40c2a03b6ed0a0c73f2b",
+      "target": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\2de9785d8e8d40c2a03b6ed0a0c73f2b\\3.bin",
+      "sha256": "3af3f1d870212fe8fcfe6eb321fd14d009bccc953fce3f59f698f0c446a1a39a",
+      "bytes": 65536,
+      "published_at": 1794836802.4971802
+    },
+    {
+      "job": "67baf333e0d04a90befa1277e2f4f894",
+      "catalog_id": "ba028baabc8d41ee98b222c8e3d050d6",
+      "target": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\ba028baabc8d41ee98b222c8e3d050d6\\4.bin",
+      "sha256": "ac32e587c08925897c80a703080b055606911082361fbb25198873cfca8b72d0",
+      "bytes": 65536,
+      "published_at": 1794836809.1369765
+    },
+    {
+      "job": "ea7f9fadfa2146f2902e89f13c53e9af",
+      "catalog_id": "efb5c7fa86e54531ae2495cb196484e8",
+      "target": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\efb5c7fa86e54531ae2495cb196484e8\\5.bin",
+      "sha256": "ac5f57d984b20f78b36a294e26cc99512a1196eb96e4c30d7cec153813e93e1b",
+      "bytes": 65536,
+      "published_at": 1794836815.7388
+    },
+    {
+      "job": "fe20da6e9a594061af9540249bfc8942",
+      "catalog_id": "16e579c6ad714f3eae262fcf43df539a",
+      "target": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\16e579c6ad714f3eae262fcf43df539a\\interrupted-transfer.bin",
+      "sha256": "cf3484261401fd0c2934d9a899c9061302ccf0563f7d9458005562713722376e",
+      "bytes": 5242880
+    }
+  ],
+  "retained_partial_bytes_before_resume": 4194304,
+  "remote_verification_claimed": false,
+  "all_sources_retained": true,
+  "training_updates": 0
+}

@@ -1,0 +1,6 @@
+{
+  "error": "Shared safety stop: {\n  \"role\": \"uploader\",\n  \"error\": \"[WinError 5] \\u62d2\\u7edd\\u8bbf\\u95ee\\u3002: 'LOCAL_ARTIFACT/uploader_status.json.19944.new' -> 'LOCAL_ARTIFACT/uploader_status.json'\",\n  \"utc_epoch\": 1794840490.8327,\n  \"automatic_retry\": false,\n  \"training_must_stop\": true\n}",
+  "traceback": "Traceback (most recent call last):\n  File \"LOCAL_ARTIFACT/", line 104, in <module>\n    try:(uploader if role=='uploader' else verifier)()\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 88, in verifier\n    check_stop();cleanup_restored_readbacks(service)\n    ^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 25, in check_stop\n    R.require(not STOP.exists(),'Shared safety stop: '+(STOP.read_text(encoding='utf-8') if STOP.exists() else ''))\n  File \"LOCAL_ARTIFACT/", line 9, in require\n    if not ok:raise SafetyError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^\nlocal_store.SafetyError: Shared safety stop: {\n  \"role\": \"uploader\",\n  \"error\": \"[WinError 5] \\u62d2\\u7edd\\u8bbf\\u95ee\\u3002: 'LOCAL_ARTIFACT/uploader_status.json.19944.new' -> 'LOCAL_ARTIFACT/uploader_status.json'\",\n  \"utc_epoch\": 1794840490.8327,\n  \"automatic_retry\": false,\n  \"training_must_stop\": true\n}\n",
+  "pid": 44144,
+  "time": 1794840491.669873
+}

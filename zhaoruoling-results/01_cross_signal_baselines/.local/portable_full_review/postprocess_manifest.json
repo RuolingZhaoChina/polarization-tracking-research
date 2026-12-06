@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-11-06T09:21:29.331321+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "matplotlib": "3.11.2"
+  },
+  "postprocess_source_sha256": "1223bece66615742f53a24dc5e58b4dcbbd91229522bd9e50acbd953046d1cc5",
+  "raw_inputs": {
+    "100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat": {
+      "rows": 100000,
+      "cutoff_exclusive": 80000,
+      "predictions_per_stride": 29999,
+      "sha256": "b0b8c43819c1c5a7e2727a7c5ba41451743bf123f1f3d34e179f0eeb6470be05"
+    },
+    "400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat": {
+      "rows": 400000,
+      "cutoff_exclusive": 320000,
+      "predictions_per_stride": 119999,
+      "sha256": "5e8b0b680b896b853519f64b5bb4495af1fc30a6daf1766b333800b154785ed2"
+    },
+    "400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat": {
+      "rows": 400000,
+      "cutoff_exclusive": 320000,
+      "predictions_per_stride": 119999,
+      "sha256": "9929b45ccbba99f5d9fda4014134c34ead14deccc409c23f11cc82378b71576b"
+    },
+    "400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat": {
+      "rows": 400000,
+      "cutoff_exclusive": 320000,
+      "predictions_per_stride": 119999,
+      "sha256": "f6d4098101884dd165ad16181714937f1dc08c8980e4744b0d6e66f28cf31771"
+    },
+    "400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat": {
+      "rows": 400000,
+      "cutoff_exclusive": 320000,
+      "predictions_per_stride": 119999,
+      "sha256": "d416a492485cb66adc8f2bf90d1cfd0996e08eb759b120340fb7cef4beaffa39"
+    }
+  },
+  "run_input_sha256": {
+    "experiment31/31_calibration_conditioning.csv": "ffc66e6bb6e8bc901c8514d3a312a59411ea3bcb8413f6b35d745b2100653121",
+    "experiment31/31_correlations.csv": "19b93ca7c9d4608419e37bfbe14ccbbad013b872857bffa80b6ed5211c76a400",
+    "experiment31/31_failure_diagnostics_summary.csv": "52f1eae4d35bc7bc140db042e249096ff1bda13c18a2297834de1f6732a77473",
+    "experiment31/31_local_map_error_by_origin.csv.gz": "96ba0c7ff4b6431ce7cbb7642fd7cd65cfc985d04636fe70cd70e6ef0f0bb812",
+    "experiment31/31_overall.csv": "a5f4f0264f517f0f1dd3cf2d5bbe5d20b0b0ce380eea3c4ccd0f0cb435f74c27",
+    "experiment32/32_calibration_refresh_overall.csv": "55ead8c1f94cd33bbe33415fd1782e8df9774f0f7ecf165eec535a08e440948a",
+    "experiment32/32_calibration_refresh_predictions.csv.gz": "ed6b313e0a1085e01d477d090edff7cd9a18d150346a9b136fe43481492726d5",
+    "experiment32/32_calibration_refresh_summary.csv": "574f7a71f6f75b61cd2e3638d7372acfaa617433cd141797795db0d81aa6d486"
+  },
+  "output_sha256": {
+    "31_correlations.csv": "19b93ca7c9d4608419e37bfbe14ccbbad013b872857bffa80b6ed5211c76a400",
+    "31_diagnostic_associations.png": "f593b5b988f3c7ff7fa569541ffa1050b6fe7517f554ff2566b466fc8b768879",
+    "31_overall.csv": "a5f4f0264f517f0f1dd3cf2d5bbe5d20b0b0ce380eea3c4ccd0f0cb435f74c27",
+    "31_per_recording_errors.png": "e3b6e600ed8e81cb742a239556338a93c573ed42a7fb92c13980daed61cd1ef6",
+    "31_report.md": "e9ebd4916b5c8579dced42bd0d6a0617e6f4fd89b495a0a5d3a255a2c87f160c",
+    "31_summary.csv": "12de061a2531d62ccf8fcad5a784c9f34d28863df1ddd6978e87bd6d2e93c855",
+    "32_overall.csv": "678046386fd12770222ef083648baeaba928a7d91a05c31178d6031ecbf067f6",
+    "32_per_recording_refresh.png": "608f8b60d57781609da6cb4841484d58cdeadf5d02a62e12b0381dae96004ddf",
+    "32_pooled_refresh.png": "f6186f9d309de79f653e1087dcab2a59ea31967290a23f872a2310f448372f92",
+    "32_report.md": "52b4b5c88e9e3064a750d09d83c8a2d0d6c412894654b826b864db8f3d564b8d",
+    "32_summary.csv": "574f7a71f6f75b61cd2e3638d7372acfaa617433cd141797795db0d81aa6d486",
+    "validation.json": "8d33f3cf8a925578497de8d9f3ed23c7f08144d533224e2546662e89cb9fb8c8"
+  }
+}

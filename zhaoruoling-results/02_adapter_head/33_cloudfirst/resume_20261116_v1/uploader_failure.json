@@ -1,0 +1,6 @@
+{
+  "error": "[WinError 5] \u62d2\u7edd\u8bbf\u95ee\u3002: 'LOCAL_ARTIFACT/uploader_status.json.19944.new' -> 'LOCAL_ARTIFACT/uploader_status.json'",
+  "traceback": "Traceback (most recent call last):\n  File \"LOCAL_ARTIFACT/", line 104, in <module>\n    try:(uploader if role=='uploader' else verifier)()\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 12, in uploader\n    check_stop();status('uploader',phase='publishing_or_waiting')\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 38, in status\n    check_stop();write_json(HERE/(role+'_status.json'),{'pid':os.getpid(),'heartbeat':time.time(),'status':'running',**values})\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 19, in write_json\n    os.replace(temp,path)\nPermissionError: [WinError 5] \u62d2\u7edd\u8bbf\u95ee\u3002: 'LOCAL_ARTIFACT/uploader_status.json.19944.new' -> 'LOCAL_ARTIFACT/uploader_status.json'\n",
+  "pid": 19944,
+  "time": 1794840490.8392823
+}

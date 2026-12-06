@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/services.py", line 104, in <module>
+    try:(uploader if role=='uploader' else verifier)()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/services.py", line 12, in uploader
+    check_stop();status('uploader',phase='publishing_or_waiting')
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/common.py", line 38, in status
+    check_stop();write_json(HERE/(role+'_status.json'),{'pid':os.getpid(),'heartbeat':time.time(),'status':'running',**values})
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/common.py", line 19, in write_json
+    os.replace(temp,path)
+PermissionError: [WinError 5] \xbeܾ\xf8\xb7\xc3\xceʡ\xa3: 'LOCAL_ARTIFACT/uploader_status.json.19944.new' -> 'LOCAL_ARTIFACT/uploader_status.json'

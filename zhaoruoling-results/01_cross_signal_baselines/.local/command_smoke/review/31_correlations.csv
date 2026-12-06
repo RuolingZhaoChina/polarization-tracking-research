@@ -1,0 +1,2 @@
+file,delta_lambda_nm,n_predictions,error_age_pearson,error_gram_condition_pearson,error_coverage_pearson
+2k_samples_txp_1551.5_pax_1556.5_synthetic.mat,5.0,599,0.009489969280780932,-0.046249538555698994,0.07794639008356362

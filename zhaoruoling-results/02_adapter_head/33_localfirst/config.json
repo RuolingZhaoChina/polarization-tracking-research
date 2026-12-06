@@ -1,0 +1,6 @@
+{
+  "d_root_relative": ".local/localfirst/2026-11-07_v1",
+  "c_root_under_localappdata": "FiO-Polarization-Research/Experiment-33/local-primary/2026-11-07_v1",
+  "backup_namespace": "localfirst_20261114_v1",
+  "limits": {"minimum_free":10000000000,"features_cap":97000000000,"originals_cap":1000000000,"scratch_cap":8000000000,"primary_c_cap":16000000000,"replica_cap":6000000000,"readback_cap":2000000000,"shard_cap":2000000000,"allow_training":false}
+}

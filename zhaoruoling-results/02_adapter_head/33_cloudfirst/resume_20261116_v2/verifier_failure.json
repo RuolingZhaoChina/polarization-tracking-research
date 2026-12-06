@@ -1,0 +1,6 @@
+{
+  "error": "OneDrive failed to synchronize object 191679ae8e734bae9c1b10c9cfa69c63",
+  "traceback": "Traceback (most recent call last):\n  File \"LOCAL_ARTIFACT/", line 104, in <module>\n    try:(uploader if role=='uploader' else verifier)()\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 98, in verifier\n    download_verified(service,matches[0]['id'],job);continue\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 33, in download_verified\n    R.require(time.monotonic()-start<600,'OneDrive failed to synchronize object '+key);time.sleep(2)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 9, in require\n    if not ok:raise SafetyError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^\nlocal_store.SafetyError: OneDrive failed to synchronize object 191679ae8e734bae9c1b10c9cfa69c63\n",
+  "pid": 41140,
+  "time": 1794841576.5949695
+}

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "count": 8,
+  "checks": [
+    {
+      "check": "scratch_bound",
+      "passed": true
+    },
+    {
+      "check": "originals_bound",
+      "passed": true
+    },
+    {
+      "check": "replica_bound",
+      "passed": true
+    },
+    {
+      "check": "readback_bound",
+      "passed": true
+    },
+    {
+      "check": "uploader_crash_recovery_preserves_replica",
+      "passed": true
+    },
+    {
+      "check": "source_hash_mismatch_stops_uploader",
+      "passed": true
+    },
+    {
+      "check": "new_live_log_ownership_and_retention",
+      "passed": true
+    },
+    {
+      "check": "execute_rejects_training_disabled",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "job": "c988c6de5a7345699418c2d7c37d5f6b",
+  "sha256": "e2d0d7c5b5a7f4fe6e0962d5e57f877964bec81573943f17b953c40fd043f828",
+  "bytes": 3173,
+  "independent_download": "LOCAL_ARTIFACT/c988c6de5a7345699418c2d7c37d5f6b-40f2083237984cca88eba51e6df0667b-step3700_dev_metrics.json",
+  "provenance": {
+    "method": "authenticated-onedrive-web-download",
+    "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+    "download_path": "LOCAL_ARTIFACT/step3700_dev_metrics.json",
+    "requested_at": 1794993562.8300097,
+    "evidence_path": "LOCAL_ARTIFACT/c988c6de5a7345699418c2d7c37d5f6b_1794993562830009500.json",
+    "source_attribution": "Exact download URL, requested timestamp, completed browser state=1 and fresh target path; no credentials read"
+  },
+  "source_retained": true,
+  "replica_retained": true,
+  "eviction_performed": false,
+  "verified_at": 1794993565.8069692
+}

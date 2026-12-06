@@ -1,0 +1,23 @@
+{
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "base_seed": 42,
+  "deployment": "D50",
+  "arms": [
+    "Raw",
+    "Random-H",
+    "Random-Q",
+    "Pretrained-H",
+    "Pretrained-Q"
+  ],
+  "learning_rates": [
+    0.001,
+    0.003
+  ],
+  "updates_per_candidate": 200,
+  "batch_size": 128,
+  "fit_samples_per_recording": 256,
+  "dev_samples_per_recording": 128,
+  "user_approved_protocol_v3": true,
+  "approved_scope": "training smoke only; no full benchmark or deployment labels",
+  "protocol_file_unchanged": true
+}

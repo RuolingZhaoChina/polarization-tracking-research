@@ -1,0 +1,145 @@
+[
+  {
+    "slide": 1,
+    "title": "Calibration freshness and frozen representations",
+    "text": [
+      "Calibration freshness and frozen representations",
+      "TXP history \u2192 PAX at the next row | Northwestern FiO Polarization Tracking",
+      "",
+      "Ruoling Zhao | Retrospective analysis \u2022 23 Nov 2026",
+      "1",
+      "Fresher rolling calibration tracks better.\nThe tested frozen-H head does not beat Raw.",
+      "",
+      "Experiments 31\u201334 \u2022 Existing artifacts only\nOriginal Experiment 33 permanently stopped at 33/90 candidates",
+      "Ruoling Zhao (\u8d75\u82e5\u4f36) | Individual research contribution"
+    ],
+    "speaker_notes": "My project asks whether we can predict a target signal\u2019s polarization from a measurable classical control signal. I studied two approaches: local calibration and frozen Chronos-2 representations. Calibration freshness matters under rolling access to PAX, while the tested frozen historical-token head performs worse than Raw on selected development data. These are different information-access settings, so I report them separately."
+  },
+  {
+    "slide": 2,
+    "title": "Two protocols \u2014 different information budgets",
+    "text": [
+      "Two protocols \u2014 different information budgets",
+      "A lower error does not establish superiority when target-label access differs.",
+      "",
+      "Ruoling Zhao | R1/R3 \u2022 Protocol distinctions",
+      "2",
+      "",
+      "",
+      "31/32: rolling PAX-assisted",
+      "Historical TXP + fresh historical PAX\n\u2193 Local Ridge map, refreshed in time\nPredict PAX at the next row\nOnline target measurements permitted",
+      "33: no online PAX at inference",
+      "Offline fit/dev PAX labels only\nTXP history + signed \u0394\u03bb/14\n\u2193 Frozen Chronos-2 + external head\nNo PAX input or online calibration",
+      "\u201cTarget-measurement-free\u201d still uses measured TXP and offline supervision."
+    ],
+    "speaker_notes": "Each signal has three Stokes components. In Experiments 31 and 32, I fit a local mapping using historical PAX measurements that continue to become available during scoring. Experiment 33 instead uses PAX only for offline fitting and development selection. At inference, it receives TXP history and signed wavelength difference, with no online PAX calibration. Target-measurement-free inference does not mean TXP is unmeasured. This distinction prevents an unfair comparison between the approaches."
+  },
+  {
+    "slide": 3,
+    "title": "32 | More frequent refresh, lower saved error",
+    "text": [
+      "32 | More frequent refresh, lower saved error",
+      "Fixed 250-row window; identical 509,995 scored origins per schedule.",
+      "",
+      "Ruoling Zhao | R1/R2 \u2022 Pooled rolling-calibration metrics",
+      "3",
+      "",
+      "",
+      "Stride 50 vs 250: mean \u221232.96%",
+      "P95 \u221242.73% \u2022 not a pure age effect"
+    ],
+    "speaker_notes": "Experiment 32 compares refresh strides of 50, 125, 250 and 500 rows, with a fixed 250-row window and identical scored origins. Across five recordings, both mean and P95 angular error increase as refresh becomes less frequent. At stride 50, pooled mean error is 1.32 degrees and P95 is 3.37 degrees. At stride 250, they are 1.97 and 5.88 degrees. That is about 33 percent lower mean and 43 percent lower P95 at the faster schedule. It also uses calibration information differently, so this is not a pure causal effect of age."
+  },
+  {
+    "slide": 4,
+    "title": "31 | Reliability depends on age and session",
+    "text": [
+      "31 | Reliability depends on age and session",
+      "Weak associations; no causal or wavelength-generalization claim.",
+      "",
+      "Ruoling Zhao | R1/R2 \u2022 Descriptive, serially correlated observations",
+      "4",
+      "",
+      "",
+      "",
+      "r = 0.197\u20130.255",
+      "Error vs calibration age",
+      "r = \u22120.114\u20130.007",
+      "Error vs Gram condition",
+      "+1 nm session",
+      "Hardest rolling-calibration recording",
+      "\u2022 Small wavelength offset does not guarantee low error here.\n\u2022 Temporal blocks and large-error bursts vary by recording.\n\u2022 One session per wavelength confounds wavelength and acquisition conditions."
+    ],
+    "speaker_notes": "Experiment 31 asks whether conditioning, coverage or calibration age explains errors. Error has a weak positive correlation with age, around 0.20 to 0.25. Gram-condition correlations are small. The plus-one-nanometer recording has the highest rolling-calibration errors despite a small wavelength offset. That points to session and trajectory dependence rather than a simple wavelength-distance explanation. Temporal blocks and large-error bursts are included in the appendix."
+  },
+  {
+    "slide": 5,
+    "title": "33 | A partial study, with a clear development gap",
+    "text": [
+      "33 | A partial study, with a clear development gap",
+      "18 Raw + 15 Pretrained-H completed; Random-H/Q and Pretrained-Q controls absent.",
+      "",
+      "Ruoling Zhao | R2/R4 \u2022 Selected development only; not deployment-test results",
+      "5",
+      "H is worse in 7/7 matched groups by 27.03\u201330.45\u00b0.",
+      "Bars: seed-average recording-macro means; error bars: sample SD for n=3; D70 n=1."
+    ],
+    "speaker_notes": "For Experiment 33, I designed and validated a frozen Chronos-2 pipeline with a trainable external head. The original plan had 90 candidates, but resource constraints stopped execution after 33 completed runs: 18 Raw and 15 Pretrained-H. Seven groups have complete selections for both arms. In every group, the historical-token head has a larger selected-development mean error, by 27 to 30 degrees. Random-backbone and prediction-position controls were not completed. I cannot isolate the effect of pretraining, and I do not call this a completed foundation-model benchmark."
+  },
+  {
+    "slide": 6,
+    "title": "34 | Checked evaluation issues do not explain the gap",
+    "text": [
+      "34 | Checked evaluation issues do not explain the gap",
+      "Saved artifacts only \u2022 no model forward pass or new predictions.",
+      "",
+      "Ruoling Zhao | R5 \u2022 Representation semantics and causal mechanism remain unresolved",
+      "6",
+      "",
+      "14 / 14 selections",
+      "Reconstructed from 1,400 saved scores",
+      "",
+      "\u22640.0062\u00b0",
+      "Maximum individual target-renormalization effect",
+      "",
+      "\u22640.0769\u00b0",
+      "Largest H mean improvement under tested shifts",
+      "",
+      "Original axis order wins",
+      "All 6 permutations checked in every selected arm/group",
+      "H training coordinate loss is already much higher before angular scoring.\nThat is evidence about this executed pipeline\u2014not proof of the mechanism."
+    ],
+    "speaker_notes": "Experiment 34 investigates this using saved artifacts only. I reconstructed all 14 selections from 1,400 scores. Angular calculations, normalization, subset membership and checkpoint metadata agree. Renormalizing stored targets changes individual angles by at most 0.006 degrees. Tested label shifts improve the historical-token head by less than 0.08 degrees, far below the observed gap. No simple channel permutation helps. Its training coordinate loss is already much higher than Raw\u2019s, before angular scoring. This supports underperformance of the executed pipeline, while optimization and representation-information explanations remain unresolved."
+  },
+  {
+    "slide": 7,
+    "title": "What the evidence supports \u2014 and what it does not",
+    "text": [
+      "What the evidence supports \u2014 and what it does not",
+      "Exploratory, selected-development findings; no foundation-model advantage claimed.",
+      "",
+      "Ruoling Zhao | R2/R3/R5 \u2022 Limitations determine the conclusion",
+      "7",
+      "\u2022 No held-out deployment result for the seven comparisons\n\u2022 No completed random-backbone controls to isolate pretraining\n\u2022 Temporal dependence and overlapping prefixes\n\u2022 One recording per wavelength; historical data already examined\n\u2022 Cached representation semantics only partially verified",
+      "",
+      "Do not rank rolling PAX-assisted calibration against offline heads."
+    ],
+    "speaker_notes": "The important limitations are selection on the same development labels we report, temporal dependence, overlapping prefixes and one recording per wavelength. Historical data were previously examined. Representation indexing agrees with code and metadata, but this audit does not reconstruct every cached hidden state. Missing random controls mean I cannot claim either an advantage or a causal disadvantage from pretraining."
+  },
+  {
+    "slide": 8,
+    "title": "Contribution, conclusion and reproducible delivery",
+    "text": [
+      "Contribution, conclusion and reproducible delivery",
+      "Ruoling Zhao\u2019s individual work within the shared team project.",
+      "",
+      "Ruoling Zhao | Full report, script, appendix, source paths and checksums included",
+      "8",
+      "31  Mapping reliability diagnostics\n32  Calibration refresh-rate analysis\n33  Chronos-2 design, validation and partial execution\n34  Saved-artifact diagnostic audit",
+      "",
+      "Protocol-specific findings, transparent limits, preserved originals.\nNo further training or feature extraction.",
+      "All 73 manifests and Protocol v3 preserved; original benchmark stopped at 33/90."
+    ],
+    "speaker_notes": "My contributions are mapping reliability diagnostics, the matched refresh-rate analysis, and the Chronos-2 study\u2019s design, validation and partial execution. The final package includes the analysis-only synthesis and diagnostic audit. Frequent rolling calibration is associated with lower error, and this frozen-H head shows no development benefit over Raw. The package preserves the scientific artifacts and makes no new training claim."
+  }
+]

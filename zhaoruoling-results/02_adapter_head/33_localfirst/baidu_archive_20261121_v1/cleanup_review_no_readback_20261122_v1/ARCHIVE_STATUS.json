@@ -1,0 +1,43 @@
+{
+    "status":  "UPLOADED_NOT_INDEPENDENTLY_HASH_VERIFIED",
+    "download_verification_workflow":  "STOPPED_BY_USER",
+    "cloud_destination":  "/FiO-Polarization-Research/Experiment-33/features/Pretrained/",
+    "cloud_displayed_items":  333,
+    "cloud_folder_upload":  "completed",
+    "active_uploads":  0,
+    "active_downloads":  0,
+    "failed_uploads_visible":  0,
+    "skipped_upload_count":  "Not separately exposed by folder-level client records",
+    "all_cloud_names_individually_enumerated":  false,
+    "all_cloud_sizes_byte_exact_verified":  false,
+    "source_files":  333,
+    "source_bytes":  25034745725,
+    "local_inventory_names_and_sizes_match":  true,
+    "cloud_size_spotchecks":  [
+                                  {
+                                      "rounded_match":  true,
+                                      "original_bytes":  75497600,
+                                      "files":  "shard_00000.npy through shard_00003.npy, shard_00256.npy through shard_00263.npy",
+                                      "display":  "72.00 MB"
+                                  },
+                                  {
+                                      "rounded_match":  true,
+                                      "original_bytes":  44900480,
+                                      "files":  "shard_00331.npy",
+                                      "display":  "42.82 MB"
+                                  },
+                                  {
+                                      "rounded_match":  true,
+                                      "original_bytes":  139645,
+                                      "files":  "index.json",
+                                      "display":  "136.37 KB"
+                                  }
+                              ],
+    "SHA256_manifest":  "ABB61B44912E38160190F0C46021AAC8CC75F5EB4657EA9171F693E53B49EBD3",
+    "restoration_index_SHA256":  "C8F0EB7868BEE218157D37B2153F195A901631DF07C247390EB05844C64DD316",
+    "proposed_delete_root":  "LOCAL_ARTIFACT/Pretrained",
+    "deletion_requires_final_user_approval":  true,
+    "deletion_performed":  false,
+    "training_paused":  true,
+    "prior_report_correction":  "Official client now shows two completed shard downloads from the prior attempt. Earlier zero-download statements were inaccurate. No new downloads or cleanup are authorized in this review."
+}

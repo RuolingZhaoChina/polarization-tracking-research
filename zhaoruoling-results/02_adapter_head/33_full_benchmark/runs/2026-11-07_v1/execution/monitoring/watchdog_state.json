@@ -1,0 +1,69 @@
+{
+  "utc": "2026-11-08T14:49:39.567924+00:00",
+  "watchdog_pid": 1456,
+  "worker_pid": 52848,
+  "worker_status": "running",
+  "stage": "development_inference",
+  "completed_candidates": 2,
+  "completed_updates": 11900,
+  "checkpoint_validations": 118,
+  "current_candidate": "Raw_D50_seed123_lr0.001",
+  "update": 1900,
+  "provider_status": {
+    "raw": 1,
+    "hex": "0x1",
+    "connectivity_lost": false,
+    "error_or_terminated": false,
+    "idle": true
+  },
+  "upload_status": {
+    "managed_files": 445,
+    "pending_count": 445,
+    "oldest_pending_seconds": 0.0,
+    "pending_sample": [
+      {
+        "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\initial\\seed123_Raw.pt",
+        "pending_seconds": 0.0,
+        "modified_bytes": null,
+        "cloud_hresult": "0x80070178"
+      },
+      {
+        "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\initial\\seed123_representation.pt",
+        "pending_seconds": 0.0,
+        "modified_bytes": null,
+        "cloud_hresult": "0x80070178"
+      },
+      {
+        "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\initial\\seed2026_Raw.pt",
+        "pending_seconds": 0.0,
+        "modified_bytes": null,
+        "cloud_hresult": "0x80070178"
+      },
+      {
+        "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\initial\\seed2026_representation.pt",
+        "pending_seconds": 0.0,
+        "modified_bytes": null,
+        "cloud_hresult": "0x80070178"
+      },
+      {
+        "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\initial\\seed42_Raw.pt",
+        "pending_seconds": 0.0,
+        "modified_bytes": null,
+        "cloud_hresult": "0x80070178"
+      }
+    ]
+  },
+  "capacity": {
+    "usage": {
+      "artifacts": 433554048,
+      "scratch": 262144
+    },
+    "incoming_bytes": 0,
+    "kind": "artifacts"
+  },
+  "issues": [],
+  "seen_event_ids": [],
+  "scientific_conclusion": null,
+  "chat_notifications_available": false,
+  "notifications": "Windows toast submissions plus local durable events; no automatic restart"
+}

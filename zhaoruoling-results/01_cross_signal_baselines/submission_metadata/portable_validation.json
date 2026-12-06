@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "experiment31_rows": 509995,
+  "experiment32_rows": 2039980,
+  "diagnostic_windows": 5440,
+  "stride250_exact_predictions_targets_errors": true,
+  "targets_and_calibration_windows_strictly_before80": true,
+  "all_strides_identical_origins": true,
+  "all_calibration_labels_available_by_origin": true,
+  "max_independent_angle_difference_deg": 2.7963751886989074e-10,
+  "max_independent_augmented_lstsq_prediction_difference": 1.5432100042289676e-14,
+  "max_actual_vs_raw_target_difference": 0.0,
+  "max_gram_eigenvalue_difference": 0.0,
+  "max_summary_reaggregation_difference": 0.0,
+  "archive_checks": {
+    "all_present_checksums_match": true,
+    "verified_count": 15,
+    "verified_paths": [
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/31_failure_diagnostics.py",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/README.md",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/requirements.txt",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_calibration_conditioning.csv",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_failure_diagnostics_report.md",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_failure_diagnostics_summary.csv",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_local_map_error_by_origin.csv.gz",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/personal_README_original.md",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/32_calibration_refresh_ablation.py",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/results/32_calibration_refresh_predictions.csv.gz",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/results/32_calibration_refresh_summary.csv",
+      "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/results/32_calibration_refresh_overall.csv",
+      "zhaoruoling-results/01_cross_signal_baselines/results/31_local_map_error_by_origin.csv.gz",
+      "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_local_map_error_by_origin.csv.gz",
+      "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_calibration_refresh_predictions.csv.gz"
+    ],
+    "missing_local_only_paths": [],
+    "all_archives_available": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "base_seed": 42,
+  "random_backbone_seed": 100042,
+  "representation_head_seed": 200042,
+  "Raw_head_seed": 300042,
+  "sampler_seed": 400042,
+  "initial_head_digests": {
+    "Raw": "fd24d16b7bac8ce4c6848d4294e75d6f1f0aad1cd902dc4a9b04169bd99d649c",
+    "representation": "4d444eaa30e7ff312975f553e37f62914c18ec3265988ddb139376b5d48b176b"
+  },
+  "backbone_digests": {
+    "Random": "70f08eb82377c21bd80d79ba03672571f57d7440c0ba69d8ae0d0832690e2ad2",
+    "Pretrained": "a862ae6ef5cc2fe4c31f8e1d4ab7b293a72895bc2c68f1676d7d476f6c278b33"
+  },
+  "source_revision": "80f62c71e87fe4506fb08647ac814a82725ba45d",
+  "installed_source_hashes": {
+    "model.py": "13ed6b3e1010e1b60fad45cd078da5ff1cda23cdfcaf9055a996276219d9e3c1",
+    "pipeline.py": "9fad1e4fb7251471463a40408a32d25d31b23b7afb88069911f095071b9b0599",
+    "dataset.py": "90b34b05af99069972a33aa780019ab2fca7514e907b68921a2d5c9205584e0a",
+    "config.py": "d4ffa61c796ee87b340540e7f8131008aedcf7b1c580321053dec51d609d3101",
+    "layers.py": "73493f306ecfaa21fa57636ff46321ccb5d50ded02a382598cf759dbfc9dd60f"
+  }
+}

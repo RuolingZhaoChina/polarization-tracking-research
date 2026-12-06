@@ -1,0 +1,41 @@
+{
+    "time":  "2026-11-22T20:52:01.0555205+08:00",
+    "status":  "BLOCKED_BEFORE_SMOKE_LOW_RAM",
+    "user_authorized_reduced_study":  true,
+    "scope":  "D50 seed42 1000 updates per LR; six new candidates after bounded-reader validation and smoke pass",
+    "initial_available_RAM_GiB":  0.624,
+    "available_RAM_GiB":  0.735,
+    "required_head_start_RAM_GiB":  4,
+    "required_extraction_start_RAM_GiB":  5,
+    "commit_headroom_GiB":  15.56,
+    "applications":  [
+                         {
+                             "Name":  "Baidu",
+                             "Processes":  15,
+                             "WorkingSetGiB":  0.59
+                         },
+                         {
+                             "Name":  "Code",
+                             "Processes":  13,
+                             "WorkingSetGiB":  2.757
+                         },
+                         {
+                             "Name":  "LeSearch",
+                             "Processes":  1,
+                             "WorkingSetGiB":  0.832
+                         },
+                         {
+                             "Name":  "msedge",
+                             "Processes":  22,
+                             "WorkingSetGiB":  2.829
+                         }
+                     ],
+    "training_started":  false,
+    "smoke_test_started":  false,
+    "bounded_reader_implemented":  false,
+    "original_benchmark_resumed":  false,
+    "worker_pid":  null,
+    "scientific_artifacts_modified":  false,
+    "files_deleted":  false,
+    "next_step":  "Free RAM manually; recheck resources before implementation validation and smoke. Execution authorization for the approved reduced study remains in effect."
+}

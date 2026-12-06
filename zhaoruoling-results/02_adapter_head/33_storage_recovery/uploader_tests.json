@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "initial_state_local_verified",
+      "passed": true
+    },
+    {
+      "check": "exclusive_queue_writer",
+      "passed": true
+    },
+    {
+      "check": "reject_oversized_shard",
+      "passed": true
+    },
+    {
+      "check": "no_remote_verification_before_publication",
+      "passed": true
+    },
+    {
+      "check": "published_state_uploading",
+      "passed": true
+    },
+    {
+      "check": "no_duplicate_publication",
+      "passed": true
+    },
+    {
+      "check": "one_active_unverified_upload",
+      "passed": true
+    },
+    {
+      "check": "bounded_pending_queue",
+      "passed": true
+    },
+    {
+      "check": "readback_marks_remote_verified",
+      "passed": true
+    },
+    {
+      "check": "source_and_snapshot_retained",
+      "passed": true
+    },
+    {
+      "check": "readback_sha_is_actual_bytes",
+      "passed": true
+    },
+    {
+      "check": "release_never_performed",
+      "passed": true
+    },
+    {
+      "check": "C_D_free_space_guard",
+      "passed": true
+    },
+    {
+      "check": "guard_keeps_uploading_state",
+      "passed": true
+    },
+    {
+      "check": "reject_remote_sha_mismatch",
+      "passed": true
+    },
+    {
+      "check": "mismatch_keeps_local_copies",
+      "passed": true
+    },
+    {
+      "check": "reject_changed_snapshot",
+      "passed": true
+    },
+    {
+      "check": "network_failure_fails_closed",
+      "passed": true
+    },
+    {
+      "check": "failure_preserves_snapshot_and_state",
+      "passed": true
+    },
+    {
+      "check": "queue_path_confinement",
+      "passed": true
+    },
+    {
+      "check": "Graph_requires_explicit_authentication",
+      "passed": true
+    }
+  ],
+  "count": 21,
+  "transport": "SIMULATED ONLY; no live cloud claim",
+  "existing_artifacts_modified": false
+}

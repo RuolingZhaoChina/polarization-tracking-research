@@ -1,0 +1,115 @@
+{
+  "time": 1794993055.771294,
+  "training_process": {
+    "pid": 51400,
+    "alive": true,
+    "touched": false
+  },
+  "uploader": {
+    "pid": 18088,
+    "heartbeat": 1794993052.9312453,
+    "training_dependency": false,
+    "local_eviction": false,
+    "free_bytes": {
+      "LOCAL_ARTIFACT/": 104982466560,
+      "LOCAL_ARTIFACT/": 117299974144
+    },
+    "queue": [
+      {
+        "state": "awaiting-readback",
+        "count": 599,
+        "bytes": 500369370
+      },
+      {
+        "state": "queued",
+        "count": 582,
+        "bytes": 542674481
+      },
+      {
+        "state": "remote-verified",
+        "count": 11,
+        "bytes": 1447526
+      }
+    ],
+    "status": "running",
+    "last_job": "66e74c9a2d224eddb059247ad24306dd"
+  },
+  "verifier": {
+    "pid": 58940,
+    "heartbeat": 1794993044.2061794,
+    "phase": "independent_download",
+    "batch_candidates": [
+      "Raw_D50_seed42_lr0.001",
+      "Raw_D50_seed42_lr0.003",
+      "Raw_D50_seed123_lr0.001",
+      "Raw_D50_seed123_lr0.003",
+      "Raw_D50_seed2026_lr0.001",
+      "Raw_D50_seed2026_lr0.003",
+      "Raw_D60_seed42_lr0.001",
+      "Raw_D60_seed42_lr0.003",
+      "Raw_D60_seed123_lr0.001"
+    ],
+    "total_jobs": 947,
+    "verified_jobs": 6,
+    "deferred_jobs": 3,
+    "deferred_details": {
+      "3ac8e3ee563743499f7956718e47912a": {
+        "relative": "Raw_D50_seed2026_lr0.001/step5000.pt",
+        "reason": "Independent web download unavailable; no remote claim",
+        "last_attempt": 1794992971.3882525,
+        "attempts": 1
+      },
+      "6f934adcb3744dada60036c1993aec70": {
+        "relative": "Raw_D50_seed2026_lr0.003/step5000.pt",
+        "reason": "Independent web download unavailable; no remote claim",
+        "last_attempt": 1794992991.6808457,
+        "attempts": 1
+      },
+      "4f5bb04e4bea404688fab3fe73cf99b1": {
+        "relative": "Raw_D50_seed2026_lr0.001/candidate_validation.json",
+        "reason": "Independent web download unavailable; no remote claim",
+        "last_attempt": 1794993023.7661452,
+        "attempts": 1
+      }
+    },
+    "reserved_browser_download_bytes": 2957691,
+    "readback_bytes": 1447526,
+    "training_dependency": false,
+    "all_local_copies_retained": true,
+    "free_bytes": {
+      "LOCAL_ARTIFACT/": 104981250048,
+      "LOCAL_ARTIFACT/": 117299974144
+    },
+    "current": "Raw_D50_seed2026_lr0.001/training_updates.csv"
+  },
+  "current_queue": [
+    {
+      "state": "awaiting-readback",
+      "count": 599,
+      "bytes": 500369370
+    },
+    {
+      "state": "queued",
+      "count": 581,
+      "bytes": 542671319
+    },
+    {
+      "state": "remote-verified",
+      "count": 11,
+      "bytes": 1447526
+    },
+    {
+      "state": "uploading",
+      "count": 1,
+      "bytes": 3162
+    }
+  ],
+  "fault_tests_passed": true,
+  "historical_508_cloud_and_local_preservation_passed": true,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 104982659072,
+    "LOCAL_ARTIFACT/": 117299961856
+  },
+  "all_copies_retained": true,
+  "staged_committed_or_pushed": false
+}

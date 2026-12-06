@@ -1,0 +1,166 @@
+{
+  "present": 40,
+  "missing": [],
+  "records": [
+    {
+      "path": "LOCAL_ARTIFACT/step0100_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0200_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0300_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0400_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0500_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0600_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0700_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0800_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0900_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step1000_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0100_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0200_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0300_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0400_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0500_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0600_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0700_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0800_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0900_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step1000_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0100_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0200_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0300_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0400_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0500_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0600_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0700_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0800_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0900_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step1000_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0100_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0200_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0300_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0400_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0500_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0600_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0700_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0800_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step0900_dev_raw.npy",
+      "bytes": 2040128
+    },
+    {
+      "path": "LOCAL_ARTIFACT/step1000_dev_raw.npy",
+      "bytes": 2040128
+    }
+  ]
+}

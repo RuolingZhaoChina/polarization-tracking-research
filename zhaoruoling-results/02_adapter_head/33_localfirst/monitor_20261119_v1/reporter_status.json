@@ -1,0 +1,97 @@
+{
+  "time": 1795168626.9730852,
+  "timestamp": "2026-11-20 17:57:06 CST",
+  "cycle": 2230,
+  "reporter_pid": 43668,
+  "worker_pid": 52112,
+  "worker_alive": false,
+  "original_monitor_pid": 52440,
+  "original_monitor_alive": false,
+  "original_monitor_age_seconds": 195.3453516960144,
+  "completed_candidates": 33,
+  "raw_completed": 18,
+  "candidate": "Pretrained-H_D70_seed123_lr0.003",
+  "update": 4000,
+  "stage": "head_training",
+  "status": "running",
+  "feature_family": null,
+  "feature_rows_completed": null,
+  "feature_rows_total": null,
+  "feature_rows_per_second_measured": null,
+  "feature_eta_seconds_measured": null,
+  "latest_validated_checkpoint": {
+    "candidate": "Pretrained-H_D70_seed123_lr0.003",
+    "update": 4000,
+    "path": "LOCAL_ARTIFACT/step4000.pt",
+    "sha256": "5bcde9ece8d07314ebe604bf27f97f13c8ead587fa6ae3ada33ee03dc82af026"
+  },
+  "validation_count": 5793,
+  "failed_checks": [],
+  "frozen_backbone_checks": [
+    {
+      "check": "Pretrained_parameter_count",
+      "passed": true
+    },
+    {
+      "check": "Pretrained_frozen_eval",
+      "passed": true
+    },
+    {
+      "check": "pretrained_registered_digest",
+      "passed": true
+    },
+    {
+      "check": "Pretrained_backbone_unchanged_after_extraction",
+      "passed": true
+    },
+    {
+      "check": "Pretrained_no_backbone_gradients",
+      "passed": true
+    }
+  ],
+  "completed_feature_shards": 332,
+  "feature_shard_bytes": 25034606080,
+  "backup_status": [
+    {
+      "state": "awaiting-readback",
+      "files": 897,
+      "bytes": 812939084
+    },
+    {
+      "state": "queued",
+      "files": 3868,
+      "bytes": 28419085094
+    },
+    {
+      "state": "remote-verified",
+      "files": 303,
+      "bytes": 239698014
+    }
+  ],
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 96706826240,
+    "LOCAL_ARTIFACT/": 95754543104
+  },
+  "safety_reasons": [
+    "Original safety monitor unavailable or stale",
+    "Worker failure record exists"
+  ],
+  "transitions": {
+    "raw_complete": {
+      "time": 1795102386.405499,
+      "event": "raw_complete",
+      "raw_completed": 18,
+      "completed_total": 18
+    },
+    "pretrained_extraction_started": {
+      "time": 1795102386.405499,
+      "event": "pretrained_extraction_started",
+      "raw_completed": 18,
+      "rows": 0,
+      "total_rows": 1358212,
+      "source": "Actual worker progress record"
+    }
+  },
+  "browser_automation": false,
+  "local_eviction": false
+}

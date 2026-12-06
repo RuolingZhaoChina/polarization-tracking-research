@@ -1,0 +1,27 @@
+{
+  "category": "predictions",
+  "relative": "Raw_D70_seed123_lr0.003/step2200_dev_raw.npy",
+  "original_path": "LOCAL_ARTIFACT/step2200_dev_raw.npy",
+  "original_job": {
+    "id": "792f5be496514b89b2c78af9069d661a",
+    "category": "predictions",
+    "relative": "Raw_D70_seed123_lr0.003/step2200_dev_raw.npy",
+    "path": "LOCAL_ARTIFACT/step2200_dev_raw.npy",
+    "temp": "LOCAL_ARTIFACT/.step2200_dev_raw.npy.792f5be496514b89b2c78af9069d661a.partial",
+    "bytes": 2856128,
+    "sha": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+    "state": "queued",
+    "replica": null,
+    "proof": null,
+    "error": null
+  },
+  "original_size": 2856128,
+  "original_sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+  "original_mtime_ns": 1795007864245626600,
+  "replay_sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+  "comparison": "exact-serialized-bytes",
+  "identical": true,
+  "time": 1795097555.8196425,
+  "overwritten": false,
+  "remote_verification_claimed": false
+}

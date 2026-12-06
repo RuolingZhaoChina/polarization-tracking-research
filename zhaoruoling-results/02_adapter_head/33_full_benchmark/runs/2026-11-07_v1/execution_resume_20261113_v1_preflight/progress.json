@@ -1,0 +1,23 @@
+{
+  "status": "stopped_on_failure",
+  "stage": "failure_requires_review",
+  "registered_candidates": 90,
+  "completed_candidates": 2,
+  "completed_optimizer_updates": 13900,
+  "completed_checkpoints": 139,
+  "selections_locked": false,
+  "scientific_conclusion": null,
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "process_id": 32896,
+  "candidate": "Raw_D50_seed123_lr0.001",
+  "update": 3900,
+  "attempt": "resume_20261113_v1",
+  "elapsed_seconds": 190.35014890000002,
+  "peak_rss_bytes": 341721088,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 118808088576,
+    "LOCAL_ARTIFACT/": 106251300864
+  },
+  "artifact": "continuation_authorization.json",
+  "verification_stage": "upload"
+}

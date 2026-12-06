@@ -1,0 +1,9 @@
+{
+  "job": "47ed425951a94e89a698758a87a2fb03",
+  "relative": "Raw_D50_seed123_lr0.001/training_updates.csv",
+  "url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+  "requested": 1794993014.814645,
+  "expected_bytes": 325222,
+  "expected_sha256": "7e4ccbb3cb86f05c6d28a432aee92645250cd770d2b617d7ff1baca6a03bb41e",
+  "attempt": 1
+}

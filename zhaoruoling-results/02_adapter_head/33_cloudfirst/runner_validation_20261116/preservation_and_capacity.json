@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "original_artifacts_unchanged": 508,
+  "historical_local_copies_unchanged": 508,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "historical_source_and_evidence_unchanged": true,
+  "two_completed_candidates_preserved": true,
+  "protected_resume_update": 3900,
+  "saved_resume_equivalence_passed": true,
+  "full_family_sizes": {
+    "Pretrained": {
+      "rows": 1358212,
+      "bytes": 25034606080
+    },
+    "Random_42": {
+      "rows": 1276700,
+      "bytes": 23532174336
+    },
+    "Random_123": {
+      "rows": 1276411,
+      "bytes": 23526847488
+    },
+    "Random_2026": {
+      "rows": 1276081,
+      "bytes": 23520764928
+    }
+  },
+  "largest_family_plus_existing_D_validation_bytes": 25267572682,
+  "D_cap": 30000000000,
+  "C_cap": 8000000000,
+  "joint_managed_cap": 38000000000,
+  "new_validation_artifacts_frozen_for_final_readback": 291,
+  "free_bytes": {
+    "C": 105837182976,
+    "D": 117931683840
+  },
+  "original_progress_sha256": "98f4a4f2b72a890482e635b36a833962f3caf2b5b0cbc992c6fc5977cb5ff057",
+  "git_cached_stat": "",
+  "seconds": 7.191149899997981
+}

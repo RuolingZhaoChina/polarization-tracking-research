@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "old_windows_sharing_failure_reproduced": true,
+  "transient_default_reader_lock_retried_successfully": true,
+  "concurrent_readers": 4,
+  "atomic_status_replacements": 300,
+  "complete_JSON_reads": 332314,
+  "reader_errors": [],
+  "persistent_lock_fails_closed": true,
+  "last_good_status_retained": true,
+  "failed_temporary_metadata_retained": true,
+  "registered_training_method_identical": true,
+  "registered_restore_method_identical": true,
+  "prior_validation_hashes_unchanged": 49,
+  "frozen_manifests_verified": 73,
+  "training_started": false
+}

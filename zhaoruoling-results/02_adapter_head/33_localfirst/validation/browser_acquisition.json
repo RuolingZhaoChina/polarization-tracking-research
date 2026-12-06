@@ -1,0 +1,8 @@
+{
+  "method": "authenticated-onedrive-web-download",
+  "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+  "download_path": "LOCAL_ARTIFACT/localfirst_20261114_v1.zip",
+  "archive_sha256": "aa832d9aee05a7096f148b7c43cafd2f0956b49248d98c1dc64086f5e4bc8ecf",
+  "downloaded_at": 1794666231.3735611,
+  "source_and_synced_copies_retained": true
+}

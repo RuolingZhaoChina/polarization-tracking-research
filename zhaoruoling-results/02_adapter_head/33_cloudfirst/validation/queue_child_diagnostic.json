@@ -1,0 +1,8 @@
+{
+  "a_rc": 0,
+  "b_rc": 1,
+  "a_stdout": "ADMITTED\r\n",
+  "b_stdout": "",
+  "a_stderr": "",
+  "b_stderr": "Traceback (most recent call last):\r\n  File \"<string>\", line 1, in <module>\r\n  File \"LOCAL_ARTIFACT/", line 76, in __init__\r\n    self.cfg=cfg;self.guard=Guard(cfg);self.guard.check();cfg.state.mkdir(parents=True,exist_ok=True)\r\n                                       ^^^^^^^^^^^^^^^^^^\r\n  File \"LOCAL_ARTIFACT/", line 63, in check\r\n    with process_lock(self.cfg.state/'space.lock'):self._check(where,incoming,self._rows(),verification)\r\n  File \"LOCAL_ARTIFACT/", line 137, in __enter__\r\n    return next(self.gen)\r\n           ^^^^^^^^^^^^^^\r\n  File \"LOCAL_ARTIFACT/", line 131, in process_lock\r\n    except OSError:f.close();raise SafetyError('Another process owns '+path.name) from None\r\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nlocal_store.SafetyError: Another process owns space.lock\r\n"
+}

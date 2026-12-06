@@ -1,0 +1,9 @@
+{
+    "powershell_pid":  35880,
+    "script_sha256":  "540B8B6479A434FD7AF659D33B08FD1E6D9ADA7B3271960D9E3F419E27F1D587",
+    "scope":  "Files.ReadWrite",
+    "interactive_browser_only":  true,
+    "default_application_unchanged":  true,
+    "no_client_id_supplied":  true,
+    "started_utc":  "2026-11-17T14:35:44.2762604Z"
+}

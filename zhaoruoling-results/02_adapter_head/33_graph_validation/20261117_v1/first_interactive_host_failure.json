@@ -1,0 +1,9 @@
+{
+  "authenticated": false,
+  "graph_file_operations": 0,
+  "powershell_pid": 24000,
+  "process_exited": true,
+  "windows_error_reporting": "PowerShell/System.OperationCanceledException/System.AggregateException/CancellationTokenSource.ExecuteCallbackHandlers",
+  "administrator_consent_denial_observed": false,
+  "next_attempt": "Microsoft-documented interactive browser authentication, same default application and same delegated scope; previous WAM option restored afterward"
+}

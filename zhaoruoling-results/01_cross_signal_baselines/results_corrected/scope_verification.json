@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "existing_files_checked": 173,
+  "only_modified_existing_files": [
+    "zhaoruoling-results/01_cross_signal_baselines/README.md",
+    "zhaoruoling-results/README.md"
+  ],
+  "all_other_existing_files_sha256_unchanged": true,
+  "all_created_files_within_zhaoruoling_results": true,
+  "historical_archives_still_verified": true
+}

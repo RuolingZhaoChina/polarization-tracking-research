@@ -1,0 +1,9 @@
+{
+  "pid": 51400,
+  "started": 1794990623.5166943,
+  "progress": "LOCAL_ARTIFACT/progress.json",
+  "local_first": true,
+  "backup_is_not_training_dependency": true,
+  "retention": "All local artifacts retained; no eviction",
+  "authorization": "User authorized local-first resumption on 2026-11-18"
+}

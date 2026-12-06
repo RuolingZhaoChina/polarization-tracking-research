@@ -1,0 +1,131 @@
+{
+  "time": 1795168406.5789347,
+  "worker_pid": 52112,
+  "candidate": "Pretrained-H_D70_seed123_lr0.003",
+  "target_checkpoint_update": 4000,
+  "previous_validated_checkpoint": 3900,
+  "initial_progress": {
+    "status": "running",
+    "stage": "development_inference",
+    "registered_candidates": 90,
+    "completed_candidates": 33,
+    "completed_optimizer_updates": 169000,
+    "completed_checkpoints": 1689,
+    "selections_locked": false,
+    "scientific_conclusion": null,
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "process_id": 52112,
+    "candidate": "Pretrained-H_D70_seed123_lr0.003",
+    "update": 4000,
+    "backup_independent": true,
+    "elapsed_seconds": 70685.3768897,
+    "peak_rss_bytes": 5684338688,
+    "free_bytes": {
+      "LOCAL_ARTIFACT/": 96570159104,
+      "LOCAL_ARTIFACT/": 95698726912
+    },
+    "inference_rows": 65536,
+    "inference_total": 238000,
+    "cache_family": "Pretrained",
+    "cache_rows_completed": 1358212,
+    "cache_total_rows": 1358212
+  },
+  "memory": {
+    "total": 16873545728,
+    "available": 364990464,
+    "percent": 97.8,
+    "used": 16508555264,
+    "free": 364990464
+  },
+  "pagefile": {
+    "total": 30064771072,
+    "used": 5659111424,
+    "free": 24405659648,
+    "percent": 18.8,
+    "sin": 0,
+    "sout": 0
+  },
+  "largest_working_sets": [
+    {
+      "pid": 52112,
+      "name": "python.exe",
+      "working_set_bytes": 3431567360,
+      "private_committed_bytes": 2063376384
+    },
+    {
+      "pid": 37864,
+      "name": "msedge.exe",
+      "working_set_bytes": 653103104,
+      "private_committed_bytes": 832061440
+    },
+    {
+      "pid": 43464,
+      "name": "MuMuNxDevice.exe",
+      "working_set_bytes": 410673152,
+      "private_committed_bytes": 6114893824
+    },
+    {
+      "pid": 17528,
+      "name": "Weixin.exe",
+      "working_set_bytes": 399532032,
+      "private_committed_bytes": 385298432
+    },
+    {
+      "pid": 5664,
+      "name": "MsMpEng.exe",
+      "working_set_bytes": 360103936,
+      "private_committed_bytes": 495861760
+    },
+    {
+      "pid": 17548,
+      "name": "msedge.exe",
+      "working_set_bytes": 333381632,
+      "private_committed_bytes": 268730368
+    },
+    {
+      "pid": 35696,
+      "name": "Code.exe",
+      "working_set_bytes": 330981376,
+      "private_committed_bytes": 423698432
+    },
+    {
+      "pid": 3944,
+      "name": "MemCompression",
+      "working_set_bytes": 288477184,
+      "private_committed_bytes": 12275712
+    },
+    {
+      "pid": 14788,
+      "name": "explorer.exe",
+      "working_set_bytes": 264458240,
+      "private_committed_bytes": 656154624
+    },
+    {
+      "pid": 13604,
+      "name": "Code.exe",
+      "working_set_bytes": 213319680,
+      "private_committed_bytes": 317960192
+    },
+    {
+      "pid": 21652,
+      "name": "WeChatAppEx.exe",
+      "working_set_bytes": 200736768,
+      "private_committed_bytes": 213417984
+    },
+    {
+      "pid": 19500,
+      "name": "msedge.exe",
+      "working_set_bytes": 186478592,
+      "private_committed_bytes": 186527744
+    }
+  ],
+  "previous_sustained_samples_available_bytes": [
+    294096896,
+    248774656,
+    199122944,
+    255717376,
+    182009856,
+    816881664
+  ],
+  "reason": "Sustained physical RAM pressure: all six recent samples <1 GiB, five <0.5 GiB. No process termination or training-setting change."
+}

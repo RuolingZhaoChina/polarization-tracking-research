@@ -1,0 +1,41 @@
+{
+  "previous_D_free_approx_bytes": 95800000000,
+  "current_D_free_bytes": 295626932224,
+  "increase_approx_bytes": 199826932224,
+  "pretrained_cache_intact": true,
+  "feature_shards_verified_previous_check": 332,
+  "D_pagefile_allocated_bytes_before": 30064771072,
+  "D_pagefile_allocated_bytes_after": 30064771072,
+  "pagefile_shrink_explains_200GB": false,
+  "observed_readonly_events": [
+    {
+      "provider": "Volsnap",
+      "event_id": 33,
+      "message": "Oldest shadow copy of C: deleted to remain below configured shadow-copy limit",
+      "time_China": "2026-11-21T11:15:53.156000+08:00"
+    },
+    {
+      "provider": "Volsnap",
+      "event_id": 33,
+      "message": "Oldest shadow copy of C: deleted to remain below configured shadow-copy limit",
+      "time_China": "2026-11-20T22:50:57.289000+08:00"
+    },
+    {
+      "provider": "Volsnap",
+      "event_id": 33,
+      "message": "Oldest shadow copy of C: deleted to remain below configured shadow-copy limit",
+      "time_China": "2026-11-20T22:33:23.672000+08:00"
+    },
+    {
+      "provider": "Volsnap",
+      "event_id": 33,
+      "message": "Oldest shadow copy of C: deleted to remain below configured shadow-copy limit",
+      "time_China": "2026-11-20T22:33:23.668000+08:00"
+    }
+  ],
+  "D_shadow_storage_association_confirmed": false,
+  "NTFS_change_journal_record_read": "Access denied; journal metadata query succeeded",
+  "shadow_storage_detailed_query": "Administrator privileges required; not bypassed",
+  "exact_200GB_cause": "Not established from available read-only records. C: shadow-copy deletion cannot be attributed to D: without storage association evidence. No full-volume before/after inventory exists.",
+  "disk_files_modified_by_investigation": false
+}

@@ -1,0 +1,29 @@
+{
+  "stage": "stopped_storage_preflight",
+  "training_started": false,
+  "completed_candidates": 0,
+  "completed_optimizer_updates": 0,
+  "prediction_metrics_computed": false,
+  "scientific_findings": null,
+  "manifest_lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+  "protocol_unchanged": true,
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "all_origin_manifests_verified": true,
+  "all_derived_data_files_verified": true,
+  "existing_protected_files_verified": 328,
+  "failure_kind": "insufficient_storage_headroom",
+  "headroom_guard_bytes": 3000000000,
+  "headroom_guard_note": "Implementation storage guard, not a scientific Protocol-v3 criterion",
+  "resource_projection": {
+    "feature_float32_bytes": 95614230528,
+    "development_prediction_bytes": 11016000000,
+    "checkpoint_allowance_bytes": 1863234000,
+    "other_allowance_bytes": 2000000000,
+    "projected_new_bytes": 110493464528,
+    "free_bytes_before_execution": 111054843904,
+    "remaining_after_projection_bytes": 561379376
+  },
+  "minimum_additional_free_bytes_for_guard": 2438620624,
+  "no_automatic_retry": true,
+  "no_protocol_or_origin_changes": true
+}

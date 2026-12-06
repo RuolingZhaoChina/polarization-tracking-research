@@ -1,0 +1,648 @@
+{
+  "pid": 58940,
+  "heartbeat": 1795007860.2427356,
+  "phase": "independent_download",
+  "batch_candidates": [
+    "Raw_D50_seed42_lr0.001",
+    "Raw_D50_seed42_lr0.003",
+    "Raw_D50_seed123_lr0.001",
+    "Raw_D50_seed123_lr0.003",
+    "Raw_D50_seed2026_lr0.001",
+    "Raw_D50_seed2026_lr0.003",
+    "Raw_D60_seed42_lr0.001",
+    "Raw_D60_seed42_lr0.003",
+    "Raw_D60_seed123_lr0.001"
+  ],
+  "total_jobs": 947,
+  "verified_jobs": 298,
+  "deferred_jobs": 103,
+  "deferred_details": {
+    "3ac8e3ee563743499f7956718e47912a": {
+      "relative": "Raw_D50_seed2026_lr0.001/step5000.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794992971.3882525,
+      "attempts": 1
+    },
+    "6f934adcb3744dada60036c1993aec70": {
+      "relative": "Raw_D50_seed2026_lr0.003/step5000.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794992991.6808457,
+      "attempts": 1
+    },
+    "4f5bb04e4bea404688fab3fe73cf99b1": {
+      "relative": "Raw_D50_seed2026_lr0.001/candidate_validation.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794993023.7661452,
+      "attempts": 1
+    },
+    "4ecd3bc79b834ba88429af60f84207ed": {
+      "relative": "Raw_D50_seed2026_lr0.001/training_updates.csv",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794993044.20029,
+      "attempts": 1
+    },
+    "06c707e6866f4ce882280f1c801ced2f": {
+      "relative": "Raw_D50_seed2026_lr0.003/candidate_validation.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794993064.650053,
+      "attempts": 1
+    },
+    "548f6ddfc4fb48e49266cca65e73647c": {
+      "relative": "Raw_D50_seed2026_lr0.003/training_updates.csv",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794993085.1489427,
+      "attempts": 1
+    },
+    "d9c3c31687c441d8a4f6e7d2b55bde99": {
+      "relative": "Raw_D50_seed2026_lr0.001/step3800.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994167.4841204,
+      "attempts": 1
+    },
+    "e5f15ba5199f48a79218a0d23a217a46": {
+      "relative": "Raw_D50_seed2026_lr0.001/step3800_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994188.7115777,
+      "attempts": 1
+    },
+    "3c3af6a1e035484c9755d192028d8e55": {
+      "relative": "Raw_D50_seed2026_lr0.001/step3800_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994210.0360413,
+      "attempts": 1
+    },
+    "32287e2da47f477b93573cec9249d794": {
+      "relative": "Raw_D50_seed2026_lr0.001/step3900.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994231.1489086,
+      "attempts": 1
+    },
+    "7f7e13bebf174c2aa072a8d10bbc4eff": {
+      "relative": "Raw_D50_seed2026_lr0.001/step3900_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994252.3280344,
+      "attempts": 1
+    },
+    "f50e85c52c8842ada6d379eb6d71a438": {
+      "relative": "Raw_D50_seed2026_lr0.001/step3900_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994273.540522,
+      "attempts": 1
+    },
+    "d9bebd099c554e7d92d9270b6261e2f3": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4000.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994294.6538544,
+      "attempts": 1
+    },
+    "4f1eff4ff8764e8d8f0037c233a8f1e8": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4000_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994315.9962375,
+      "attempts": 1
+    },
+    "804f83b37fb14d4eb03623150652407b": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4000_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994337.2908893,
+      "attempts": 1
+    },
+    "b922c65686eb407faa87c58cdfb32610": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4100.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994358.4999502,
+      "attempts": 1
+    },
+    "5772b64a4ff04aa79ef935bb30b2de57": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4100_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994379.8428752,
+      "attempts": 1
+    },
+    "024e8dc2ccd941228bddee1078027e85": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4100_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994401.5069902,
+      "attempts": 1
+    },
+    "7b95795a25d84c6798ad878de3135671": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4200.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994422.9421866,
+      "attempts": 1
+    },
+    "9d68d43a15cd49099c5ce7462d00f8f8": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4200_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994444.4852946,
+      "attempts": 1
+    },
+    "aa01285b9d224b678455e2e3881feff4": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4200_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994465.6749015,
+      "attempts": 1
+    },
+    "973eda2baaf34330bb7647879ac1c7ec": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4300.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994487.0721822,
+      "attempts": 1
+    },
+    "a75349222052459c866a2530cc37ca39": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4300_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994508.2323656,
+      "attempts": 1
+    },
+    "54111fe4feb04eb08c0c90a26cddc850": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4300_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994529.4072723,
+      "attempts": 1
+    },
+    "ec7a97c20db5462597c815ae5d043dd8": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4400.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994550.530219,
+      "attempts": 1
+    },
+    "461f2dde83f94036b9cfbc98058d054c": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4400_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994571.730937,
+      "attempts": 1
+    },
+    "bef8fdd3a8524f5ab6cbae49b0afed32": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4400_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994593.1938257,
+      "attempts": 1
+    },
+    "2a4b6e09ddbc412e990274a8e3c060e0": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4500.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994614.3847854,
+      "attempts": 1
+    },
+    "2377e4f0bc50438eb223652957e58d25": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4500_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994635.9320521,
+      "attempts": 1
+    },
+    "adad71dff160465ab74815210e6ba06b": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4500_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994657.4949963,
+      "attempts": 1
+    },
+    "c403cc5e169841448b0d46934a58d273": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4600.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994678.7891507,
+      "attempts": 1
+    },
+    "c09218c7e90a4645a7c99af7e19f073c": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4600_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994700.1980555,
+      "attempts": 1
+    },
+    "553f9a46d4fb4a1985460ec9d323e576": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4600_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994721.5013616,
+      "attempts": 1
+    },
+    "8c298182a2bf41ad9e097caf6da56132": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4700.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994742.8970811,
+      "attempts": 1
+    },
+    "4c4deddd22604defa21e1d76d4b4406f": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4700_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994764.305038,
+      "attempts": 1
+    },
+    "03dd5b9c140e45508771794b13eaf6cd": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4700_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994785.599045,
+      "attempts": 1
+    },
+    "a2a51070959c48e3a92fd9a833720aa3": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4800.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994807.186935,
+      "attempts": 1
+    },
+    "022040b2578e41a1a676dc849feffa55": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4800_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994828.5958645,
+      "attempts": 1
+    },
+    "d7f4c0f61f6640d58b164037ce85badf": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4800_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994850.0420375,
+      "attempts": 1
+    },
+    "b8db1153be2d423bb22f976a925bd94f": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4900.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994871.3191073,
+      "attempts": 1
+    },
+    "274ed7b83fbf42efa10fb77d8e77359f": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4900_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994892.709088,
+      "attempts": 1
+    },
+    "59d749697b144c3e87468568871a400f": {
+      "relative": "Raw_D50_seed2026_lr0.001/step4900_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994913.804787,
+      "attempts": 1
+    },
+    "f72f098b583a488682673663f3d5cdfc": {
+      "relative": "Raw_D50_seed2026_lr0.001/step5000_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994934.77337,
+      "attempts": 1
+    },
+    "60574d4534af4f5697b7cf1180234c32": {
+      "relative": "Raw_D50_seed2026_lr0.001/step5000_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994956.340297,
+      "attempts": 1
+    },
+    "a97888b080c14bc296809145d22f0d81": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0100.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994977.6553187,
+      "attempts": 1
+    },
+    "66f4eeb68d53465ba76fe43bd48f93a0": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0100_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794994998.805156,
+      "attempts": 1
+    },
+    "aea66c2dbdb742ebbd229ad95e2a2ee9": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0100_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995019.9752278,
+      "attempts": 1
+    },
+    "8af97bf4ccde471e87a882ff4a24f835": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0200.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995041.1379068,
+      "attempts": 1
+    },
+    "b51ee367f89747ad90de4176beeb4fd4": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0200_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995062.4230914,
+      "attempts": 1
+    },
+    "e5c9b5c2b6f6419096900413e8ee73b8": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0200_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995083.8732724,
+      "attempts": 1
+    },
+    "4a29626429f94132a552e32131128e24": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0300.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995105.1975408,
+      "attempts": 1
+    },
+    "bdd3be3c12f14eb79c75495052357228": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0300_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995126.48415,
+      "attempts": 1
+    },
+    "8e1311497e444e3aa42a0ec5a90296af": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0300_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995147.3753285,
+      "attempts": 1
+    },
+    "ac772809fa904d5e81e03b8973dae3dd": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0400.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995168.2922704,
+      "attempts": 1
+    },
+    "9b0c0d6804ba430cbfc2b148fc290899": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0400_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995189.4319994,
+      "attempts": 1
+    },
+    "4d525e379ab8499185663844163b6a01": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0400_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995210.669023,
+      "attempts": 1
+    },
+    "d9085f100e2942269dd2e2e43986759f": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0500.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995231.616221,
+      "attempts": 1
+    },
+    "f151568f50d4444e9f69919274688c73": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0500_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995252.60751,
+      "attempts": 1
+    },
+    "7cb904fd514c42f8a422d381e8606773": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0500_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995273.8252385,
+      "attempts": 1
+    },
+    "98f38c5b93d348fb96c128f0cb01d7a1": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0600.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995295.3624463,
+      "attempts": 1
+    },
+    "63ae24b41489472db58371698ab0ee4c": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0600_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995316.5180843,
+      "attempts": 1
+    },
+    "0fcc4384f19147c196abc2c4b997c44a": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0600_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995337.8969548,
+      "attempts": 1
+    },
+    "bc097cff8a9b4cefbe4822894f56071e": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0700.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995359.5172184,
+      "attempts": 1
+    },
+    "99cd4c92d6374dce87b0db6eb8277af9": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0700_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995380.7132726,
+      "attempts": 1
+    },
+    "8ad2ab4c1d7849b08e3a3b252943c08a": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0700_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995402.0978143,
+      "attempts": 1
+    },
+    "ff8a6e3742ff4a90aa1003821f95f602": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0800.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995423.7257965,
+      "attempts": 1
+    },
+    "616b797778b94b8dba099eba613ea5fd": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0800_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995444.909227,
+      "attempts": 1
+    },
+    "54329056c0a146dc9480dc4a3cac9758": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0800_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995466.0981543,
+      "attempts": 1
+    },
+    "6aa4cdd8bfab474d8e84932e8a3a43a6": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0900.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995487.2760699,
+      "attempts": 1
+    },
+    "b44ba1082c9146de957188d64f106641": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0900_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995508.506115,
+      "attempts": 1
+    },
+    "9e434b58e6414d299066bfcf01947ef0": {
+      "relative": "Raw_D50_seed2026_lr0.003/step0900_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995529.8682804,
+      "attempts": 1
+    },
+    "81f90fd0832d4fd39527fee108747b4a": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1000.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995551.225092,
+      "attempts": 1
+    },
+    "2d29b2fe6aa84714bf4dc8e1bd6c6a4d": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1000_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995572.5062256,
+      "attempts": 1
+    },
+    "aa4592adf79e4e7388abc14b3c69833f": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1000_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995593.7680676,
+      "attempts": 1
+    },
+    "636f367fd2014ebbad8889b07d205f71": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1100.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995615.2621894,
+      "attempts": 1
+    },
+    "a0a969949c0b48cc8eeee3f1d2f18d8d": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1100_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995636.4671662,
+      "attempts": 1
+    },
+    "9cc3003a68d94206a22e045234315769": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1100_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995657.5627105,
+      "attempts": 1
+    },
+    "32010dcc1d41451c944b5a6f6112d85d": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1200.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995678.74919,
+      "attempts": 1
+    },
+    "d16e7c3c6de9410c9a5a63f28ad55fc3": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1200_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995699.8973625,
+      "attempts": 1
+    },
+    "8e84062363da49a29ad11403d900a397": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1200_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995721.0789235,
+      "attempts": 1
+    },
+    "a70ab41f3b3a48a1b689abf0d6daab43": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1300.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995741.991454,
+      "attempts": 1
+    },
+    "3db720aff9fd46a893d0c5781e82ed95": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1300_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995763.2238152,
+      "attempts": 1
+    },
+    "79dfc2e4e5d8498c8f068976ef12184d": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1300_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995784.5081117,
+      "attempts": 1
+    },
+    "7eb5b3ca0e6f4086a4e7ad831388395b": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1400.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995805.8884275,
+      "attempts": 1
+    },
+    "8d21f5f341624fd08b79e6a3c666ec25": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1400_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995827.337337,
+      "attempts": 1
+    },
+    "d20a886b7f7f491fa80b8e5be5e4d8a4": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1400_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995848.8081174,
+      "attempts": 1
+    },
+    "d6e34c42c7e54d198a1f0c790798a814": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1500.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995870.13817,
+      "attempts": 1
+    },
+    "da1e12935c954328b9816ebfd4be2a70": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1500_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995891.4160886,
+      "attempts": 1
+    },
+    "d51f99be9a894d99973b16c209c3d1be": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1500_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995912.8489213,
+      "attempts": 1
+    },
+    "677be097f99d4338afb62b0c880c8085": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1600.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995934.0718663,
+      "attempts": 1
+    },
+    "53ec01a1fff84d6092e0eca1d5cc4a69": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1600_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995955.382247,
+      "attempts": 1
+    },
+    "d157252806d7440b892b119ca7ebcc4c": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1600_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995976.5529132,
+      "attempts": 1
+    },
+    "bd84879ffbf14a4e99cdb4c911e3f59b": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1700.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794995997.5578427,
+      "attempts": 1
+    },
+    "b07f1422720e492a9d4b2e5fb321990a": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1700_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996018.686095,
+      "attempts": 1
+    },
+    "1fea51be365643f3b73274a1d5b2a72d": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1700_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996040.1720047,
+      "attempts": 1
+    },
+    "cad6ddbbb6494ef2b6bb23b6ff22b438": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1800.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996061.9178066,
+      "attempts": 1
+    },
+    "a5004e07b6724246b9d23d59f5d8b2f7": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1800_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996083.3689141,
+      "attempts": 1
+    },
+    "52578bb2afe04ec0a9b289aff63795a0": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1800_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996106.1262076,
+      "attempts": 1
+    },
+    "c8b6de48bb1e4dd79fc9651a81f4510b": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1900.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996127.2390544,
+      "attempts": 1
+    },
+    "1518b7d72de441a5a36d4afb36d0c669": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1900_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996148.4218216,
+      "attempts": 1
+    },
+    "a04e15b57fef46d2b8d844a4532e1c5e": {
+      "relative": "Raw_D50_seed2026_lr0.003/step1900_dev_raw.npy",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996169.9728281,
+      "attempts": 1
+    },
+    "8db54fc385984169956f8dbe87be3a1f": {
+      "relative": "Raw_D50_seed2026_lr0.003/step2000.pt",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1794996190.855006,
+      "attempts": 1
+    },
+    "57006a7b754f453ba0fd48eff10f0d1e": {
+      "relative": "Raw_D50_seed2026_lr0.003/step2000_dev_metrics.json",
+      "reason": "Independent web download unavailable; no remote claim",
+      "last_attempt": 1795007839.3787138,
+      "attempts": 1
+    }
+  },
+  "reserved_browser_download_bytes": 321631766,
+  "readback_bytes": 239698014,
+  "training_dependency": false,
+  "all_local_copies_retained": true,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 103084105728,
+    "LOCAL_ARTIFACT/": 116400812032
+  },
+  "current": "Raw_D50_seed2026_lr0.003/step2000_dev_raw.npy"
+}

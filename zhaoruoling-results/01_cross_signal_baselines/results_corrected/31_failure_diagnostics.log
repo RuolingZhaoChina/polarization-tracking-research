@@ -1,0 +1,22 @@
+Diagnosing 100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat ...
+Diagnosing 400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat ...
+Diagnosing 400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat ...
+Diagnosing 400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat ...
+Diagnosing 400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat ...
+
+Per-recording diagnostic summary:
+                                                         file  delta_lambda_nm  n_predictions  mean_angular_error_deg  median_angular_error_deg  p95_angular_error_deg  mean_calibration_age_rows
+  100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat              1.0          29999                4.031935                  3.163244              10.214786                 124.504150
+400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat             -5.0         119999                2.021997                  1.487938               5.632306                 124.501038
+400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat              5.0         119999                1.496508                  1.071080               4.293604                 124.501038
+400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat             10.0         119999                1.747497                  1.173567               5.286673                 124.501038
+400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat             14.0         119999                2.105357                  1.519951               5.914469                 124.501038
+
+Saved:
+  LOCAL_ARTIFACT/31_calibration_conditioning.csv
+  LOCAL_ARTIFACT/31_local_map_error_by_origin.csv.gz
+  LOCAL_ARTIFACT/31_failure_diagnostics_summary.csv
+
+Interpretation: this is a local Ridge-map diagnostic, NOT the Chronos/Drift pipeline.
+Use it to locate poorly conditioned calibration windows and error-heavy periods;
+do not compare its scores directly with Advanced's 9.79-degree result as a matched arm.

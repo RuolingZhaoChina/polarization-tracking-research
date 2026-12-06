@@ -1,0 +1,76 @@
+{
+  "author": "Ruoling Zhao (赵若伶)",
+  "started_utc": "2026-11-06T07:22:14.492064+00:00",
+  "completed_utc": "2026-11-06T07:27:13.933225+00:00",
+  "source_git_head": "e7959c16aa314f5ddc33e61e2b89f824460f0540",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "python_executable": "LOCAL_ARTIFACT/python.exe",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4",
+  "scipy": "1.11.4",
+  "matplotlib": "3.11.2",
+  "window_rows": 250,
+  "ridge_alpha": 0.01,
+  "refresh_strides": [
+    50,
+    125,
+    250,
+    500
+  ],
+  "map_end_grid": "250 + k*stride, inclusive end bound floor(.8*N); last label end-1",
+  "origin_grid": "range(floor(.5*N), floor(.8*N)-1)",
+  "PAX_access": "rolling historical PAX through t; complete MAT container loaded; no tail fitted/scored",
+  "historical_holdout_previously_examined": true,
+  "records": {
+    "100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat": {
+      "n_rows": 100000,
+      "cutoff_row_exclusive": 80000,
+      "first_origin": 50000,
+      "last_origin": 79998,
+      "last_target": 79999,
+      "predictions_per_stride": 29999,
+      "source_sha256": "b0b8c43819c1c5a7e2727a7c5ba41451743bf123f1f3d34e179f0eeb6470be05"
+    },
+    "400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat": {
+      "n_rows": 400000,
+      "cutoff_row_exclusive": 320000,
+      "first_origin": 200000,
+      "last_origin": 319998,
+      "last_target": 319999,
+      "predictions_per_stride": 119999,
+      "source_sha256": "5e8b0b680b896b853519f64b5bb4495af1fc30a6daf1766b333800b154785ed2"
+    },
+    "400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat": {
+      "n_rows": 400000,
+      "cutoff_row_exclusive": 320000,
+      "first_origin": 200000,
+      "last_origin": 319998,
+      "last_target": 319999,
+      "predictions_per_stride": 119999,
+      "source_sha256": "9929b45ccbba99f5d9fda4014134c34ead14deccc409c23f11cc82378b71576b"
+    },
+    "400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat": {
+      "n_rows": 400000,
+      "cutoff_row_exclusive": 320000,
+      "first_origin": 200000,
+      "last_origin": 319998,
+      "last_target": 319999,
+      "predictions_per_stride": 119999,
+      "source_sha256": "f6d4098101884dd165ad16181714937f1dc08c8980e4744b0d6e66f28cf31771"
+    },
+    "400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat": {
+      "n_rows": 400000,
+      "cutoff_row_exclusive": 320000,
+      "first_origin": 200000,
+      "last_origin": 319998,
+      "last_target": 319999,
+      "predictions_per_stride": 119999,
+      "source_sha256": "d416a492485cb66adc8f2bf90d1cfd0996e08eb759b120340fb7cef4beaffa39"
+    }
+  },
+  "corrected_script_sha256": {
+    "31_failure_diagnostics.py": "fbb4e0728665ee9bdf9cb5d589864b16cc4289d1d6f0c67a149cfebae546b453",
+    "32_calibration_refresh_ablation.py": "353d0fe73a81a7b92a3f3ab048c1d45fe297a28dc2779a14505c9d61069ed4e8",
+    "cleanup_and_validate.py": "110d91fa6ace43b425c2b27ce39f08d1631a8ac2fa0fefaf683624e8aceaaae3"
+  }
+}

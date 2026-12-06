@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "timestamp": 1794990623.2122035,
+  "worker_pid": 51400,
+  "originals_verified": 508,
+  "local_copies_verified": 508,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "resume_evidence_sha256": "c4efbffcea6781579d248cf67e3c08f1c6b856d74861e40ce63f6c0849dbea79",
+  "protected_checkpoint_sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+  "completed_candidates_preserved": 2,
+  "resume_update": 3900,
+  "remaining_candidates": 88,
+  "remaining_optimizer_updates": 436100,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 105628921856,
+    "LOCAL_ARTIFACT/": 117323313152
+  },
+  "projected_remaining_free_bytes": {
+    "LOCAL_ARTIFACT/": 11709083520,
+    "LOCAL_ARTIFACT/": 82749687856
+  },
+  "oneDrive_required_for_training": false,
+  "local_eviction_enabled": false,
+  "historical_rng_snapshot_available": false,
+  "historical_rng_independence_bitwise_validated": true,
+  "training_method_sha256": "906e511d491dea0fe5e19b7f9088d455a173db27e6187a90ad56a3536941c736"
+}

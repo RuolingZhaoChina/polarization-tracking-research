@@ -1,0 +1,10 @@
+{
+  "method": "authenticated-onedrive-web-download",
+  "cloud_url": "PRIVATE_CLOUD_LOCATION_REDACTED
+  "download_path": "LOCAL_ARTIFACT/5849fbf7c100468694abf3ae11948ef0.zip",
+  "local_publish_path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\2026-11-09-recovery-v1\\immutable-uploader\\5849fbf7c100468694abf3ae11948ef0.zip",
+  "downloaded_archive": "LOCAL_ARTIFACT/Experiment-33.zip",
+  "downloaded_archive_sha256": "2e8c04266ea22afaf6d70493e80c5c95793f8d5eccaecd6777e4382ac974026e",
+  "archive_member": "Experiment-33/logs/2026-11-09-recovery-v1/immutable-uploader/5849fbf7c100468694abf3ae11948ef0.zip",
+  "utc": "2026-11-09T15:14:49.973703+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "actual_runner_constructed": true,
+  "training_method_object_unchanged": true,
+  "restore_method_object_unchanged": true,
+  "real_PAX_supervision_reads": [],
+  "completed_candidates": 2,
+  "completed_checkpoint_count": 139,
+  "resume_update": 3900,
+  "run_output": "LOCAL_ARTIFACT/execution_cloudfirst_20261116_prepared",
+  "training_disabled": true,
+  "premature_real_evaluation_rejected": true,
+  "preflight_checks": 536,
+  "source_sha256": {
+    "registered_training_source": "906e511d491dea0fe5e19b7f9088d455a173db27e6187a90ad56a3536941c736",
+    "benchmark_source": "8cee8c18209e1e2ff3fa84280a726c30add3b7a9050a7fac784d3c89b30e240f"
+  }
+}

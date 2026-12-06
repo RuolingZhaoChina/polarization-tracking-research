@@ -1,0 +1,9 @@
+{
+  "job": "06c707e6866f4ce882280f1c801ced2f",
+  "relative": "Raw_D50_seed2026_lr0.003/candidate_validation.json",
+  "url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+  "requested": 1794993064.650053,
+  "expected_bytes": 927,
+  "expected_sha256": "1103f2c85a9ed9f8f86836ed6dcf6dab7f7f4ff567f97e30b580872e5657719f",
+  "attempt": 1
+}

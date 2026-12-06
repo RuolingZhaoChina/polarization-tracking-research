@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/run_benchmark.py", line 491, in main
+    job=Benchmark(cfg);job.execute();return 0
+                       ^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/run_benchmark.py", line 466, in execute
+    self.train_group(Features(self.data,self.store),['Raw'],SEEDS)
+  File "LOCAL_ARTIFACT/run_benchmark.py", line 228, in train_group
+    opt.step();require(all(torch.isfinite(p).all() for p in params),'Nonfinite head parameter')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/run_benchmark.py", line 228, in <genexpr>
+    opt.step();require(all(torch.isfinite(p).all() for p in params),'Nonfinite head parameter')
+                           ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+

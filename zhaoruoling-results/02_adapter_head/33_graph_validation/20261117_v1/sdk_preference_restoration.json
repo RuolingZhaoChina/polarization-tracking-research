@@ -1,0 +1,6 @@
+{
+    "previous_original_disable_wam":  false,
+    "observed_after_failed_host":  true,
+    "restored_disable_wam":  false,
+    "reason":  "Restore original SDK preference after failed legacy host"
+}

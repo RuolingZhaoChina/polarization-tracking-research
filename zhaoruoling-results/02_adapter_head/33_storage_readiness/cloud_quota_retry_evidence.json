@@ -1,0 +1,11 @@
+{
+    "Method":  "Authenticated Northwestern OneDrive web UI via Windows accessibility",
+    "Host":  "nuwildcat-my.sharepoint.com",
+    "NorthwesternBrandingObserved":  true,
+    "QuotaLabels":  [
+                        "Storage: \u003c 0.1 GB 已使用 1 TB (1%)"
+                    ],
+    "ObservedUTC":  "2026-11-08T12:53:53.2422065Z",
+    "ConservativeRemainingBytes":  990000000000,
+    "RemainingIsLowerBoundNotExact":  true
+}

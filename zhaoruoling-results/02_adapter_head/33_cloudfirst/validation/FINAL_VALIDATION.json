@@ -1,0 +1,83 @@
+{
+  "overall_status": "PARTIAL_PASS_NOT_READY_FOR_88_CANDIDATES",
+  "can_certify_remaining_88": false,
+  "training_restart_allowed": false,
+  "training_started": false,
+  "running_benchmark_pids": [],
+  "large_feature_shards": 3,
+  "shard_bytes": 75497600,
+  "shape": [
+    4096,
+    2,
+    3,
+    768
+  ],
+  "dtype": "float32",
+  "live_cloud_upload_route": "Windows OneDrive sync of closed staged replicas",
+  "independent_web_download_and_sha256_passed": true,
+  "cloud_objects_verified": 4,
+  "fresh_cloud_restore_passed": true,
+  "one_verified_synthetic_cache_evicted_then_restored": true,
+  "open_reader_and_numpy_mmap_protection_passed": true,
+  "protected_update3900_recovered_bitwise": true,
+  "protected_checkpoint_never_evicted": true,
+  "historical_rng_state_available": false,
+  "resumable_transfer_fault_backend": "Protocol-accurate local simulation with actual-size bytes; not live Graph",
+  "live_Graph_auth_and_test": "Not configured; user explicitly elected web transfers and local fault testing",
+  "local_fault_suite_checks": {
+    "fault_tests_final.json": 24,
+    "reader_checkpoint_tests.json": 12,
+    "reservation_tests_final.json": 6,
+    "verification_headroom_tests.json": 4,
+    "mmap_reader_test.json": "additional policy checks",
+    "concurrency_checkpoint_policy_tests.json": "additional policy checks"
+  },
+  "cache_caps": {
+    "D": 30000000000,
+    "C": 8000000000,
+    "combined": 38000000000,
+    "C_verification_reserve": 2000000000,
+    "unverified_queue": 4000000000,
+    "queue_jobs": 20000
+  },
+  "cross_process_space_reservations_passed": true,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 101893050368,
+    "LOCAL_ARTIFACT/": 117991837696
+  },
+  "measured_validation_footprint": {
+    "D_validation_bytes": 227526087,
+    "C_validation_work_bytes": 1057355978,
+    "C_resident_replica_bytes": 226889728,
+    "independent_browser_archive_bytes": 302373106,
+    "total_validation_bytes": 1814144899
+  },
+  "cloud_quota_GB_reported_available": 1023.33,
+  "cloud_quota_sufficient": true,
+  "replica_release_blocker": {
+    "HRESULT": "0x8007016A",
+    "win32_error": 362,
+    "os_english_message": "The cloud file provider is not running.",
+    "pin_attribute_release_timed_out": true,
+    "standard_shell_free_up_space_also_failed": true,
+    "full_resident_replica_still_counted": true
+  },
+  "direct_web_upload_alternative": "Attempted, but exact file-picker acknowledgement was not confirmed. No passed direct-web-upload claim.",
+  "original_artifacts_preserved": 508,
+  "historical_local_copies_preserved": 508,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "protocol_and_training_settings_changed": false,
+  "remaining_candidates": 88,
+  "remaining_trajectory_updates_from_checkpoint": 436100,
+  "scientific_conclusions": null,
+  "next_required_validation": [
+    "Fix verified-replica cache reclamation and demonstrate actual allocated bytes reaching zero without provider readback, OR validate a cold archive excluded from desktop sync with direct browser uploads",
+    "Revalidate the complete C-side budget across multiple family turnovers",
+    "Integrate catalog readers/pins and phase-boundary cache restoration with the registered runner before an end-to-end readiness claim"
+  ],
+  "stage_commit_push_performed": false
+}

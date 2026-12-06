@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-08T14:57:28.112408+00:00",
+  "status": "stopped_on_confirmed_sync_warning",
+  "completed_candidates": 2,
+  "completed_optimizer_updates": 13943,
+  "checkpoint_validations": 139,
+  "last_recoverable_checkpoint": {
+    "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\Raw_D50_seed123_lr0.001\\step3900.pt",
+    "bytes": 381454,
+    "sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+    "remote_upload_verified": false
+  },
+  "last_recoverable_update_in_affected_candidate": 3900,
+  "affected_candidate": "Raw_D50_seed123_lr0.001",
+  "worker_exited": true,
+  "all_recorded_numerical_validation_checks_passed": true,
+  "protocol_and_worker_source_unchanged": true,
+  "frozen_manifests_verified": 73,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 104442126336,
+    "LOCAL_ARTIFACT/": 110972874752
+  },
+  "scientific_conclusions": null,
+  "restart_performed": false
+}

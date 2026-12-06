@@ -1,0 +1,14 @@
+{
+  "synthetic_shards": 3,
+  "shape": [
+    4096,
+    2,
+    3,
+    768
+  ],
+  "dtype": "float32",
+  "shard_bytes": 75497600,
+  "protected_checkpoint_preserved": true,
+  "independently_cloud_verified": false,
+  "seconds": 2.466830300007132
+}

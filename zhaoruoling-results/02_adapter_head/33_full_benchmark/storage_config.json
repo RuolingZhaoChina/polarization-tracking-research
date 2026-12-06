@@ -1,0 +1,17 @@
+{
+  "run_id": "2026-11-07_v1",
+  "artifact_root": null,
+  "scratch_root": null,
+  "artifact_root_env": "EX33_ARTIFACT_ROOT",
+  "scratch_root_env": "EX33_SCRATCH_ROOT",
+  "northwestern_relative_folder": "FiO-Polarization-Research/Experiment-33",
+  "scratch_relative_folder": ".local/scratch",
+  "minimum_free_bytes": 10000000000,
+  "maximum_local_artifact_bytes": 60000000000,
+  "maximum_scratch_bytes": 8000000000,
+  "maximum_shard_bytes": 2000000000,
+  "required_cloud_free_bytes": 120493464528,
+  "frozen_manifest_directory": "runs/2026-11-07_v1/manifests",
+  "manifest_lock_file": "runs/2026-11-07_v1/manifest_lock.json",
+  "readiness_record": "../33_storage_readiness/readiness.json"
+}

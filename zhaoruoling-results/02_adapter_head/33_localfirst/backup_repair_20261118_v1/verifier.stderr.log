@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/verify_completed_batch.py", line 74, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "LOCAL_ARTIFACT/verify_completed_batch.py", line 62, in main
+    R.require(time.time()-requested<120,'Independent web download timed out: '+r['relative'])
+  File "LOCAL_ARTIFACT/local_store.py", line 13, in require
+    if not ok:raise SafetyError(message)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+local_store.SafetyError: Independent web download timed out: Raw_D50_seed2026_lr0.001/step5000.pt

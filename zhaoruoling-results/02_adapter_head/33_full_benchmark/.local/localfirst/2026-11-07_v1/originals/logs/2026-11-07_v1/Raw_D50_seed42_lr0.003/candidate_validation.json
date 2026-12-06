@@ -1,0 +1,23 @@
+{
+  "arm": "Raw",
+  "deployment": "D50",
+  "seed": 42,
+  "lr": 0.003,
+  "candidate": "Raw_D50_seed42_lr0.003",
+  "update": 5000,
+  "updates": 5000,
+  "checkpoints": 50,
+  "initial_head_digest": "fd24d16b7bac8ce4c6848d4294e75d6f1f0aad1cd902dc4a9b04169bd99d649c",
+  "final_head_digest": "2780f2500da1c89a05c23336fc7c1280995a6501ce384dd487e356e9aa92a9e6",
+  "elapsed_seconds": 660.0819412000128,
+  "clipped_updates": 15,
+  "max_gradient_norm": 1.2919366359710693,
+  "training_log": {
+    "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\2026-11-07_v1\\Raw_D50_seed42_lr0.003\\training_updates.csv",
+    "bytes": 324322,
+    "sha256": "a0315ac4347db5786391705551be82970aca478d15812efefdcd7743ac4bca22",
+    "remote_upload_verified": false
+  },
+  "finite_values_all_updates": true,
+  "backbone_gradients": false
+}

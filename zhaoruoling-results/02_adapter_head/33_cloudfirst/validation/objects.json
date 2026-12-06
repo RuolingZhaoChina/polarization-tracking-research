@@ -1,0 +1,34 @@
+[
+  {
+    "id": "0e4a5d506e5d44249705e44133c5726d",
+    "path": "LOCAL_ARTIFACT/synthetic_00.npy",
+    "bytes": 75497600,
+    "sha256": "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+    "kind": "feature",
+    "replica": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\0e4a5d506e5d44249705e44133c5726d\\synthetic_00.npy"
+  },
+  {
+    "id": "920782a6dfb24ee6a7ca35ae31f5bfc6",
+    "path": "LOCAL_ARTIFACT/synthetic_01.npy",
+    "bytes": 75497600,
+    "sha256": "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+    "kind": "feature",
+    "replica": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\920782a6dfb24ee6a7ca35ae31f5bfc6\\synthetic_01.npy"
+  },
+  {
+    "id": "9f5989253e6f41de8c18a018dbf06354",
+    "path": "LOCAL_ARTIFACT/synthetic_02.npy",
+    "bytes": 75497600,
+    "sha256": "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+    "kind": "feature",
+    "replica": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\9f5989253e6f41de8c18a018dbf06354\\synthetic_02.npy"
+  },
+  {
+    "id": "07ebacde67b445b78db92e974fe9678a",
+    "path": "LOCAL_ARTIFACT/protected_step3900.pt",
+    "bytes": 381454,
+    "sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+    "kind": "protected-checkpoint",
+    "replica": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\logs\\cloudfirst-validation-20261114\\07ebacde67b445b78db92e974fe9678a\\protected_step3900.pt"
+  }
+]

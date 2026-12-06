@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "count": 6,
+  "checks": [
+    "same-process competing allocation blocked",
+    "second process sees first-process reservation",
+    "reservation released on normal exit",
+    "dead owner reservation safely reconciled by PID and creation time",
+    "C cap counts outstanding reservations",
+    "D cap counts outstanding reservations"
+  ],
+  "actual_large_allocations": 0,
+  "benchmark_started": false
+}

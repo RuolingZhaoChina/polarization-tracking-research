@@ -1,0 +1,38 @@
+{
+  "time": 1795168431.6277335,
+  "monitor_pid": 52440,
+  "worker_pid": 52112,
+  "worker_alive": true,
+  "completed_candidates": 33,
+  "candidate": "Pretrained-H_D70_seed123_lr0.003",
+  "update": 4000,
+  "stage": "head_training",
+  "status": "running",
+  "latest_validated_checkpoint": {
+    "candidate": "Pretrained-H_D70_seed123_lr0.003",
+    "update": 4000,
+    "path": "LOCAL_ARTIFACT/step4000.pt",
+    "sha256": "5bcde9ece8d07314ebe604bf27f97f13c8ead587fa6ae3ada33ee03dc82af026"
+  },
+  "backup_verification": {
+    "remote-verified": {
+      "files": 303,
+      "bytes": 239698014
+    },
+    "awaiting-readback": {
+      "files": 897,
+      "bytes": 812939084
+    },
+    "queued": {
+      "files": 3868,
+      "bytes": 28419085094
+    }
+  },
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 96551985152,
+    "LOCAL_ARTIFACT/": 95754829824
+  },
+  "failed_checks": [],
+  "failure_record_exists": true,
+  "automatic_restart": false
+}

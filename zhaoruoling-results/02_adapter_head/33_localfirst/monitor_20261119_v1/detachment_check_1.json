@@ -1,0 +1,28 @@
+{
+  "observed_time": 1795101785.353576,
+  "launch_shell_pid": 49744,
+  "launch_shell_still_alive": false,
+  "reporter_identity": {
+    "pid": 43668,
+    "parent_pid": 5296,
+    "created": 1795101755.49181,
+    "interval_seconds": 30,
+    "worker_pid": 52112,
+    "original_monitor_pid": 52440,
+    "report": "LOCAL_ARTIFACT/PROGRESS.md",
+    "automatic_restart": false,
+    "browser_automation": false
+  },
+  "reporter_alive": true,
+  "worker_52112_alive": true,
+  "original_monitor_52440_alive": true,
+  "cycle": 1,
+  "heartbeat": 1795101756.451755,
+  "completed_candidates": 17,
+  "raw_completed": 17,
+  "candidate": "Raw_D70_seed2026_lr0.003",
+  "update": 2900,
+  "safety_reasons": [],
+  "report_size": 2500,
+  "history_lines": 1
+}

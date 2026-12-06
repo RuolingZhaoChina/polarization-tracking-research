@@ -1,0 +1,2 @@
+file,delta_lambda_nm,n_predictions,mean_angular_error_deg,median_angular_error_deg,p95_angular_error_deg,mean_calibration_age_rows
+2k_samples_txp_1551.5_pax_1556.5_synthetic.mat,5.0,599,2.261713927234605,2.175205068785718,4.2587884180766,112.18697829716194

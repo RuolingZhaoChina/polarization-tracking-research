@@ -1,0 +1,10 @@
+{
+  "files": {
+    "common.py": "069a95bb5ec781409d2465b998acb8c23d6de1efb5cbc25fd8f668673cd7b8b6",
+    "metadata_io.py": "52b73d7e4a7332bad65cad3efe14a62d4cda4d1e012ef0b93deed6f1dad315bf",
+    "services.py": "b66dc903ec0e8e38e4fe4167e16c42a24fedb0b79b17498ef81b828f68d2192c",
+    "supervisor.py": "9527ec1e829d03db93cc43961106823f970e16d1cc7c0b2566a934e558e82aab",
+    "test_metadata_fix.py": "725503661d34bf96ae2ea05e1ce0810a1574070fcfe580313fb91c38a4509693",
+    "worker.py": "5aeb0d230972ba5917ee8e655937c1bed83c0b8273921b1e2d690a74f46875c7"
+  }
+}

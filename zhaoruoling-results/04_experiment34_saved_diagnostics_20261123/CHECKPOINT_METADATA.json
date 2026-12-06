@@ -1,0 +1,884 @@
+[
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 42,
+    "path": "LOCAL_ARTIFACT/step4200.pt",
+    "update": 4200,
+    "candidate": {
+      "arm": "Raw",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.003,
+      "candidate": "Raw_D50_seed42_lr0.003",
+      "update": 4200
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "87590dd03e0099ff83b234d13970af8ee0252ccb46aae7dca13ebbed69648092",
+    "initial_head_digest": "fd24d16b7bac8ce4c6848d4294e75d6f1f0aad1cd902dc4a9b04169bd99d649c",
+    "head_parameter_count": 31171,
+    "head_shapes": {
+      "net.0.weight": [
+        128,
+        193
+      ],
+      "net.0.bias": [
+        128
+      ],
+      "net.2.weight": [
+        48,
+        128
+      ],
+      "net.2.bias": [
+        48
+      ],
+      "net.4.weight": [
+        3,
+        48
+      ],
+      "net.4.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4200.0,
+    "optimizer_step_max": 4200.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": false
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 42,
+    "path": "LOCAL_ARTIFACT/step4700.pt",
+    "update": 4700,
+    "candidate": {
+      "arm": "Pretrained-H",
+      "deployment": "D50",
+      "seed": 42,
+      "lr": 0.003,
+      "candidate": "Pretrained-H_D50_seed42_lr0.003",
+      "update": 4700
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "87590dd03e0099ff83b234d13970af8ee0252ccb46aae7dca13ebbed69648092",
+    "initial_head_digest": "4d444eaa30e7ff312975f553e37f62914c18ec3265988ddb139376b5d48b176b",
+    "head_parameter_count": 31075,
+    "head_shapes": {
+      "channel.weight": [
+        32,
+        768
+      ],
+      "channel.bias": [
+        32
+      ],
+      "hidden.weight": [
+        64,
+        97
+      ],
+      "hidden.bias": [
+        64
+      ],
+      "output.weight": [
+        3,
+        64
+      ],
+      "output.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4700.0,
+    "optimizer_step_max": 4700.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 123,
+    "path": "LOCAL_ARTIFACT/step3000.pt",
+    "update": 3000,
+    "candidate": {
+      "arm": "Raw",
+      "deployment": "D50",
+      "seed": 123,
+      "lr": 0.001,
+      "candidate": "Raw_D50_seed123_lr0.001",
+      "update": 3000
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "a3a7c4eae517b1f00b56f4ae44fe73175188ef3ed2ca16b8a92ecf29f98b0bce",
+    "initial_head_digest": "d0cb0b650e2dcfdeb4b7585c4da00f3fe22783cb91f21317a40b920ab391879f",
+    "head_parameter_count": 31171,
+    "head_shapes": {
+      "net.0.weight": [
+        128,
+        193
+      ],
+      "net.0.bias": [
+        128
+      ],
+      "net.2.weight": [
+        48,
+        128
+      ],
+      "net.2.bias": [
+        48
+      ],
+      "net.4.weight": [
+        3,
+        48
+      ],
+      "net.4.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 3000.0,
+    "optimizer_step_max": 3000.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": false
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 123,
+    "path": "LOCAL_ARTIFACT/step4700.pt",
+    "update": 4700,
+    "candidate": {
+      "arm": "Pretrained-H",
+      "deployment": "D50",
+      "seed": 123,
+      "lr": 0.003,
+      "candidate": "Pretrained-H_D50_seed123_lr0.003",
+      "update": 4700
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "a3a7c4eae517b1f00b56f4ae44fe73175188ef3ed2ca16b8a92ecf29f98b0bce",
+    "initial_head_digest": "66b85b9a756464dc0859399e75c921acc9571be20bff207b8ea4a53d79444d17",
+    "head_parameter_count": 31075,
+    "head_shapes": {
+      "channel.weight": [
+        32,
+        768
+      ],
+      "channel.bias": [
+        32
+      ],
+      "hidden.weight": [
+        64,
+        97
+      ],
+      "hidden.bias": [
+        64
+      ],
+      "output.weight": [
+        3,
+        64
+      ],
+      "output.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4700.0,
+    "optimizer_step_max": 4700.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 2026,
+    "path": "LOCAL_ARTIFACT/step2500.pt",
+    "update": 2500,
+    "candidate": {
+      "arm": "Raw",
+      "deployment": "D50",
+      "seed": 2026,
+      "lr": 0.003,
+      "candidate": "Raw_D50_seed2026_lr0.003",
+      "update": 2500
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "4b188cb0e7fb2fa080911e888a679e2cd6d9e7c2ac80515ea731011b06ef542e",
+    "initial_head_digest": "c8d0e7b1f64bff302daadde1877d7ca47976dcdfa577dd52b6cb98fae58387af",
+    "head_parameter_count": 31171,
+    "head_shapes": {
+      "net.0.weight": [
+        128,
+        193
+      ],
+      "net.0.bias": [
+        128
+      ],
+      "net.2.weight": [
+        48,
+        128
+      ],
+      "net.2.bias": [
+        48
+      ],
+      "net.4.weight": [
+        3,
+        48
+      ],
+      "net.4.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 2500.0,
+    "optimizer_step_max": 2500.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 2026,
+    "path": "LOCAL_ARTIFACT/step4500.pt",
+    "update": 4500,
+    "candidate": {
+      "arm": "Pretrained-H",
+      "deployment": "D50",
+      "seed": 2026,
+      "lr": 0.003,
+      "candidate": "Pretrained-H_D50_seed2026_lr0.003",
+      "update": 4500
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "4b188cb0e7fb2fa080911e888a679e2cd6d9e7c2ac80515ea731011b06ef542e",
+    "initial_head_digest": "9980c5b311a5c00cd0b15f569b3004aaf502819cdaab8789b7780732aa2864f0",
+    "head_parameter_count": 31075,
+    "head_shapes": {
+      "channel.weight": [
+        32,
+        768
+      ],
+      "channel.bias": [
+        32
+      ],
+      "hidden.weight": [
+        64,
+        97
+      ],
+      "hidden.bias": [
+        64
+      ],
+      "output.weight": [
+        3,
+        64
+      ],
+      "output.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4500.0,
+    "optimizer_step_max": 4500.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 42,
+    "path": "LOCAL_ARTIFACT/step2700.pt",
+    "update": 2700,
+    "candidate": {
+      "arm": "Raw",
+      "deployment": "D60",
+      "seed": 42,
+      "lr": 0.003,
+      "candidate": "Raw_D60_seed42_lr0.003",
+      "update": 2700
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "549a1e11596adccf249dd3bcc4322409b490df95ab06fd31004800ac3174a8f7",
+    "initial_head_digest": "fd24d16b7bac8ce4c6848d4294e75d6f1f0aad1cd902dc4a9b04169bd99d649c",
+    "head_parameter_count": 31171,
+    "head_shapes": {
+      "net.0.weight": [
+        128,
+        193
+      ],
+      "net.0.bias": [
+        128
+      ],
+      "net.2.weight": [
+        48,
+        128
+      ],
+      "net.2.bias": [
+        48
+      ],
+      "net.4.weight": [
+        3,
+        48
+      ],
+      "net.4.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 2700.0,
+    "optimizer_step_max": 2700.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 42,
+    "path": "LOCAL_ARTIFACT/step4500.pt",
+    "update": 4500,
+    "candidate": {
+      "arm": "Pretrained-H",
+      "deployment": "D60",
+      "seed": 42,
+      "lr": 0.003,
+      "candidate": "Pretrained-H_D60_seed42_lr0.003",
+      "update": 4500
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "549a1e11596adccf249dd3bcc4322409b490df95ab06fd31004800ac3174a8f7",
+    "initial_head_digest": "4d444eaa30e7ff312975f553e37f62914c18ec3265988ddb139376b5d48b176b",
+    "head_parameter_count": 31075,
+    "head_shapes": {
+      "channel.weight": [
+        32,
+        768
+      ],
+      "channel.bias": [
+        32
+      ],
+      "hidden.weight": [
+        64,
+        97
+      ],
+      "hidden.bias": [
+        64
+      ],
+      "output.weight": [
+        3,
+        64
+      ],
+      "output.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4500.0,
+    "optimizer_step_max": 4500.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 123,
+    "path": "LOCAL_ARTIFACT/step5000.pt",
+    "update": 5000,
+    "candidate": {
+      "arm": "Raw",
+      "deployment": "D60",
+      "seed": 123,
+      "lr": 0.001,
+      "candidate": "Raw_D60_seed123_lr0.001",
+      "update": 5000
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "4f11c7c2cb296985f7da3067a478b8b48f852ba7c0322bbfeb99c3308794aff9",
+    "initial_head_digest": "d0cb0b650e2dcfdeb4b7585c4da00f3fe22783cb91f21317a40b920ab391879f",
+    "head_parameter_count": 31171,
+    "head_shapes": {
+      "net.0.weight": [
+        128,
+        193
+      ],
+      "net.0.bias": [
+        128
+      ],
+      "net.2.weight": [
+        48,
+        128
+      ],
+      "net.2.bias": [
+        48
+      ],
+      "net.4.weight": [
+        3,
+        48
+      ],
+      "net.4.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 5000.0,
+    "optimizer_step_max": 5000.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 123,
+    "path": "LOCAL_ARTIFACT/step4400.pt",
+    "update": 4400,
+    "candidate": {
+      "arm": "Pretrained-H",
+      "deployment": "D60",
+      "seed": 123,
+      "lr": 0.003,
+      "candidate": "Pretrained-H_D60_seed123_lr0.003",
+      "update": 4400
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "4f11c7c2cb296985f7da3067a478b8b48f852ba7c0322bbfeb99c3308794aff9",
+    "initial_head_digest": "66b85b9a756464dc0859399e75c921acc9571be20bff207b8ea4a53d79444d17",
+    "head_parameter_count": 31075,
+    "head_shapes": {
+      "channel.weight": [
+        32,
+        768
+      ],
+      "channel.bias": [
+        32
+      ],
+      "hidden.weight": [
+        64,
+        97
+      ],
+      "hidden.bias": [
+        64
+      ],
+      "output.weight": [
+        3,
+        64
+      ],
+      "output.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4400.0,
+    "optimizer_step_max": 4400.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 2026,
+    "path": "LOCAL_ARTIFACT/step4900.pt",
+    "update": 4900,
+    "candidate": {
+      "arm": "Raw",
+      "deployment": "D60",
+      "seed": 2026,
+      "lr": 0.003,
+      "candidate": "Raw_D60_seed2026_lr0.003",
+      "update": 4900
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "3f0ba326517a6d92835a5d719d095d409bc58c15e3b04ae21003b2a83ca7c46d",
+    "initial_head_digest": "c8d0e7b1f64bff302daadde1877d7ca47976dcdfa577dd52b6cb98fae58387af",
+    "head_parameter_count": 31171,
+    "head_shapes": {
+      "net.0.weight": [
+        128,
+        193
+      ],
+      "net.0.bias": [
+        128
+      ],
+      "net.2.weight": [
+        48,
+        128
+      ],
+      "net.2.bias": [
+        48
+      ],
+      "net.4.weight": [
+        3,
+        48
+      ],
+      "net.4.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4900.0,
+    "optimizer_step_max": 4900.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 2026,
+    "path": "LOCAL_ARTIFACT/step4900.pt",
+    "update": 4900,
+    "candidate": {
+      "arm": "Pretrained-H",
+      "deployment": "D60",
+      "seed": 2026,
+      "lr": 0.003,
+      "candidate": "Pretrained-H_D60_seed2026_lr0.003",
+      "update": 4900
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "3f0ba326517a6d92835a5d719d095d409bc58c15e3b04ae21003b2a83ca7c46d",
+    "initial_head_digest": "9980c5b311a5c00cd0b15f569b3004aaf502819cdaab8789b7780732aa2864f0",
+    "head_parameter_count": 31075,
+    "head_shapes": {
+      "channel.weight": [
+        32,
+        768
+      ],
+      "channel.bias": [
+        32
+      ],
+      "hidden.weight": [
+        64,
+        97
+      ],
+      "hidden.bias": [
+        64
+      ],
+      "output.weight": [
+        3,
+        64
+      ],
+      "output.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 4900.0,
+    "optimizer_step_max": 4900.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 42,
+    "path": "LOCAL_ARTIFACT/step3100.pt",
+    "update": 3100,
+    "candidate": {
+      "arm": "Raw",
+      "deployment": "D70",
+      "seed": 42,
+      "lr": 0.001,
+      "candidate": "Raw_D70_seed42_lr0.001",
+      "update": 3100
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "1543a9a520e28affd9ce5f05db023de14fbbdbc34d03bfab95c917f5bebc2ddf",
+    "initial_head_digest": "fd24d16b7bac8ce4c6848d4294e75d6f1f0aad1cd902dc4a9b04169bd99d649c",
+    "head_parameter_count": 31171,
+    "head_shapes": {
+      "net.0.weight": [
+        128,
+        193
+      ],
+      "net.0.bias": [
+        128
+      ],
+      "net.2.weight": [
+        48,
+        128
+      ],
+      "net.2.bias": [
+        48
+      ],
+      "net.4.weight": [
+        3,
+        48
+      ],
+      "net.4.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 3100.0,
+    "optimizer_step_max": 3100.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 42,
+    "path": "LOCAL_ARTIFACT/step5000.pt",
+    "update": 5000,
+    "candidate": {
+      "arm": "Pretrained-H",
+      "deployment": "D70",
+      "seed": 42,
+      "lr": 0.003,
+      "candidate": "Pretrained-H_D70_seed42_lr0.003",
+      "update": 5000
+    },
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "minibatch_manifest_sha256": "1543a9a520e28affd9ce5f05db023de14fbbdbc34d03bfab95c917f5bebc2ddf",
+    "initial_head_digest": "4d444eaa30e7ff312975f553e37f62914c18ec3265988ddb139376b5d48b176b",
+    "head_parameter_count": 31075,
+    "head_shapes": {
+      "channel.weight": [
+        32,
+        768
+      ],
+      "channel.bias": [
+        32
+      ],
+      "hidden.weight": [
+        64,
+        97
+      ],
+      "hidden.bias": [
+        64
+      ],
+      "output.weight": [
+        3,
+        64
+      ],
+      "output.bias": [
+        3
+      ]
+    },
+    "head_finite": true,
+    "optimizer_step_min": 5000.0,
+    "optimizer_step_max": 5000.0,
+    "optimizer_moments_finite": true,
+    "optimizer_shapes_match": true,
+    "optimizer": {
+      "lr": 0.003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0001,
+      "amsgrad": false,
+      "foreach": false,
+      "maximize": false,
+      "capturable": false,
+      "differentiable": false,
+      "fused": false
+    },
+    "rng_state_present": true
+  }
+]

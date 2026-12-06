@@ -1,0 +1,382 @@
+[
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "update": 4200,
+    "macro_mean_angle_deg": 13.32108443876752,
+    "macro_avg_recording_p95_deg": 29.63580825214833,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4200.pt",
+      "bytes": 381454,
+      "sha256": "e0be7f4570b3b90721d36638de9c3b41697a2ac529c704282759707bd0d42d3f",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4200_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "8cbf15b030184abb98e481b9e8b8d6f253872b5b944b22d01e4aed730ff31292",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.001,
+    "update": 3000,
+    "macro_mean_angle_deg": 13.5714032680782,
+    "macro_avg_recording_p95_deg": 28.63269752979167,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step3000.pt",
+      "bytes": 381454,
+      "sha256": "c2887fb868aead4f95363f3f5ec6598bb46fb6e6f68f1faa10bba42832bb6ba7",
+      "historical_cloud_receipt_preserved": true
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step3000_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "25d2a24503aa76ce790717f8ada3ffd1857e91bc3b130bfcab47f356dda8f674",
+      "historical_cloud_receipt_preserved": true
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.003,
+    "update": 2500,
+    "macro_mean_angle_deg": 13.375081108225208,
+    "macro_avg_recording_p95_deg": 28.88360721172308,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step2500.pt",
+      "bytes": 395912,
+      "sha256": "721c4dce3c9e5866639be1232fbcc223e62ccdfbd95610b587ba95c3eb1f0885",
+      "job": "d1f6aba671e445d8ba85db39905d5395",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step2500_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "b3af247177e4f92150f722b8ea76050fa05555be27d1bcbaa3d29189b4c8074d",
+      "job": "5d8655f54953410dacc0795e81188c57",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.003,
+    "update": 2700,
+    "macro_mean_angle_deg": 17.56970805747111,
+    "macro_avg_recording_p95_deg": 31.66859960194727,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step2700.pt",
+      "bytes": 395912,
+      "sha256": "7092ae323f363064b30179bfbd0548b73daa02d4934d8c906ea1bc20d9135693",
+      "job": "56416864cf544459b39fc4285217409b",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step2700_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "a32ef3b951f728d5550f6531d947d36b740db9248abe3c71621e74e75319dcc3",
+      "job": "87358f5221ac4113990c55427f756cba",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.001,
+    "update": 5000,
+    "macro_mean_angle_deg": 17.370559854630464,
+    "macro_avg_recording_p95_deg": 29.192591353545975,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step5000.pt",
+      "bytes": 395912,
+      "sha256": "93bbbdeb56883e0993e84697bb2b0389efc65e9758c52eed97c78cf682dff4ab",
+      "job": "79c67f80908647d8a7bd119081148976",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step5000_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "1299ccb1a42d8ba34133ed2824d5793f8e146d7f9c84dc12915b68f26b819a40",
+      "job": "d629d285f8d54c4f890cc6eb3eaf0033",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.003,
+    "update": 4900,
+    "macro_mean_angle_deg": 17.396779957121645,
+    "macro_avg_recording_p95_deg": 32.24807751690517,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4900.pt",
+      "bytes": 395912,
+      "sha256": "a57a150a8450676bddb3463d07716485961ca2ea8fb19b7c85c94a2b61a367da",
+      "job": "5065622680284c6c8a8b820e02e07557",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4900_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "777bf3043349cfec30c0cff3572b4f338382fbc9207f5f485d1c6b8fe3716d0f",
+      "job": "7287276b20da4c2caf607a9a088ce5a9",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.001,
+    "update": 3100,
+    "macro_mean_angle_deg": 19.447524766906376,
+    "macro_avg_recording_p95_deg": 35.30806383592146,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step3100.pt",
+      "bytes": 395912,
+      "sha256": "61c8643e9e166f3237f69b9e5a4b12cd4d8e7e4699d4d4005f5064be140ab2b1",
+      "job": "37157b6c989f4abe842ccbfcc6930b8a",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step3100_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "1619296189d8757ff82f7c31ae0567d44ad880735cdfa1de5d8cfc814aa65bb1",
+      "job": "5534c8ebc5eb44dc8cd9655275788114",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "update": 4800,
+    "macro_mean_angle_deg": 18.614884313036924,
+    "macro_avg_recording_p95_deg": 35.253396362569035,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4800.pt",
+      "bytes": 395912,
+      "sha256": "e83e031a152fc2218f6413365c856df6b365758192365e8784da14ec4ef41aa0",
+      "job": "9aabdc108ce14d75b034c0100832e3be",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4800_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "a26170af1d0a924302ea8255064702f299dab8368c5faed4b475a0379732653f",
+      "job": "478883404476445c9738fc6b42b2c979",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Raw",
+    "deployment": "D70",
+    "seed": 2026,
+    "lr": 0.003,
+    "update": 1900,
+    "macro_mean_angle_deg": 18.877638659813847,
+    "macro_avg_recording_p95_deg": 35.19469459092038,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step1900.pt",
+      "bytes": 395912,
+      "sha256": "d851a629f533e1c7ffe11a6f90e3c6ac6f0503bd63062776490c1d94b31a8cb3",
+      "job": "304a94407292463a9c426e4e4715ff86",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step1900_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "27c3907695ede166c5ef7e6887c5ad4a2863603d10ea9644a35b81b5ebcfeb25",
+      "job": "b86e54808c334ddaa47643b1c6800737",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "update": 4700,
+    "macro_mean_angle_deg": 42.676680962539315,
+    "macro_avg_recording_p95_deg": 98.22275389677648,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4700.pt",
+      "bytes": 394696,
+      "sha256": "f4092f4d8629b08e2823f785b6ec2ed2c50e68d916c0b40171a0fd98eb00c6dc",
+      "job": "f4ebd8bd326c4ce8abe89fe8d8d67787",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4700_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "a042d1d1d3dc27de1549d1d71c1c0ac73f77fa21a60a5414dcdc3298e5e27bd4",
+      "job": "30ffa621c03644d3ab9f6c2bf7b636bd",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 123,
+    "lr": 0.003,
+    "update": 4700,
+    "macro_mean_angle_deg": 44.02566924950109,
+    "macro_avg_recording_p95_deg": 105.41328350149294,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4700.pt",
+      "bytes": 394696,
+      "sha256": "38e63f82b959a2803d13d83d511afdee4d1c6b96584a12d2ee1349654ce0582c",
+      "job": "24616ad7be774b9c90853a3582a765df",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4700_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "7e2074f69c07e9bb5648e364dfa0be7de7d83f5d6fbe4a9e84f17584b020de0c",
+      "job": "6f2f55e883d4402a9fb1e39953c379b4",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D50",
+    "seed": 2026,
+    "lr": 0.003,
+    "update": 4500,
+    "macro_mean_angle_deg": 43.19757528194826,
+    "macro_avg_recording_p95_deg": 101.7898422398226,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4500.pt",
+      "bytes": 394696,
+      "sha256": "6f6e28202570e790c101d26d8ce2f484dea02f29e049613ed822bf43d280e75e",
+      "job": "3d631a1f1bf744bba991d8d48c52c64b",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4500_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "16eeb71779373b3a77fefec25fd28f7cf5c20f88ba00ade2d6f7a13c11be5c2b",
+      "job": "4f74a9e8cba441e5a714ea923a73ed3e",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 42,
+    "lr": 0.003,
+    "update": 4500,
+    "macro_mean_angle_deg": 46.08023554584004,
+    "macro_avg_recording_p95_deg": 112.48914251003734,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4500.pt",
+      "bytes": 394696,
+      "sha256": "db35c657317109544db4678fa648e747ff01501fa3983bb7f67c6d239dbe19ee",
+      "job": "5e5ab77fe9e34b2d9be483318c17e568",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4500_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "38b9e530f0ff5518ed5995ce1b0461ad10eee2dd4cad14d4d08239db330e5803",
+      "job": "2f81df3c0ba448479ce99a16724ed2d6",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 123,
+    "lr": 0.003,
+    "update": 4400,
+    "macro_mean_angle_deg": 46.917249525641736,
+    "macro_avg_recording_p95_deg": 112.71590686224515,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4400.pt",
+      "bytes": 394696,
+      "sha256": "1d2cbe330c644c3d5ed90e6af3a53b5f81d67ce03db5c977f07c9de6895ce8f0",
+      "job": "9af7a13c7ded4d2f92ea9575fa724a5f",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4400_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "0ce3ccc828d981f128a31e66d0ed2f414282f3f6ad5390dc98984a1f151e863c",
+      "job": "4c9237a6cffa4c2d92b9a2ffc276f94c",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D60",
+    "seed": 2026,
+    "lr": 0.003,
+    "update": 4900,
+    "macro_mean_angle_deg": 47.49806431389377,
+    "macro_avg_recording_p95_deg": 114.06885987568303,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step4900.pt",
+      "bytes": 394696,
+      "sha256": "8c3cbaf261a7e707af091d0e1ac26f09ceb5bbed92fb62167aa4d201a9882d63",
+      "job": "abf961131a784cabbb1548d21b7f772b",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step4900_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "95f6ae4231bbda4696cd19d72305f168a937afeb6b410e840e0b72d534abfcc1",
+      "job": "887d7d3b7e2a459086aa3d663f8f4eee",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  },
+  {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 42,
+    "lr": 0.003,
+    "update": 5000,
+    "macro_mean_angle_deg": 46.48066165066336,
+    "macro_avg_recording_p95_deg": 105.29609039901618,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/step5000.pt",
+      "bytes": 394696,
+      "sha256": "105751afb46042f6f2cacdaf3b746ec16cf18f1d8a7ef033d865416420e7c679",
+      "job": "60c40111d22c4a34ab5ea7e131846978",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/step5000_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "ba86159b4db515ba3b4e02314565c5a3f44cb27529351be2aec86a197d29af8d",
+      "job": "e9edd5e6019e455fbf29d335e9f1a19c",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  }
+]

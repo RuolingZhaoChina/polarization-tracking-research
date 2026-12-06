@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "all_source_files_parse": true,
+  "storage_fingerprint_binds_settings": true,
+  "allow_training_permission_separate": true,
+  "reclaim_never_reads_online_only_files": true,
+  "actual_reclaims": 0
+}

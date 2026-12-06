@@ -1,0 +1,6 @@
+{
+  "error": "Shared safety stop: {\n  \"role\": \"verifier\",\n  \"error\": \"OneDrive failed to synchronize object 191679ae8e734bae9c1b10c9cfa69c63\",\n  \"utc_epoch\": 1794841576.5418675,\n  \"automatic_retry\": false,\n  \"training_must_stop\": true\n}\n",
+  "traceback": "Traceback (most recent call last):\n  File \"LOCAL_ARTIFACT/", line 104, in <module>\n    try:(uploader if role=='uploader' else verifier)()\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 12, in uploader\n    check_stop();status('uploader',phase='publishing_or_waiting')\n    ^^^^^^^^^^^^\n  File \"LOCAL_ARTIFACT/", line 25, in check_stop\n    R.require(not STOP.exists(),'Shared safety stop: '+(STOP.read_text(encoding='utf-8') if STOP.exists() else ''))\n  File \"LOCAL_ARTIFACT/", line 9, in require\n    if not ok:raise SafetyError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^\nlocal_store.SafetyError: Shared safety stop: {\n  \"role\": \"verifier\",\n  \"error\": \"OneDrive failed to synchronize object 191679ae8e734bae9c1b10c9cfa69c63\",\n  \"utc_epoch\": 1794841576.5418675,\n  \"automatic_retry\": false,\n  \"training_must_stop\": true\n}\n\n",
+  "pid": 540,
+  "time": 1794841578.5988085
+}

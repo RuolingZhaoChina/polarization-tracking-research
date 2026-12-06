@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "actual_prepared_runner_queue": "LOCAL_ARTIFACT/cloudfirst-runtime-20261116.sqlite3",
+  "writer_and_independent_uploader_share_exact_queue_and_guards": true,
+  "queued_actual_candidates": 0,
+  "training_started": false
+}

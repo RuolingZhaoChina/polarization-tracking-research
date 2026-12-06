@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "actual_writer_cap_pressure_reclaimed_only_independently_verified_prediction": true,
+  "prediction_restored_from_independent_readback": true,
+  "protected_checkpoint_retained": true,
+  "persistent_cap_changed": false,
+  "training_updates": 0,
+  "new_artifact": {
+    "path": "LOCAL_ARTIFACT/cap-reclaim-test.bin",
+    "bytes": 4096,
+    "sha256": "0561079e4fe3390bc1d8bb706edb7d80243eeca7ddf876cefbaa8c1684db80c3",
+    "job": "5b32b4d277fd4a58a30e986936a4349f",
+    "remote_upload_verified": false,
+    "catalog_id": "01123c10270a40c2ab440215e3f2951c"
+  }
+}

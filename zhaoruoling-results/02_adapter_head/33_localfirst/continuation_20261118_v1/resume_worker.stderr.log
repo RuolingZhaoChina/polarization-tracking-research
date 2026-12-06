@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/continuation.py", line 117, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "LOCAL_ARTIFACT/continuation.py", line 109, in main
+    ctypes.windll.kernel32.SetThreadExecutionState(0x80000001);job=Continuation(local);job.execute()
+                                                                                       ^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/continuation.py", line 77, in execute
+    return B.Benchmark.execute(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/run_benchmark.py", line 466, in execute
+    self.train_group(Features(self.data,self.store),['Raw'],SEEDS)
+  File "<registered-continuation-training-loop>", line 57, in train_group
+  File "LOCAL_ARTIFACT/local_store.py", line 172, in numpy
+    f=io.BytesIO();np.save(f,a,allow_pickle=False);return self.bytes(category,relative,f.getvalue())
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/local_store.py", line 156, in bytes
+    self.guard.check(kind,2*len(data));require(not p.exists(),'Immutable artifact already exists');p.parent.mkdir(parents=True,exist_ok=True)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/local_store.py", line 13, in require
+    if not ok:raise SafetyError(message)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+local_store.SafetyError: Immutable artifact already exists

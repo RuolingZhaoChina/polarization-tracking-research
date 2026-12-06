@@ -1,0 +1,8 @@
+{
+  "a_rc": 0,
+  "b_rc": 0,
+  "a_stdout": "ADMITTED\r\n",
+  "b_stdout": "BLOCKED\r\n",
+  "a_stderr": "",
+  "b_stderr": ""
+}

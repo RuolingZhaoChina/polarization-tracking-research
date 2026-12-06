@@ -1,0 +1,70 @@
+{
+  "canary.py": {
+    "sha256": "d959001bbd0533ca7329b4189b3eea6f3cbfad974e317c939d1d88d7a89040c7",
+    "bytes": 8441
+  },
+  "canary_f8be576dee32.json": {
+    "sha256": "3c2a7f171b7e7518226077765f50be3c0417765fc2bda139385cdda0468c8f4c",
+    "bytes": 13551
+  },
+  "cloud_metadata.py": {
+    "sha256": "a2a5940d671c09ecd816d73ab114fbc6bfe3743c67737424690c6569b6f88e36",
+    "bytes": 2593
+  },
+  "cloud_quota_retry_evidence.json": {
+    "sha256": "314af871363f43f61ea88ee8a586eebb4f854a41a3af0fdcfaae9b8efcc96826",
+    "bytes": 445
+  },
+  "FINAL_REPORT.md": {
+    "sha256": "0ff56fca1d56890a29d72024c587ae7c7404fac8a2603c9b40f34522aec534b6",
+    "bytes": 5081
+  },
+  "guard_tests.json": {
+    "sha256": "4b0e71c01849e3e18387ad7002d2f979c5649aa68f786b951ca6d28b2adbfedf",
+    "bytes": 148
+  },
+  "live_guard_retry_validation.json": {
+    "sha256": "7af92c5a66002f930dbbbb9a1e02364c4fd41750aa061c40021a0882341a1697",
+    "bytes": 315
+  },
+  "readiness.json": {
+    "sha256": "40ba963945fa4fa59a0799dae52c112c7bdbb0be543637fe395254f116c88457",
+    "bytes": 1277
+  },
+  "README.md": {
+    "sha256": "b994c139a7c2bd7bb110277e5cf446b19d45fcede0fa2e371b03b80b707bdc68",
+    "bytes": 2830
+  },
+  "REPORT.md": {
+    "sha256": "65bad679a5708aeecccc589528115a677c5e6382ac06341c854c3087d72e078b",
+    "bytes": 5170
+  },
+  "test_storage.py": {
+    "sha256": "e64d7c3e3a6b88557831c8bbc5bb9a9541cc6e421fa63168c00732731f0a82b9",
+    "bytes": 7106
+  },
+  "web_cleanup_retry_evidence.json": {
+    "sha256": "57fce493abc1c71e8087b0f4080f9c7e8adfa3441d20103d18d6c97e31677e7a",
+    "bytes": 944
+  },
+  "web_retry_evidence.json": {
+    "sha256": "49a195f5376bef9982b6b51baa8e46af179bea43182ada68ab9b6021f14fa4dc",
+    "bytes": 1584
+  },
+  "web_ui_helpers.ps1": {
+    "sha256": "647eb653094c4a5f5d12cb7b533c6f63a8adccbde70969abf41aef9c5aef492f",
+    "bytes": 1954
+  },
+  "__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "../33_full_benchmark/storage.py": {
+    "sha256": "63f78366819e12778eedf03e5041037a88162e6300d725d3f9117efc0c774262",
+    "bytes": 14560
+  },
+  "../33_full_benchmark/storage_config.json": {
+    "sha256": "7cd2b45e3581015fc71e5ed0bcc5f43f6e1aea1e3f4e36abbbdb0650b74f2243",
+    "bytes": 707
+  }
+}

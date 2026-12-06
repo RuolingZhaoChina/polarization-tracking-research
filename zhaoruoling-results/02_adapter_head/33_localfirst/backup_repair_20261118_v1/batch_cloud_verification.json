@@ -1,0 +1,21 @@
+{
+  "pid": 29616,
+  "status": "verifying",
+  "results": [
+    {
+      "job": "bd62ee4a1a8e45c6a89eb91f7bffb05d",
+      "relative": "Raw_D50_seed123_lr0.001/step5000.pt",
+      "remote_verified": true,
+      "reused_independent_proof": true
+    },
+    {
+      "job": "722470d7321147afa27283dfb4779be8",
+      "relative": "Raw_D50_seed123_lr0.003/step5000.pt",
+      "remote_verified": true,
+      "sha256": "8043e6779465b551edcfa7b17a1cda38fd46e1ec6d891049622214daaaf0368e"
+    }
+  ],
+  "total_jobs": 947,
+  "owned_browser_download_bytes": 395912,
+  "all_local_copies_retained": true
+}

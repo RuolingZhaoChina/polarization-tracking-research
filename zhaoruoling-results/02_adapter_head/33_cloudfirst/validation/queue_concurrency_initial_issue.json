@@ -1,0 +1,10 @@
+{
+  "initial_test_failed": true,
+  "cache_and_lock_exception_classes_differed": true,
+  "admitted_objects": 1,
+  "pending_bytes": 2,
+  "pending_limit": 3,
+  "quota_was_not_exceeded": true,
+  "resolution": "Share the lock helper SafetyError class; rerun in a new namespace",
+  "training_started": false
+}

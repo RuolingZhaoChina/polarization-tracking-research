@@ -1,0 +1,24 @@
+[
+  {
+    "arm": "Raw",
+    "deployment": "D50",
+    "seed": 42,
+    "lr": 0.003,
+    "update": 4200,
+    "macro_mean_angle_deg": 13.32108443876752,
+    "macro_avg_recording_p95_deg": 29.63580825214833,
+    "checkpoint": {
+      "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\checkpoints\\2026-11-07_v1\\Raw_D50_seed42_lr0.003\\step4200.pt",
+      "bytes": 381454,
+      "sha256": "e0be7f4570b3b90721d36638de9c3b41697a2ac529c704282759707bd0d42d3f",
+      "remote_upload_verified": false
+    },
+    "development_predictions": {
+      "path": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33\\predictions\\2026-11-07_v1\\Raw_D50_seed42_lr0.003\\step4200_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "8cbf15b030184abb98e481b9e8b8d6f253872b5b944b22d01e4aed730ff31292",
+      "remote_upload_verified": false
+    },
+    "selection_rule": "unrounded macro mean angle, macro average-recording P95, lower LR, earlier update"
+  }
+]

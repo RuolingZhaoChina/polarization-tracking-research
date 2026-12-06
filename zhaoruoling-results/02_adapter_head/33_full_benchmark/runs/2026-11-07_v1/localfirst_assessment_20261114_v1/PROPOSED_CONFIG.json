@@ -1,0 +1,17 @@
+{
+  "enabled": false,
+  "schema": "proposal-only",
+  "primary_features_root_env": "EX33_LOCAL_FEATURE_ROOT",
+  "primary_aux_root_env": "EX33_LOCAL_AUX_ROOT",
+  "proposed_D_feature_root": "LOCAL_ARTIFACT/features",
+  "proposed_C_aux_root": "LOCAL_ARTIFACT/2026-11-07_v1",
+  "backup_root_env": "EX33_ARTIFACT_ROOT",
+  "backup_existing_northwestern_root": "LOCAL_ARTIFACT/OneDrive - Northwestern University\\FiO-Polarization-Research\\Experiment-33",
+  "minimum_free_bytes_each_drive": 10000000000,
+  "maximum_D_scratch_bytes": 8000000000,
+  "maximum_C_backup_replica_bytes": 8000000000,
+  "evict_primary_artifacts": false,
+  "delete_original_artifacts": false,
+  "backup_verification": "Independent authenticated web/API download, SHA-256 checked against immutable local source before any replica eviction",
+  "training_settings_source": "Unchanged Protocol v3 and 73 frozen manifests"
+}

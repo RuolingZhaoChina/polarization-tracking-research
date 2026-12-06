@@ -1,0 +1,11 @@
+{
+    "phase":  "interactive_sign_in",
+    "utc":  "2026-11-17T14:35:47.0602490Z",
+    "detail":  {
+                   "requested_scope":  "Files.ReadWrite",
+                   "tenant_id":  "7d76d361-8277-4708-a477-64e8366cd1bc",
+                   "application":  "Microsoft Graph PowerShell default application; no ClientId supplied",
+                   "context_scope":  "Process",
+                   "interactive_only":  true
+               }
+}

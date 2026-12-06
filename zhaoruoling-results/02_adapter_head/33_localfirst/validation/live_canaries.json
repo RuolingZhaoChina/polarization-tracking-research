@@ -1,0 +1,37 @@
+[
+  {
+    "path": "LOCAL_ARTIFACT/features.npy",
+    "bytes": 896,
+    "sha256": "ddc096a6e6cede81b837e6cdbfb67dea63c9678251782682919636fd03a34a01",
+    "job": "6c2a08dbbf4d41e6bb4843a22e007926",
+    "remote_upload_verified": false
+  },
+  {
+    "path": "LOCAL_ARTIFACT/prediction.npy",
+    "bytes": 896,
+    "sha256": "ddc096a6e6cede81b837e6cdbfb67dea63c9678251782682919636fd03a34a01",
+    "job": "a4e30dc1a6ef4598b985147dac04712a",
+    "remote_upload_verified": false
+  },
+  {
+    "path": "LOCAL_ARTIFACT/checkpoint.pt",
+    "bytes": 2012,
+    "sha256": "a792620d8c08dab5676f9a07259bd2f6533448ebb1942d8f2b3c58002026c603",
+    "job": "8cb50debbad741069dd49d3717d54aa3",
+    "remote_upload_verified": false
+  },
+  {
+    "path": "LOCAL_ARTIFACT/log.csv",
+    "bytes": 21,
+    "sha256": "5db8a86bd43f86a07e3f1514d50c1b412e7e52e65fe7c910ae3f51ef36e7457e",
+    "job": "55983c4381a042c7be04b31edd0428d5",
+    "remote_upload_verified": false
+  },
+  {
+    "path": "LOCAL_ARTIFACT/canary.json",
+    "bytes": 50,
+    "sha256": "bab18c530a85df594e97508eea4d763471d14c718c8f1316f53293917b2f4d56",
+    "job": "d83b9c03f84d42af901847ce0962fad3",
+    "remote_upload_verified": false
+  }
+]

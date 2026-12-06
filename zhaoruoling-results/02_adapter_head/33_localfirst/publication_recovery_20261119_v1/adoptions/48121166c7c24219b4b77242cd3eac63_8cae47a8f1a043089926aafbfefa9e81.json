@@ -1,0 +1,27 @@
+{
+  "category": "logs",
+  "relative": "Raw_D70_seed123_lr0.003/step2200_dev_metrics.json",
+  "original_path": "LOCAL_ARTIFACT/step2200_dev_metrics.json",
+  "original_job": {
+    "id": "48121166c7c24219b4b77242cd3eac63",
+    "category": "logs",
+    "relative": "Raw_D70_seed123_lr0.003/step2200_dev_metrics.json",
+    "path": "LOCAL_ARTIFACT/step2200_dev_metrics.json",
+    "temp": "LOCAL_ARTIFACT/.step2200_dev_metrics.json.48121166c7c24219b4b77242cd3eac63.partial",
+    "bytes": 3165,
+    "sha": "7aa2d23e7012a945b5d5e48bc35a335d9dde9a890b02f93fc331cd66a6fb6ac7",
+    "state": "queued",
+    "replica": null,
+    "proof": null,
+    "error": null
+  },
+  "original_size": 3165,
+  "original_sha256": "7aa2d23e7012a945b5d5e48bc35a335d9dde9a890b02f93fc331cd66a6fb6ac7",
+  "original_mtime_ns": 1795097371675708400,
+  "replay_sha256": "7aa2d23e7012a945b5d5e48bc35a335d9dde9a890b02f93fc331cd66a6fb6ac7",
+  "comparison": "exact-serialized-bytes",
+  "identical": true,
+  "time": 1795097556.4035237,
+  "overwritten": false,
+  "remote_verification_claimed": false
+}

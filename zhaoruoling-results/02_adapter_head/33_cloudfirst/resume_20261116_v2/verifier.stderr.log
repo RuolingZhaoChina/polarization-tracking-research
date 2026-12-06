@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "LOCAL_ARTIFACT/services.py", line 104, in <module>
+    try:(uploader if role=='uploader' else verifier)()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/services.py", line 98, in verifier
+    download_verified(service,matches[0]['id'],job);continue
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/services.py", line 33, in download_verified
+    R.require(time.monotonic()-start<600,'OneDrive failed to synchronize object '+key);time.sleep(2)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "LOCAL_ARTIFACT/cache.py", line 9, in require
+    if not ok:raise SafetyError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^^
+local_store.SafetyError: OneDrive failed to synchronize object 191679ae8e734bae9c1b10c9cfa69c63

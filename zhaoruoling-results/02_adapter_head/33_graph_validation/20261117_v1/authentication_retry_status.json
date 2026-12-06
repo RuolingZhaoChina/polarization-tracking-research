@@ -1,0 +1,36 @@
+{
+    "status":  "WAITING_FOR_INTERACTIVE_SIGNIN_CLARIFICATION",
+    "last_error_code":  "authentication_canceled",
+    "last_error_chain":  {
+                             "fully_qualified_error_id":  "Microsoft.Graph.PowerShell.Authentication.Cmdlets.ConnectMgGraph",
+                             "error_details":  "",
+                             "stage":  "interactive_authentication",
+                             "exceptions":  [
+                                                {
+                                                    "type":  "Azure.Identity.AuthenticationFailedException",
+                                                    "message":  "InteractiveBrowserCredential authentication failed: User canceled authentication. "
+                                                },
+                                                {
+                                                    "type":  "Microsoft.Identity.Client.MsalClientException",
+                                                    "message":  "User canceled authentication. ",
+                                                    "ErrorCode":  "authentication_canceled",
+                                                    "CorrelationId":  "e8582e87-ed40-4076-8432-8443ea25537d"
+                                                }
+                                            ],
+                             "tokens_recorded":  false
+                         },
+    "requested_scope":  "Files.ReadWrite",
+    "authentication_type":  "Delegated interactive only",
+    "custom_client_id_supplied":  false,
+    "administrator_denial_observed":  false,
+    "authenticated_context_obtained":  false,
+    "graph_file_operations":  0,
+    "resumable_upload_test":  "NOT RUN: authentication incomplete",
+    "source_artifact_sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+    "source_artifact_unchanged":  true,
+    "all_local_copies_retained":  true,
+    "broker_preference_restored":  true,
+    "experiment_33_started":  false,
+    "stage_commit_push":  false,
+    "recorded_utc":  "2026-11-17T15:09:19.2581999Z"
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "atomic_queue_admission": true,
+  "competing_processes_admitted": 1,
+  "C_checkpoint_defaults_pinned_and_protected": true,
+  "actual_evictions": 0
+}

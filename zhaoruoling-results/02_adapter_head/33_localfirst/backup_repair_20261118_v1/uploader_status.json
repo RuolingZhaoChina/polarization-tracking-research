@@ -1,0 +1,29 @@
+{
+  "pid": 18088,
+  "heartbeat": 1795007862.749442,
+  "training_dependency": false,
+  "local_eviction": false,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 103079538688,
+    "LOCAL_ARTIFACT/": 116405469184
+  },
+  "queue": [
+    {
+      "state": "awaiting-readback",
+      "count": 897,
+      "bytes": 812939084
+    },
+    {
+      "state": "queued",
+      "count": 733,
+      "bytes": 755123336
+    },
+    {
+      "state": "remote-verified",
+      "count": 303,
+      "bytes": 239698014
+    }
+  ],
+  "status": "running",
+  "last_job": "cce9b7a86d6a43158775cbdb86dd5c48"
+}

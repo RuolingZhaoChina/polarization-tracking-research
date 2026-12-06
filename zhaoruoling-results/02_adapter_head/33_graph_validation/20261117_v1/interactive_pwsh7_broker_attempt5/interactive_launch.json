@@ -1,0 +1,9 @@
+{
+    "powershell_pid":  55308,
+    "scope":  "Files.ReadWrite",
+    "interactive_only":  true,
+    "default_application_unchanged":  true,
+    "client_id_supplied":  false,
+    "host":  "Microsoft-signed PowerShell 7.7.0",
+    "started_utc":  "2026-11-17T15:04:10.1324932Z"
+}

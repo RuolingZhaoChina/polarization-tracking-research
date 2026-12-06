@@ -1,0 +1,41 @@
+Loading 100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat ...
+  refresh stride=50 rows (calibration window=250)
+  refresh stride=125 rows (calibration window=250)
+  refresh stride=250 rows (calibration window=250)
+  refresh stride=500 rows (calibration window=250)
+Loading 400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat ...
+  refresh stride=50 rows (calibration window=250)
+  refresh stride=125 rows (calibration window=250)
+  refresh stride=250 rows (calibration window=250)
+  refresh stride=500 rows (calibration window=250)
+Loading 400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat ...
+  refresh stride=50 rows (calibration window=250)
+  refresh stride=125 rows (calibration window=250)
+  refresh stride=250 rows (calibration window=250)
+  refresh stride=500 rows (calibration window=250)
+Loading 400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat ...
+  refresh stride=50 rows (calibration window=250)
+  refresh stride=125 rows (calibration window=250)
+  refresh stride=250 rows (calibration window=250)
+  refresh stride=500 rows (calibration window=250)
+Loading 400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat ...
+  refresh stride=50 rows (calibration window=250)
+  refresh stride=125 rows (calibration window=250)
+  refresh stride=250 rows (calibration window=250)
+  refresh stride=500 rows (calibration window=250)
+
+Overall refresh-rate comparison:
+ refresh_stride_rows  n_predictions  mean_angular_error_deg  median_angular_error_deg  p95_angular_error_deg  mean_calibration_age_rows
+                  50         509995                1.321681                  1.028220               3.367794                  24.500240
+                 125         509995                1.593744                  1.172063               4.410613                  62.000608
+                 250         509995                1.971607                  1.362499               5.880187                 124.501221
+                 500         509995                2.542237                  1.651880               8.054428                 249.499995
+
+Saved:
+LOCAL_ARTIFACT/32_calibration_refresh_predictions.csv.gz
+LOCAL_ARTIFACT/32_calibration_refresh_summary.csv
+LOCAL_ARTIFACT/32_calibration_refresh_overall.csv
+
+Interpretation: this tests calibration refresh cadence with a fixed 250-row fit window.
+It is a local Ridge diagnostic, not a reproduction of the Chronos/Drift pipeline.
+Compare within the same recording; recordings differ in sampling rate and duration.

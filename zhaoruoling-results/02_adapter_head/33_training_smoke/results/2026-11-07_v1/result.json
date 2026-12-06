@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "scope": "D50 seed42 implementation-only",
+  "scientific_ranking": false,
+  "deployment_labels_extracted": 0,
+  "deployment_labels_scored": 0,
+  "benchmark_started": false,
+  "checks_passed": 197,
+  "candidates": 10,
+  "total_updates": 2000,
+  "numerical_stability": "all forward values, losses, gradients and head parameters finite at all 2000 updates",
+  "invalid_prediction_count": 0,
+  "feature_cache_bytes": 68253949,
+  "checkpoints": 20,
+  "prediction_sets": 20,
+  "head_parameters": {
+    "Raw": 31171,
+    "representations": 31075
+  },
+  "timing": {
+    "data_preparation_seconds": 2.347292999998899,
+    "Random_load_verify_seconds": 8.098787599999923,
+    "Random_extraction_seconds": 105.97108130002744,
+    "Pretrained_load_verify_seconds": 2.2761707000026945,
+    "Pretrained_extraction_seconds": 99.1075075000117,
+    "all_head_training_seconds": 14.724102399632102,
+    "all_dev_validation_checkpoint_seconds": 1.540474399982486,
+    "total_process_work_seconds": 254.15882660000352
+  },
+  "memory": {
+    "sampled_peak_rss_bytes": 1311100928,
+    "windows_peak_wset_bytes": 1324609536,
+    "phase_peak_rss_bytes": {
+      "setup": 321462272,
+      "data_preparation": 343900160,
+      "Random_load": 1307840512,
+      "Random_extraction": 1311100928,
+      "Pretrained_load": 1285750784,
+      "Pretrained_extraction": 1309020160,
+      "head_training": 1288921088
+    },
+    "sampling_interval_seconds": 0.01,
+    "GPU": null
+  }
+}

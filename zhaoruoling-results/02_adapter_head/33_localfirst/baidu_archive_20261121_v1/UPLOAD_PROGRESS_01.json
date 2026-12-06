@@ -1,0 +1,17 @@
+{
+    "recorded_at":  "2026-11-21T23:31:12.8059259+08:00",
+    "status":  "upload_in_progress_not_verified",
+    "cloud_destination":  "/FiO-Polarization-Research/Experiment-33/features/Pretrained/",
+    "client_transferred":  "2.63 GiB of 23.32 GiB",
+    "remaining_files_displayed":  299,
+    "instantaneous_speed":  "14.92 MB/s",
+    "available_RAM_GiB":  0.81,
+    "C_free_GiB":  108.96,
+    "D_free_GiB":  275.32,
+    "training_processes_found":  0,
+    "independent_download_started":  false,
+    "remote_SHA256_verified":  false,
+    "local_cleanup_permitted":  false,
+    "original_files_preserved":  true,
+    "evidence":  "upload_progress_native_client.png"
+}

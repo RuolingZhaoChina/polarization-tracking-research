@@ -1,0 +1,7 @@
+{
+  "type": "SafetyError",
+  "error": "Independent web download timed out: Raw_D50_seed2026_lr0.001/step5000.pt",
+  "training_not_signaled": true,
+  "all_copies_retained": true,
+  "time": 1794992852.5712292
+}

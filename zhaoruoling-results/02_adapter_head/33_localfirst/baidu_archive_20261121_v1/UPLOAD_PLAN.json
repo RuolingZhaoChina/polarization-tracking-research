@@ -1,0 +1,19 @@
+{
+  "created": 1795272505.228477,
+  "status": "prepared_not_uploaded",
+  "source_folder": "LOCAL_ARTIFACT/Pretrained",
+  "shards": 332,
+  "source_files": 333,
+  "source_bytes": 25034745725,
+  "source_files_modified": false,
+  "additional_integrity_file": "LOCAL_ARTIFACT/SHA256_MANIFEST.csv",
+  "proposed_cloud_destination": "/FiO-Polarization-Research/Experiment-33/features/Pretrained/",
+  "cloud_destination_confirmed": false,
+  "account_confirmed": false,
+  "quota_confirmed": false,
+  "transport": "Official signed Baidu Netdisk desktop client only",
+  "independent_download_destination_proposed": "LOCAL_ARTIFACT/Pretrained",
+  "cleanup_permitted": false,
+  "training_remains_paused": true,
+  "verification_requirement": "Download every cloud object into a new independent local folder, verify each relative filename, byte count and SHA-256 against SHA256_MANIFEST.csv; compare downloaded index.json hash; do not reuse source or sync-cache reads as remote proof."
+}

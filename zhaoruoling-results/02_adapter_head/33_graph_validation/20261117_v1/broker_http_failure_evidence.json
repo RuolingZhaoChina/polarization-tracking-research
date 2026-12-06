@@ -1,0 +1,43 @@
+[
+    {
+        "event_id":  1098,
+        "time":  "2026-11-17T23:21:48.2770064+08:00",
+        "safe_message":  "Error: 0xCAA2000C The request requires user interaction.\nCode: interaction_required\nDescription: V2Error: invalid_grant AADSTS50105: Your administrator has configured the application Microsoft Graph Command Line Tools (\u002714d82eec-204b-4c2f-b7e8-296a70dab67e\u0027) to block users unless they are specifically granted (\u0027assigned\u0027) access to the application.  The signed in user \u0027{EUII Hidden}\u0027 is blocked because they are not a direct member of a group with access, nor had access directly assigned by an administrator. Please contact your administrator to assign access to this application. Trace ID: 0d38626d-fa46-4e67-a825-085f36712101 Correlation ID: 4c1bbee7-1c74-442f-8aae-c889a611384c Timestamp: 2026-11-17 15:21:41Z\nTokenEndpoint: [URL omitted]\nLogged at OAuthTokenRequestBase.cpp, line: 518, method: OAuthTokenRequestBase::ProcessOAuthResponse.\n\nRequest: authority: [URL omitted] client: 14d82eec-204b-4c2f-b7e8-296a70dab67e, redirect URI: ms-appx-web://Microsoft.AAD.BrokerPlugin/14d82eec-204b-4c2f-b7e8-296a70dab67e, resource: , correlation ID (request): 4c1bbee7-1c74-442f-8aae-c889a611384c",
+        "failing_endpoint":  null
+    },
+    {
+        "event_id":  1098,
+        "time":  "2026-11-17T22:54:37.0814455+08:00",
+        "safe_message":  "Error: 0xCAA30194 The server has not found anything matching the requested URI (Uniform Resource Identifier).\nUI flow is completed with error\nLogged at WebUITokenRequest.cpp, line: 193, method: WebUITokenRequest::FinalizeUIFlow.\n\nRequest: authority: [URL omitted] client: 14d82eec-204b-4c2f-b7e8-296a70dab67e, redirect URI: ms-appx-web://Microsoft.AAD.BrokerPlugin/14d82eec-204b-4c2f-b7e8-296a70dab67e, resource: , correlation ID (request): 81777bc5-ef9d-405b-ab96-c2ca060ae48b",
+        "failing_endpoint":  null
+    },
+    {
+        "event_id":  1098,
+        "time":  "2026-11-17T22:54:37.0749241+08:00",
+        "safe_message":  "Error: 0xCAA30194 The server has not found anything matching the requested URI (Uniform Resource Identifier).\nServer return an error for auth code request\nLogged at AppUITokenRequest.cpp, line: 440, method: AppUITokenRequest::ProcessAuthCodeResponse.\n\nRequest: authority: [URL omitted] client: 14d82eec-204b-4c2f-b7e8-296a70dab67e, redirect URI: ms-appx-web://Microsoft.AAD.BrokerPlugin/14d82eec-204b-4c2f-b7e8-296a70dab67e, resource: , correlation ID (request): 81777bc5-ef9d-405b-ab96-c2ca060ae48b",
+        "failing_endpoint":  null
+    },
+    {
+        "event_id":  1098,
+        "time":  "2026-11-17T22:54:37.0748869+08:00",
+        "safe_message":  "Error: 0xCAA30194 The server has not found anything matching the requested URI (Uniform Resource Identifier).\nException of type \u0027class HttpException\u0027 at AppUITokenRequest.cpp, line: 434, method: AppUITokenRequest::ProcessAuthCodeResponse.\n\nLog: 0xcaa90054 Failed to get auth code.\nLogged at AppUITokenRequest.cpp, line: 435, method: AppUITokenRequest::ProcessAuthCodeResponse.\n\nRequest: authority: [URL omitted] client: 14d82eec-204b-4c2f-b7e8-296a70dab67e, redirect URI: ms-appx-web://Microsoft.AAD.BrokerPlugin/14d82eec-204b-4c2f-b7e8-296a70dab67e, resource: , correlation ID (request): 81777bc5-ef9d-405b-ab96-c2ca060ae48b",
+        "failing_endpoint":  null
+    },
+    {
+        "event_id":  1098,
+        "time":  "2026-11-17T22:54:37.0747609+08:00",
+        "safe_message":  "Error: 0xCAA30194 The server has not found anything matching the requested URI (Uniform Resource Identifier).\nHTTP error during UI flow.\nUrl: [URL omitted]\nHTTP Error: 404\nContent:\n\u003chtml\u003e\u003chead\u003e\n    \u003cmeta charset=\"utf-8\"\u003e\n    \u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1\"\u003e\n\n    \u003clink href=\"/css/ui-light.css\" rel=\"stylesheet\"\u003e\n    \u003clink href=\"/css/app.css\" rel=\"stylesheet\"\u003e\n\u003c/head\u003e\n\u003cbody\u003e\n    \u003cdiv class=\"control-app\"\u003e\n        \u003cdiv class=\"app-content\"\u003e\n            \u003cdiv class=\"control-page page_centered\"\u003e\n                \u003cdiv class=\"page-body\"\u003e\n                    \u003cdiv class=\"body-container\"\u003e\n                        \u003cdiv class=\"container-content\"\u003e\n                            \u003cdiv class=\"control-progress\"\u003e\n                                \u003cprogress class=\"win-ring win-large\"\u003e\u003c/progress\u003e\n                            \u003c/div\u003e\n                        \u003c/div\u003e\n                    \u003c/div\u003e\n                \u003c/div\u003e\n            \u003c/div\u003e\n        \u003c/div\u003e\n    \u003c/div\u003e\n\n\n\u003c/body\u003e\u003c/html\u003e\nLogged at WebUIControllerWebViewBase.cpp, line: 778, method: WebUIControllerWebViewBase::LogBrowserErrorAndStop::\u003clambda_cd8789787c6636b7b56e14ca769b916a\u003e::operator ().\n\nRequest: authority: [URL omitted] client: 14d82eec-204b-4c2f-b7e8-296a70dab67e, redirect URI: ms-appx-web://Microsoft.AAD.BrokerPlugin/14d82eec-204b-4c2f-b7e8-296a70dab67e, resource: , correlation ID (request): 81777bc5-ef9d-405b-ab96-c2ca060ae48b",
+        "failing_endpoint":  {
+                                 "scheme":  "https",
+                                 "host":  "login.microsoftonline.com",
+                                 "path":  "/7d76d361-8277-4708-a477-64e8366cd1bc/oauth2/authorize",
+                                 "queries_omitted":  true
+                             }
+    },
+    {
+        "event_id":  1098,
+        "time":  "2026-11-17T22:46:39.7718856+08:00",
+        "safe_message":  "Error: 0xCAA30194 The server has not found anything matching the requested URI (Uniform Resource Identifier).\nUI flow is completed with error\nLogged at WebUITokenRequest.cpp, line: 193, method: WebUITokenRequest::FinalizeUIFlow.\n\nRequest: authority: [URL omitted] client: 14d82eec-204b-4c2f-b7e8-296a70dab67e, redirect URI: ms-appx-web://Microsoft.AAD.BrokerPlugin/14d82eec-204b-4c2f-b7e8-296a70dab67e, resource: , correlation ID (request): d2519346-b3bf-45e3-a6ab-ad8c9a875de3",
+        "failing_endpoint":  null
+    }
+]

@@ -1,0 +1,743 @@
+{
+  "existing_receipt_hash_checks": 65,
+  "existing_receipt_mismatches": 0,
+  "prefix_checkpoint_files_present": 40,
+  "prefix_hashes_recorded_now_not_independently_receipt_matched": true,
+  "records": [
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325269,
+      "sha256": "701436d3458a83bf8cee60236af33a52e8b7db807e9f33f273ea01dc695be9ce",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 324322,
+      "sha256": "a0315ac4347db5786391705551be82970aca478d15812efefdcd7743ac4bca22",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325222,
+      "sha256": "7e4ccbb3cb86f05c6d28a432aee92645250cd770d2b617d7ff1baca6a03bb41e",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 324754,
+      "sha256": "575dff3b5ab58921d25407df652f2ed5cf4ed02d855e0af2611595176aabeaf7",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325375,
+      "sha256": "6c00b9f9ccae8d906b9138fe2c0d00a2a95dd149a772b3a2a07d9a680667b6c8",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 324639,
+      "sha256": "6aa206059b3dcef73401ef537ae913c53db3c8aaf54acc5284b4b080dc837721",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325401,
+      "sha256": "4ffcaeb0bd7a4f20b79d31a002b2551ea06decfe3a4debfbb9d1a2651bd3fc66",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325038,
+      "sha256": "c9e81e757c43bb9050354384d1720b8dc0a068242a8eb62d748bca4814ed6a0d",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325531,
+      "sha256": "14fc8d1bc4c2625e479a8e0349d6f54bfabb4c22ce4824c9b64a264ba3b41570",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325070,
+      "sha256": "025df2c6296f75526660834449db232e28f1896200b1235499db449f2a6c0730",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325286,
+      "sha256": "1341f8df5a4cacc3fc2a6e770cfb639fc7939f72e59765f1b2801b413e7545d6",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 324532,
+      "sha256": "52f32551c3c8865bea729c93c347d559c168920f1c183e9b49602f5afcb23d51",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325344,
+      "sha256": "43f261979108585f0759502ed743c45bf8ca262f6c3a250026591d961c2654d6",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 323630,
+      "sha256": "607b9c6755af3706781a38d15f134c6c5130476d140cfd65285da2f80f14c583",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 325259,
+      "sha256": "30decb4c8d22f41ade633ddac9f4d6a28336a3136aede8052b370cb286996e3a",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 324212,
+      "sha256": "c2415de49d0fd5b96984bd88c5b9f97a936e29d7996813780bf4ed32361e77a2",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 324609,
+      "sha256": "dd11a687aa9e5437175d537d6d4dd9cf748cf2984f51b20123f7b97c8b82c14c",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 324220,
+      "sha256": "b3f627df91de1f41855d7d43fb0eaae53da2d83144761a84eb3aba573f724528",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321712,
+      "sha256": "b0b39422a5d7713aeb4223d2b9bb6bb71bd2c7b960785e6b47e5bb5975c6cc53",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321614,
+      "sha256": "fbd341f4a763fc32220b1af63cd8a8e5efb0aec7712fc3c96d9f47b2dba8f396",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321672,
+      "sha256": "cc82bc487c449be01160a20d9abe3cfa6755f117876ee69954322a1e745d7958",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321840,
+      "sha256": "4112a73df73c92f04d69a3f1ac8450e2a086dd4026bef0671bf697bce789cd0a",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321783,
+      "sha256": "0d4f740d3b0190917654b37cb1cb213cc6f4476e368668c402c6045998ce9093",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321603,
+      "sha256": "625d4536d5870c3f440b672fd031c9d05e82abd72da84ed522ddc2bd4c5a1804",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321923,
+      "sha256": "cfddde575c22a3de2aeae6a4504279ad77e1f36fdc547775cfd18de073f5ead6",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321606,
+      "sha256": "71d01daff37815f50873503b81616cdb6a5c18cc5c4a7d2a6d08a907e9218a2b",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321734,
+      "sha256": "0ab5f9327d22de3109fd919bee74724ace3a6831813f592a7249d936ae3d93a4",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321865,
+      "sha256": "fb7eeb0ee440355575b5672caf41ea734dcf4c7f29b520c6863f8335d3247094",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321971,
+      "sha256": "3dd8f38adf8c439a68a3f70d3a91b18fdcf99a1e12053871b45e2c083657e1c0",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321824,
+      "sha256": "d5ce6e8315073b00291dee5fc4f86ff3977ceb523b52bc1aef17c8703a87cc2b",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321742,
+      "sha256": "57a00033aa847f19bcf35e9dd151d8941c5b4d3a18427357b2bd07fd5b990dc6",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321538,
+      "sha256": "43ed2c9960658a472356b99393018c03065cab1f02e26d208e9aae274b311da7",
+      "passed": true
+    },
+    {
+      "category": "training_log",
+      "path": "LOCAL_ARTIFACT/training_updates.csv",
+      "bytes": 321888,
+      "sha256": "72f728660254e36cf0fd654ecfc5e0cae0c4ea188067637368e8653c13a8e29b",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4200.pt",
+      "bytes": 381454,
+      "sha256": "e0be7f4570b3b90721d36638de9c3b41697a2ac529c704282759707bd0d42d3f",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step3000.pt",
+      "bytes": 381454,
+      "sha256": "c2887fb868aead4f95363f3f5ec6598bb46fb6e6f68f1faa10bba42832bb6ba7",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step2500.pt",
+      "bytes": 395912,
+      "sha256": "721c4dce3c9e5866639be1232fbcc223e62ccdfbd95610b587ba95c3eb1f0885",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step2700.pt",
+      "bytes": 395912,
+      "sha256": "7092ae323f363064b30179bfbd0548b73daa02d4934d8c906ea1bc20d9135693",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step5000.pt",
+      "bytes": 395912,
+      "sha256": "93bbbdeb56883e0993e84697bb2b0389efc65e9758c52eed97c78cf682dff4ab",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4900.pt",
+      "bytes": 395912,
+      "sha256": "a57a150a8450676bddb3463d07716485961ca2ea8fb19b7c85c94a2b61a367da",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step3100.pt",
+      "bytes": 395912,
+      "sha256": "61c8643e9e166f3237f69b9e5a4b12cd4d8e7e4699d4d4005f5064be140ab2b1",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4800.pt",
+      "bytes": 395912,
+      "sha256": "e83e031a152fc2218f6413365c856df6b365758192365e8784da14ec4ef41aa0",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step1900.pt",
+      "bytes": 395912,
+      "sha256": "d851a629f533e1c7ffe11a6f90e3c6ac6f0503bd63062776490c1d94b31a8cb3",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4700.pt",
+      "bytes": 394696,
+      "sha256": "f4092f4d8629b08e2823f785b6ec2ed2c50e68d916c0b40171a0fd98eb00c6dc",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4700.pt",
+      "bytes": 394696,
+      "sha256": "38e63f82b959a2803d13d83d511afdee4d1c6b96584a12d2ee1349654ce0582c",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4500.pt",
+      "bytes": 394696,
+      "sha256": "6f6e28202570e790c101d26d8ce2f484dea02f29e049613ed822bf43d280e75e",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4500.pt",
+      "bytes": 394696,
+      "sha256": "db35c657317109544db4678fa648e747ff01501fa3983bb7f67c6d239dbe19ee",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4400.pt",
+      "bytes": 394696,
+      "sha256": "1d2cbe330c644c3d5ed90e6af3a53b5f81d67ce03db5c977f07c9de6895ce8f0",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step4900.pt",
+      "bytes": 394696,
+      "sha256": "8c3cbaf261a7e707af091d0e1ac26f09ceb5bbed92fb62167aa4d201a9882d63",
+      "passed": true
+    },
+    {
+      "category": "selected_checkpoint",
+      "path": "LOCAL_ARTIFACT/step5000.pt",
+      "bytes": 394696,
+      "sha256": "105751afb46042f6f2cacdaf3b746ec16cf18f1d8a7ef033d865416420e7c679",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4200_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "8cbf15b030184abb98e481b9e8b8d6f253872b5b944b22d01e4aed730ff31292",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step3000_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "25d2a24503aa76ce790717f8ada3ffd1857e91bc3b130bfcab47f356dda8f674",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step2500_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "b3af247177e4f92150f722b8ea76050fa05555be27d1bcbaa3d29189b4c8074d",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step2700_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "a32ef3b951f728d5550f6531d947d36b740db9248abe3c71621e74e75319dcc3",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step5000_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "1299ccb1a42d8ba34133ed2824d5793f8e146d7f9c84dc12915b68f26b819a40",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4900_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "777bf3043349cfec30c0cff3572b4f338382fbc9207f5f485d1c6b8fe3716d0f",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step3100_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "1619296189d8757ff82f7c31ae0567d44ad880735cdfa1de5d8cfc814aa65bb1",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4800_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "a26170af1d0a924302ea8255064702f299dab8368c5faed4b475a0379732653f",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step1900_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "27c3907695ede166c5ef7e6887c5ad4a2863603d10ea9644a35b81b5ebcfeb25",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4700_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "a042d1d1d3dc27de1549d1d71c1c0ac73f77fa21a60a5414dcdc3298e5e27bd4",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4700_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "7e2074f69c07e9bb5648e364dfa0be7de7d83f5d6fbe4a9e84f17584b020de0c",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4500_dev_raw.npy",
+      "bytes": 2040128,
+      "sha256": "16eeb71779373b3a77fefec25fd28f7cf5c20f88ba00ade2d6f7a13c11be5c2b",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4500_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "38b9e530f0ff5518ed5995ce1b0461ad10eee2dd4cad14d4d08239db330e5803",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4400_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "0ce3ccc828d981f128a31e66d0ed2f414282f3f6ad5390dc98984a1f151e863c",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step4900_dev_raw.npy",
+      "bytes": 2448128,
+      "sha256": "95f6ae4231bbda4696cd19d72305f168a937afeb6b410e840e0b72d534abfcc1",
+      "passed": true
+    },
+    {
+      "category": "selected_development_prediction",
+      "path": "LOCAL_ARTIFACT/step5000_dev_raw.npy",
+      "bytes": 2856128,
+      "sha256": "ba86159b4db515ba3b4e02314565c5a3f44cb27529351be2aec86a197d29af8d",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0100.pt",
+      "bytes": 381454,
+      "sha256": "ac4d7a67f561fb2785abb018de29e12337cf5c245b7b59723e2dffc9499683fb",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0200.pt",
+      "bytes": 381454,
+      "sha256": "bf3531869e335c5ee3cc0826e8379f1cc754ae25b152fab10402d2adf209649f",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0300.pt",
+      "bytes": 381454,
+      "sha256": "6c2b8b23b1280b3d7f0c46285679a6941c1f2a542f48d7e6044819d4b2cfa891",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0400.pt",
+      "bytes": 381454,
+      "sha256": "5382922aec291937555c719179206d9905e1ceec46ceae9aea8bef4a60cc1d69",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0500.pt",
+      "bytes": 381454,
+      "sha256": "06550a275364a07b47b57940a6a153d0420f979a8267c92728e0ebfc7c2d0a2c",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0600.pt",
+      "bytes": 381454,
+      "sha256": "dce725ef591356a8e08a8b69293fbb56f1387eeb39209b31a7125aa804c01179",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0700.pt",
+      "bytes": 381454,
+      "sha256": "0496dbd4590ec7aeac3ada9c20118c1f52c23744f4ec0d05a907b2259fa62b2e",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0800.pt",
+      "bytes": 381454,
+      "sha256": "91bd7addc0a3c08db59df611228411b17f6da2bda8cd5a7a8262d20284ee1e49",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0900.pt",
+      "bytes": 381454,
+      "sha256": "8cfa17a9e4c2db0d4372f471fe02895cff8bf268da1a590b64438003317adb2f",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step1000.pt",
+      "bytes": 381454,
+      "sha256": "8f67d4d9cd155dde28667c90712eb5e971f2ba35a77c3cdec0581cf0cf15ffab",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0100.pt",
+      "bytes": 381454,
+      "sha256": "981dc620a0c48ab40fa1c8edf35ff53d826b3721350be4c7b0c47b2b098aba51",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0200.pt",
+      "bytes": 381454,
+      "sha256": "2cbb262af29bc06a9962fb948c821b012954d7ce93f62d43ebae395001e57621",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0300.pt",
+      "bytes": 381454,
+      "sha256": "d468b694587537207edece5f9b045890c6b832cfdd58adf346d2c514bded703e",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0400.pt",
+      "bytes": 381454,
+      "sha256": "6d887a23532cfc03aa093aba106f7a129c85b8fba994e347a2abc07be0dda18b",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0500.pt",
+      "bytes": 381454,
+      "sha256": "fa9ac14edadd8e10f6cdc0d3661d23c7ce3fe91facc39c970ccea58042016325",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0600.pt",
+      "bytes": 381454,
+      "sha256": "0cddfd8d5bd53bce2faf9fd7ec6e9e6214dacef38e9c9724858bc124419ce599",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0700.pt",
+      "bytes": 381454,
+      "sha256": "fcd747f165ba0539fcce02f08e68bcdcb412f1014195b2f66e49789d8475d744",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0800.pt",
+      "bytes": 381454,
+      "sha256": "0355ff2f1bc1b344b9d1721080b552e752875484e555577fa7142165394da578",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0900.pt",
+      "bytes": 381454,
+      "sha256": "89e876ee19b26de36969990f0daa1aa60cebda243fd20efa8179be082467ea11",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step1000.pt",
+      "bytes": 381454,
+      "sha256": "2ad992253e3991319bc831d9bcbaa3017ae97b18dcca6db767d4b6f4854c17ba",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0100.pt",
+      "bytes": 394696,
+      "sha256": "69cce3b49e4dbafd92405f4fbc6a4b0b2abd8f142139638888f4d9bde87f5ffb",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0200.pt",
+      "bytes": 394696,
+      "sha256": "d852fa0926d0fbf44ceff956a45674be6be9fcc3cf9c956a379d291b965ff6b2",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0300.pt",
+      "bytes": 394696,
+      "sha256": "ccf5af036ccdb36ef8b0d2e9bcaefbd8fda6f17c72875fc0eb562a19b2ea8fe8",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0400.pt",
+      "bytes": 394696,
+      "sha256": "bfc1ee0fbb419b41c9cee7578865670503caa6575e66325fa8f5d6043ff6ebe4",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0500.pt",
+      "bytes": 394696,
+      "sha256": "718662bee80db4c48f77835423b03783af1624ba463f360bc51e6e55378005ac",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0600.pt",
+      "bytes": 394696,
+      "sha256": "70413c1c3b9cb1a9e6cd77a809b3c961392322db21c9695fa5029886a30f78bb",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0700.pt",
+      "bytes": 394696,
+      "sha256": "3ea3bf8b8df348408e774e66cf084d0f5ce3c1b744c98b9c16a68f7fc2e4186c",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0800.pt",
+      "bytes": 394696,
+      "sha256": "d99f346f1542bf6d26c193bd883bd1f15fc3cb2b5795a079f4412c972f81ec0b",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0900.pt",
+      "bytes": 394696,
+      "sha256": "2fb8a60382bc9f98d38fd0e2f428e3d9f9dc32c0910420cd5917eae75e51c76d",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step1000.pt",
+      "bytes": 394696,
+      "sha256": "75ef897ed44a03cdce7a22ecd03e8fe32e72982c35ac0a79687fd46a8bb8ecc4",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0100.pt",
+      "bytes": 394696,
+      "sha256": "d6a9f12d1f08fd42cca88eefb2dc6c99ed14431d55707a06bbfe34a10c7ea350",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0200.pt",
+      "bytes": 394696,
+      "sha256": "50aa775351aae8df42288f6488d2dd165175b6dc7e0da0781006bb9d905a021e",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0300.pt",
+      "bytes": 394696,
+      "sha256": "9ddbd752851f91841bdb1e6ce74bb9f3972420cc6637befb267a522119279ed3",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0400.pt",
+      "bytes": 394696,
+      "sha256": "89e6d7872d068ee1c07de45ad3289f984b2a6c8441f6e5faf48b1f2c9fa7fc7b",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0500.pt",
+      "bytes": 394696,
+      "sha256": "489d8cec1474627471165ffcfbfe03f5bec4ff5ed29677a447a72ee50f554c3c",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0600.pt",
+      "bytes": 394696,
+      "sha256": "5ccbef56c7f8a4961550b2ecbd68f441c48b7fe4f605df58b5369ed54237e903",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0700.pt",
+      "bytes": 394696,
+      "sha256": "829bacb5d57a3d152b23152822e26147565690fb5ab31d76836f4834cd605c1d",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0800.pt",
+      "bytes": 394696,
+      "sha256": "baddb64d69c17994d60d39f32fe5d127d1b6cb98246f9a60d8fe4faa0526c7cb",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step0900.pt",
+      "bytes": 394696,
+      "sha256": "99033d20695a902c5ef71a7b466d10720d010985f6a82a9153d1bb2219bde37a",
+      "passed": true
+    },
+    {
+      "category": "reusable_prefix_checkpoint_presence_and_current_hash",
+      "path": "LOCAL_ARTIFACT/step1000.pt",
+      "bytes": 394696,
+      "sha256": "09f8aec323ff36d3700c504f208e4b23a547ead0c4c43f981394ae43f838d2b6",
+      "passed": true
+    }
+  ]
+}

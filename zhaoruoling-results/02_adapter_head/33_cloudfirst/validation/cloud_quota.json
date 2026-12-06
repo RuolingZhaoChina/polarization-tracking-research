@@ -1,0 +1,9 @@
+{
+    "method":  "authenticated-school-storage-metrics",
+    "url":  "PRIVATE_CLOUD_LOCATION_REDACTED",
+    "labels":  [
+                   "1023.33 GB 可用，共 1024.00 GB",
+                   "表中的值可能需要几分钟才能更新，并且不包含回收站中的内容。如果右上角显示的可用空间低于预期，则清空回收站。"
+               ],
+    "observed_utc":  "2026-11-15T14:55:01.9291504Z"
+}

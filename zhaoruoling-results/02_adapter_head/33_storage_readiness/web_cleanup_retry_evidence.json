@@ -1,0 +1,32 @@
+[
+    {
+        "Folder":  "features",
+        "VerifiedFileGrid":  "features",
+        "OwnedCanaryAbsentInWeb":  true,
+        "ObservedUTC":  "2026-11-08T13:02:40.7243392Z"
+    },
+    {
+        "Folder":  "checkpoints",
+        "VerifiedFileGrid":  "checkpoints",
+        "OwnedCanaryAbsentInWeb":  true,
+        "ObservedUTC":  "2026-11-08T13:02:43.5280514Z"
+    },
+    {
+        "Folder":  "predictions",
+        "VerifiedFileGrid":  "predictions",
+        "OwnedCanaryAbsentInWeb":  true,
+        "ObservedUTC":  "2026-11-08T13:02:46.1199693Z"
+    },
+    {
+        "Folder":  "logs",
+        "VerifiedFileGrid":  "logs",
+        "OwnedCanaryAbsentInWeb":  true,
+        "ObservedUTC":  "2026-11-08T13:02:48.6813168Z"
+    },
+    {
+        "Folder":  "manifests",
+        "VerifiedFileGrid":  "manifests",
+        "OwnedCanaryAbsentInWeb":  true,
+        "ObservedUTC":  "2026-11-08T13:02:51.8094367Z"
+    }
+]

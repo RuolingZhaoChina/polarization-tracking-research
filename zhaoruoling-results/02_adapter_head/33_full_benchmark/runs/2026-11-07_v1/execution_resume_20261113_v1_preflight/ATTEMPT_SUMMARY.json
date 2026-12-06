@@ -1,0 +1,27 @@
+{
+  "status": "blocked_on_storage_preflight",
+  "preflight_pid": 32896,
+  "training_started": false,
+  "registered_candidates": 90,
+  "completed_candidates": 2,
+  "unfinished_candidates": 88,
+  "candidate": "Raw_D50_seed123_lr0.001",
+  "verified_checkpoint_update": 3900,
+  "remaining_updates_from_preserved_checkpoints": 436100,
+  "remaining_updates_in_third_candidate": 1100,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "failure": "OneDrive upload acknowledgement timed out after 180 seconds; fresh remote readback could not begin",
+  "pending_artifact_bytes": 680,
+  "publication_state": "uploading",
+  "backup_retained": true,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 106250018816,
+    "LOCAL_ARTIFACT/": 118808084480
+  },
+  "automatic_retry": false,
+  "scientific_conclusion": null
+}

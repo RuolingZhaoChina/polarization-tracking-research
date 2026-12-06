@@ -1,0 +1,13 @@
+{
+  "storage_ready_gate_passed": true,
+  "local_capacity": {
+    "usage": {
+      "artifacts": 0,
+      "scratch": 0
+    },
+    "incoming_bytes": 0,
+    "kind": "artifacts"
+  },
+  "manifest_lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+  "training_started": false
+}

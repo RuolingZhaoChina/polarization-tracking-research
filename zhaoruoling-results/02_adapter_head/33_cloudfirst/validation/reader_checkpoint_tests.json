@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "reader_returns_expected_header",
+      "passed": true
+    },
+    {
+      "check": "open_reader_blocks_eviction_before_proof_check",
+      "passed": true
+    },
+    {
+      "check": "reader_lease_released",
+      "passed": true
+    },
+    {
+      "check": "own_storage_reader_child_exited",
+      "passed": true
+    },
+    {
+      "check": "dead_reader_lease_reconciled",
+      "passed": true
+    },
+    {
+      "check": "checkpoint_update_3900",
+      "passed": true
+    },
+    {
+      "check": "head_all_finite",
+      "passed": true
+    },
+    {
+      "check": "all_AdamW_steps_3900",
+      "passed": true
+    },
+    {
+      "check": "AdamW_moments_finite",
+      "passed": true
+    },
+    {
+      "check": "frozen_minibatch_SHA_matches_checkpoint",
+      "passed": true
+    },
+    {
+      "check": "next_batch_has_128_origins",
+      "passed": true
+    },
+    {
+      "check": "prior_local_exact_resume_proof_passed",
+      "passed": true
+    }
+  ],
+  "count": 12,
+  "historical_rng_saved": false,
+  "historical_rng_note": "Not recoverable; prior bitwise Raw replay proves RNG non-consumption and independence. New checkpoints capture all RNG states.",
+  "protected_checkpoint_sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+  "benchmark_updates_executed": 0,
+  "cache_evictions_performed": 0
+}

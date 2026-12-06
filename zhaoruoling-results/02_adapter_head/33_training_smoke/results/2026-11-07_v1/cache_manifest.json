@@ -1,0 +1,69 @@
+{
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "data_manifest_sha256": "431ebc8ffeadb0149b98fc99da171ca076d2608f978594795d751eef4d5d162e",
+  "backbone_digests": {
+    "Random": "70f08eb82377c21bd80d79ba03672571f57d7440c0ba69d8ae0d0832690e2ad2",
+    "Pretrained": "a862ae6ef5cc2fe4c31f8e1d4ab7b293a72895bc2c68f1676d7d476f6c278b33"
+  },
+  "context_length": 64,
+  "H_index": 3,
+  "Q_index": 5,
+  "dtype": "float32",
+  "grouping": "3 channels per context; contexts independent",
+  "num_output_patches": 1,
+  "future_observations": false,
+  "PAX_in_cache": false,
+  "channel_order": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "source_revision": "80f62c71e87fe4506fb08647ac814a82725ba45d",
+  "checkpoint_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "normalization": "float64 unit Stokes then float32; native Chronos instance norm",
+  "files": {
+    "eligible_target_lists.npz": {
+      "sha256": "18389b000514ccef3031993520a11f4985e96608711228a6f83c93b535d09ce8",
+      "bytes": 1288326
+    },
+    "Pretrained_HQ.npz": {
+      "sha256": "36018a5a2c8c5158477e371a01f27d11197317614a9b0bac7d765547edaf6def",
+      "bytes": 32902118
+    },
+    "Random_HQ.npz": {
+      "sha256": "cfae88016d5867004c845cf2f531a2fd278f3e6f00bb0cc97fef022ddd700705",
+      "bytes": 32705065
+    },
+    "txp_inference_inputs.npz": {
+      "sha256": "2075e924abdceeb965c851ddb7114baf502920a058f3568d49bf3886fca7907d",
+      "bytes": 1358440
+    }
+  },
+  "feature_shapes": {
+    "Raw": [
+      1920,
+      64,
+      3
+    ],
+    "Random-H": [
+      1920,
+      3,
+      768
+    ],
+    "Random-Q": [
+      1920,
+      3,
+      768
+    ],
+    "Pretrained-H": [
+      1920,
+      3,
+      768
+    ],
+    "Pretrained-Q": [
+      1920,
+      3,
+      768
+    ]
+  }
+}

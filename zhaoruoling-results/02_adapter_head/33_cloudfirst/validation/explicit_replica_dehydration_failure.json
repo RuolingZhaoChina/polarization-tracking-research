@@ -1,0 +1,18 @@
+{
+  "passed": false,
+  "failure": "Verified replica dehydration refused: 0x8007016a",
+  "primary_retained": true,
+  "replica_metadata": {
+    "logical_bytes": 75497600,
+    "allocated_bytes": 75501568,
+    "cloud_hresult": "0x0",
+    "cloud_info_available": true,
+    "on_disk_bytes": 75497600,
+    "validated_bytes": 75497600,
+    "modified_bytes": 0,
+    "pin_state": 2,
+    "in_sync_state": 1,
+    "file_id": 3377699721058341
+  },
+  "no_cloud_delete": true
+}

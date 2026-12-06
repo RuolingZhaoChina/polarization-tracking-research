@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "full_benchmark_started": false,
+  "native_registered_loop_tested": true,
+  "native_updates_executed": [
+    2201
+  ],
+  "next_step_intercepted_before_execution": 2202,
+  "head_optimizer_rng_bitwise_equal": true,
+  "actual_restore_helper_verified": true,
+  "resumed_log_rows": 2201,
+  "completed_candidates_skipped": 15,
+  "saved_selections_preserved": 7,
+  "paired_development_scores_preserved": 72,
+  "all_three_update2200_artifacts_idempotently_adopted": true,
+  "deployment_evaluation_labels_read": false,
+  "admission": {
+    "passed": true,
+    "completed_candidates": 15,
+    "saved_selections": 7,
+    "next_candidate": "Raw_D70_seed123_lr0.003",
+    "next_update": 2201,
+    "free_bytes": {
+      "LOCAL_ARTIFACT/": 108691714048,
+      "LOCAL_ARTIFACT/": 121390788608
+    },
+    "files_verified": 2457,
+    "manifests": {
+      "count": 73,
+      "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+      "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+    },
+    "publication_reconciled": true
+  },
+  "wall_seconds": 71.57725190000201,
+  "recovery_plan_sha256": "2fdb4044a7e25d1a2066711c3773d8027aff4b2ee021287524d07f72bc5e1117",
+  "source_sha256": {
+    "publication_continuation.py": "f2d240cf1de09ff18cfdbeb0dff7cc7bcad44901e2cbfbdf2528d94daef86b2f",
+    "reconciled_store.py": "d97e42cbe326f5f1f4477776fa7e6c2c262a8fc16d805918f80414e3a8e9ef6c",
+    "replay_and_reconcile.py": "261d15d176b149ff67bb211318a4be63c04a301a9485c13c0886081f277a17b0",
+    "test_native_recovery.py": "8f80c80d2860f99c02d5a1e398ee36c6e50f732972cbfca97222049a9cff154f"
+  }
+}

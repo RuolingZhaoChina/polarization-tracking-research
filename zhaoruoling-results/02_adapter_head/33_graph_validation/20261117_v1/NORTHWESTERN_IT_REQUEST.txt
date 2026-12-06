@@ -1,0 +1,19 @@
+Northwestern IT support request: Microsoft Graph interactive sign-in closes automatically
+
+User: Ruoling Zhao. Please investigate work/school sign-in for the Microsoft-published Microsoft Graph Command Line Tools application.
+
+Application/client ID observed in Windows AAD events (not invented or supplied by our scripts):
+14d82eec-204b-4c2f-b7e8-296a70dab67e
+
+Northwestern tenant, confirmed by public OIDC discovery for northwestern.edu, u.northwestern.edu and ads.northwestern.edu:
+7d76d361-8277-4708-a477-64e8366cd1bc
+
+Requested permission: Microsoft Graph Files.ReadWrite, DELEGATED user access only. No application permissions, Files.ReadWrite.All, Sites.ReadWrite.All or directory-wide permissions are requested.
+
+Observed behavior: the sign-in window appears and closes automatically. Microsoft Graph Authentication 2.41.2 reports authentication_canceled. The same result occurred with a Microsoft-signed portable PowerShell 7 host and an explicitly visible Windows console. No Graph access context was obtained and no Graph upload occurred.
+
+Windows Microsoft-Windows-AAD/Operational event 1098 records 0xCAA30194 and HTTP 404 during the authorization UI. The recorded endpoint host is login.microsoftonline.com, path /7d76d361-8277-4708-a477-64e8366cd1bc/oauth2/authorize. Query strings and tokens are deliberately omitted. The outer token-broker error is 0xCAA5001C. Relevant recorded broker request correlation ID: 81777bc5-ef9d-405b-ab96-c2ca060ae48b. Latest SDK correlation ID from the visible-console test: 4c1bbee7-1c74-442f-8aae-c889a611384c.
+
+Public OIDC discovery succeeds. We have NOT observed an administrator-consent denial or an AADSTS administrator-approval error, so please first diagnose the broker/federated-authorization HTTP 404 rather than assuming broader permissions are needed. Please also confirm whether this Microsoft application is allowed for this user's delegated Files.ReadWrite use. If tenant consent or user assignment is required, please approve/assign only this delegated scope for the intended user, or identify an existing institution-approved public-client application for the same interactive scope.
+
+Please do not request application-wide permissions or provide secrets/tokens. All original artifacts and local copies are retained; Experiment 33 remains stopped.

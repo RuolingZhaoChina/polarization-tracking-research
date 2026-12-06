@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "checks_passed": 42,
+  "shapes": {
+    "all_tokens": [
+      3,
+      3,
+      6,
+      768
+    ],
+    "H": [
+      3,
+      3,
+      768
+    ],
+    "Q": [
+      3,
+      3,
+      768
+    ]
+  },
+  "timing": {
+    "model_load_seconds": 0.346175199985737,
+    "first_three_task_embed_seconds": 1.374519800010603,
+    "warm_single": {
+      "seconds": [
+        0.17809129998204298,
+        0.19195909998961724,
+        0.22816850000526756,
+        0.1489045000053011,
+        0.18658419998246245
+      ],
+      "median_seconds": 0.18658419998246245,
+      "tasks": 1
+    },
+    "warm_three_tasks": {
+      "seconds": [
+        0.29265719998511486,
+        0.28409249999094754,
+        0.2734420000051614
+      ],
+      "median_seconds": 0.28409249999094754,
+      "tasks": 3
+    }
+  },
+  "memory": {
+    "rss_initial_bytes": 302944256,
+    "rss_after_model_load_bytes": 307851264,
+    "sampled_peak_rss_bytes": 830402560,
+    "final_rss_bytes": 813641728,
+    "windows_peak_wset_bytes": 830402560,
+    "sampling_interval_seconds": 0.01,
+    "parameter_bytes": 477910656
+  },
+  "cache_artifact_bytes": 213920,
+  "checkpoint_disk_bytes": 477931539
+}

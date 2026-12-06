@@ -1,0 +1,36 @@
+{
+  "utc": "2026-11-09T15:20:30.307676+00:00",
+  "before": {
+    "indexed_files": 0,
+    "indexed_folders": 9,
+    "bytes_to_upload_stuck": 1360128,
+    "new_run_directories_discovered": false
+  },
+  "after": {
+    "database_counts": {
+      "od_ClientFile_Records": 514,
+      "od_ClientFolder_Records": 42,
+      "od_ClientFilePostponedChange_Records": 0,
+      "od_ClientFolderPostponedChange_Records": 0
+    },
+    "sync_counters": {
+      "BytesToUpload": 0,
+      "ChangesToSend": 0,
+      "FilesToUpload": 0,
+      "numFileUploads": 514,
+      "numHashMismatchErrorsReported": 0,
+      "numUploadErrorsReported": 0,
+      "successfulBytesUploadedTotal": 483281617
+    },
+    "original_in_sync_files": 508,
+    "web_verified_files": 514
+  },
+  "recovery_actions": [
+    "Actual-writer nested canary reproduced the failure",
+    "Graceful OneDrive-only shutdown and direct background launch; client initially remained signing in and later exited",
+    "Relaunch via interactive Windows shell; Northwestern client reconnected without account reset, unlink, credential entry or protocol change",
+    "Independent authenticated web archive download and per-file SHA-256 comparison"
+  ],
+  "root_cause_assessment": "Operational failure: stale/unconnected sync engine did not discover/enqueue nested folders. Normal client relaunch/reconnection restored discovery and upload. The underlying low-level trigger is not established; no evidence of filename/type, local file-lock, quota or training-throughput causation.",
+  "not_claimed": "Tray sync status, Cloud Files metadata, ETags or old canary results are not substitutes for independent SHA-256 readback."
+}

@@ -1,0 +1,147 @@
+{
+    "free_before":  {
+                        "D":  119747039232,
+                        "C":  103117209600
+                    },
+    "free_after":  {
+                       "D":  120407760896,
+                       "C":  105560502272
+                   },
+    "deleted":  [
+                    {
+                        "path":  "LOCAL_ARTIFACT/synthetic_00.npy",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/shard_00000.npy",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/received.partial",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/shard_00000.npy",
+                        "bytes":  75497600,
+                        "sha256":  "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/shard_00000.npy",
+                        "bytes":  75497600,
+                        "sha256":  "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+                        "category":  "C_duplicate_synthetic_fixture"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/synthetic_00.npy",
+                        "bytes":  75497600,
+                        "sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+                        "category":  "D_obsolete_synthetic_cache"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/synthetic_01.npy",
+                        "bytes":  75497600,
+                        "sha256":  "780334228467e02342fa420dd214075843a6a4e0ba03105fb0d9556af2cde1aa",
+                        "category":  "D_obsolete_synthetic_cache"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/synthetic_02.npy",
+                        "bytes":  75497600,
+                        "sha256":  "4e032c8c89c0835130d5faf988eb28df64b914e1b8415c0bb7052c440f524b70",
+                        "category":  "D_obsolete_synthetic_cache"
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/Cache",
+                        "category":  "C_pip_cache",
+                        "bytes":  1384247574,
+                        "files":  1091
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/Microsoft.Graph.Authentication.2.41.2.zip",
+                        "category":  "D_obsolete_Graph_package",
+                        "bytes":  7668657,
+                        "files":  1
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/modules",
+                        "category":  "D_obsolete_Graph_package",
+                        "bytes":  40637825,
+                        "files":  62
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/PowerShell-7.7.0-win-x64.zip",
+                        "category":  "D_obsolete_Graph_package",
+                        "bytes":  115330228,
+                        "files":  1
+                    },
+                    {
+                        "path":  "LOCAL_ARTIFACT/pwsh",
+                        "category":  "D_obsolete_Graph_package",
+                        "bytes":  268465905,
+                        "files":  810
+                    }
+                ],
+    "oneDrive_touched":  false,
+    "downloads_deleted":  0,
+    "validation_zip_archives_deleted":  0
+}

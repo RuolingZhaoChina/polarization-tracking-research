@@ -1,0 +1,41 @@
+{
+  "artifacts": [
+    {
+      "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment31_original/results/31_local_map_error_by_origin.csv.gz",
+      "bytes": 9361995,
+      "sha256": "99e16d3cb8790ae81b385888bfcb34f2d3b69bc3fffbc49e0bf1163188db40a5",
+      "already_tracked_before_cleanup": false,
+      "submission_policy": "No new row-level archive will be staged; existing tracked original is unchanged."
+    },
+    {
+      "path": "zhaoruoling-results/01_cross_signal_baselines/historical/experiment32_original/results/32_calibration_refresh_predictions.csv.gz",
+      "bytes": 37165953,
+      "sha256": "d023f37c55eb041813aa1b69108e71c6cdb58cd49bd4e6a9658690604f23d1d1",
+      "already_tracked_before_cleanup": false,
+      "submission_policy": "No new row-level archive will be staged; existing tracked original is unchanged."
+    },
+    {
+      "path": "zhaoruoling-results/01_cross_signal_baselines/results/31_local_map_error_by_origin.csv.gz",
+      "bytes": 9361995,
+      "sha256": "99e16d3cb8790ae81b385888bfcb34f2d3b69bc3fffbc49e0bf1163188db40a5",
+      "already_tracked_before_cleanup": true,
+      "submission_policy": "No new row-level archive will be staged; existing tracked original is unchanged."
+    },
+    {
+      "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment31/31_local_map_error_by_origin.csv.gz",
+      "bytes": 37748938,
+      "sha256": "96ba0c7ff4b6431ce7cbb7642fd7cd65cfc985d04636fe70cd70e6ef0f0bb812",
+      "already_tracked_before_cleanup": false,
+      "submission_policy": "No new row-level archive will be staged; existing tracked original is unchanged."
+    },
+    {
+      "path": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/experiment32/32_calibration_refresh_predictions.csv.gz",
+      "bytes": 151099475,
+      "sha256": "ed6b313e0a1085e01d477d090edff7cd9a18d150346a9b136fe43481492726d5",
+      "already_tracked_before_cleanup": false,
+      "submission_policy": "No new row-level archive will be staged; existing tracked original is unchanged."
+    }
+  ],
+  "byte_identical_obtain": "Request the preserved originals from Ruoling Zhao through a project-approved transfer. No public download URL is configured.",
+  "regeneration": "Corrected scripts recreate numeric rows; gzip timestamps, formatting and library/platform differences can change file hashes."
+}

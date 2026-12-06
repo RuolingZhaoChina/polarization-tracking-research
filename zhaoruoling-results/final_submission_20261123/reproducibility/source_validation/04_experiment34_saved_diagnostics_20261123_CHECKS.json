@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": {
+    "known_angle_cases_degrees": [
+      0.0,
+      90.0,
+      180.0
+    ],
+    "clipping_edge_case": true,
+    "source_and_index_mapping": true,
+    "historical_metric_path_resolutions": 39,
+    "selection_score_records": 1400,
+    "all14_selections_reconstructed": true,
+    "checkpoint_metadata_passed": true,
+    "numerical": {
+      "max_saved_metric_difference_deg": 1.0658141036401503e-14,
+      "max_normalize_both_pointwise_effect_deg": 0.006167553707914244,
+      "max_positive_scaling_effect_deg": 4.569566947054682e-12,
+      "max_target_unit_norm_error": 4.9250670541844954e-08,
+      "nearzero_or_nonfinite_predictions": 0,
+      "checked_predictions": 2720000,
+      "no_new_model_predictions": true
+    },
+    "input_preservation": {
+      "files_rehashed": 1585,
+      "changed": [],
+      "original_protocol_and_73_manifests_unchanged": true,
+      "previous_reports_unchanged": true
+    }
+  }
+}

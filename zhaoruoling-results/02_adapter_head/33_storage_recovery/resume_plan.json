@@ -1,0 +1,45 @@
+{
+  "approval_required_before_any_benchmark_resume": true,
+  "protocol_changed": false,
+  "frozen_manifests_regenerated": false,
+  "completed_candidates_to_reuse": [
+    "Raw_D50_seed42_lr0.001",
+    "Raw_D50_seed42_lr0.003"
+  ],
+  "resume_candidate": "Raw_D50_seed123_lr0.001",
+  "checkpoint_update": 3900,
+  "checkpoint_sha256": "834a37f46f7405b2210a87605dce94696ef06fce4b744da7eadac150b915b4b1",
+  "next_update": 3901,
+  "next_minibatch_manifest_row_zero_based": 3900,
+  "remaining_updates_to_registered_5000": 1100,
+  "historical_unsaved_logged_updates": [
+    3901,
+    3943
+  ],
+  "interrupted_in_flight_update": 3944,
+  "historical_attempt_retained": true,
+  "restored_training_state": [
+    "float32 head state",
+    "all AdamW first/second moments and step counts",
+    "registered optimizer groups/hyperparameters",
+    "frozen minibatch origin sequence",
+    "deterministic four-thread CPU arithmetic",
+    "training mode before every update; zeroed gradients before every update"
+  ],
+  "other_state": {
+    "scheduler": null,
+    "gradient_scaler_or_mixed_precision": false,
+    "gradient_accumulation": false,
+    "stochastic_layers_or_augmentations": false,
+    "rng_state": "Raw head has only Linear/GELU; frozen minibatches; no scheduler, dropout, shuffle, stochastic transforms or gradient accumulation. Replay consumes no Torch/NumPy/Python RNG. Deliberately different RNG states yield bitwise identical continuation. Historical RNG state cannot be reconstructed but is irrelevant to this candidate continuation.",
+    "clipped_updates_through_3900": 0,
+    "maximum_gradient_norm_through_3900": 0.7050334215164185
+  },
+  "effective_update_counter_at_resume": 13900,
+  "physical_replay_accounting": "Updates 3901..3943 must be recomputed; track this recovery overhead separately without counting them twice in the registered trajectory or changing the final 5000-update budget. Isolated tests are implementation checks outside the benchmark.",
+  "checkpoint_metrics_to_reuse": "Existing 39 checkpoints/predictions/development metric records through 3900; retain all 100 checkpoints for the two completed candidates. Preserve seed-42 completed development selection.",
+  "new_artifact_namespace_required": true,
+  "runner_integration_status": "Original run_benchmark.py is deliberately unchanged and has no resume CLI. Do not invoke it to resume: it refuses an existing execution directory. A reviewed resume integration must use the validated restoration path and immutable uploader before actual benchmark execution.",
+  "evaluation_labels_authorized": false,
+  "scientific_conclusions": null
+}

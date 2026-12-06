@@ -1,0 +1,9 @@
+{
+  "job": "c326e2f2e375436990717a8544a2f880",
+  "relative": "Raw_D50_seed123_lr0.003/step0600_dev_metrics.json",
+  "url": "PRIVATE_CLOUD_LOCATION_REDACTED",
+  "requested": 1794993243.130944,
+  "expected_bytes": 3166,
+  "expected_sha256": "0e4b71d60a68a77ad9800e9d28205a05578494dd4f47af9de9767f2196429fb6",
+  "attempt": 1
+}

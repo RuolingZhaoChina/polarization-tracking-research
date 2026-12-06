@@ -1,0 +1,36 @@
+{
+  "time": 1795147962.0503662,
+  "monitor_pid": 52440,
+  "worker_pid": 52112,
+  "worker_alive": true,
+  "completed_candidates": 28,
+  "candidate": "Pretrained-H_D60_seed2026_lr0.001",
+  "update": 100,
+  "stage": "development_inference",
+  "status": "running",
+  "latest_validated_checkpoint": null,
+  "backup_verification": {
+    "remote-verified": {
+      "files": 303,
+      "bytes": 239698014
+    },
+    "awaiting-readback": {
+      "files": 897,
+      "bytes": 812939084
+    },
+    "queued": {
+      "files": 2986,
+      "bytes": 27514606575
+    }
+  },
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 99826929664,
+    "LOCAL_ARTIFACT/": 95797141504
+  },
+  "failed_checks": [],
+  "failure_record_exists": false,
+  "event": "candidate_complete",
+  "finished_candidate": "Pretrained-H_D60_seed123_lr0.003",
+  "finished_checkpoint_update": 5000,
+  "finished_artifacts_verified": 152
+}

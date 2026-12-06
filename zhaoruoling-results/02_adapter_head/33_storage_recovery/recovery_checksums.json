@@ -1,0 +1,30 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "baseline.json": "74df1da700c93bfc1103704cff4f488fd13942d2e8df6d75b5be184727e0e047",
+    "bounded_uploader.py": "2aa267ef18dd62c0d364809ddfd08d8998cad7164ff5602c6d079f5cfae03175",
+    "browser_acquisition.json": "0321cd50fc8a8b0f64c0af7ea027cfdbd196fdf50d1a72c84fd8496511a024f3",
+    "download_progress.jsonl": "9555ff9fd990dbc1c1dbb6e478730a5772bca745e4be78be82d33fb82e374f2b",
+    "files_on_demand.json": "cb1fab84c858aa82038579f67665732fa0b3f497086c9f601a81f4e2eb46572b",
+    "final_integrity.json": "e31e77de3c87059c777ff4b5d80a33653ed646869d77352cdfe3349da089338b",
+    "finish_recovery.py": "881534d5435b1b4e69459333489ad0178b0bf8b1104cac5f089fce10f1456885",
+    "live_uploader_status.json": "ee76c76aaa8f8af0aa27896011bd61cc6e1b65cf48a947eff8f9ab86c79d56be",
+    "nested_canary.json": "1616401745dc86de7a2faac05d1f5f8b01602a3b5b9476aa676372972aaf012d",
+    "prepare_canary.py": "56bd14934f13ad505e931cc3346eef05b1f432fc9aab675f027d93ba4c4b94c2",
+    "README.md": "93453fd564d43ab09a722c5087230f0af30c6b006d6960db9a38117f14a995c4",
+    "remote_verification.json": "b343aa4d043f1350b483da59066d3b92e6a0a66cb0215d0e6c08767444b22d82",
+    "REPORT.md": "24ed96829b2f99cb4e340028a69043039f7a63ad80dc8af7dd3ebc718fed7610",
+    "resume_equivalence.json": "c278c4d4ed226019b55ce5e23badda130033fff440853e99ae63632c6a46b459",
+    "resume_equivalence.py": "53a431ff05ae122d22d628a0f9e1b0fdda716eb1c72f64bbb790a62f1d80f2df",
+    "resume_plan.json": "0a4b26162dfbdf9303fcf6272c39dfaf7e948d4da869f0544eec08df221d0f98",
+    "stage_live_canary.py": "019ef55ff18b50fdebd982598d54a057fa92c02ee1c8a276ce22791623565e7a",
+    "storage_diagnostics.json": "070822345e4c553c168d7c79c222d87b767674d14189b71136dc4aa8525ea54a",
+    "test_canary_hydration.py": "12a157976a3e4bc75baf1376fb45eff8824578738bd8004fbb63e0fa063adbe7",
+    "test_uploader.py": "10f9c7298b52bd1ac4d6cad20e342f85bdc6407c7494d8beb1a5addc3292eb08",
+    "uploader_tests.json": "a1c70d90caf76162d8320358b8718f650ee09b11aad0e0f2b60234600c008a18",
+    "uploader_tests_v2.json": "a1c70d90caf76162d8320358b8718f650ee09b11aad0e0f2b60234600c008a18",
+    "verify_web_archive.py": "caf470dfde35254d41e4086df5e568e9448a1175b8b0a62ed0919c18e5fc2823",
+    "web_download_before.json": "d3377c785a3d62eb9d8638f8239bca9ae60425d35eadfa181d8b0deef15d4e21"
+  },
+  "scope": "All top-level recovery source/report/evidence files at final audit; local mutable queue has separate append-only events and receipts"
+}

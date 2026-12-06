@@ -1,0 +1,15 @@
+{
+  "existing_path": "LOCAL_ARTIFACT/step2200_dev_raw.npy",
+  "existing_sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+  "replay_path": "LOCAL_ARTIFACT/isolated_replay_step2200_dev_raw.npy",
+  "replay_sha256": "8e60890d1f0749bd423dc05db6d70cd17a18a61cb53b3dc28c22cbfc3d1d4846",
+  "shape": [
+    238000,
+    3
+  ],
+  "dtype": "float32",
+  "dtype_identical": true,
+  "array_exactly_equal": true,
+  "serialized_bytes_identical": true,
+  "max_absolute_difference": 0.0
+}

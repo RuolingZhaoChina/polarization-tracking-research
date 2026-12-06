@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-11-06T09:21:02.747501+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "matplotlib": "3.11.2"
+  },
+  "postprocess_source_sha256": "1223bece66615742f53a24dc5e58b4dcbbd91229522bd9e50acbd953046d1cc5",
+  "raw_inputs": {
+    "2k_samples_txp_1551.5_pax_1556.5_synthetic.mat": {
+      "rows": 2000,
+      "cutoff_exclusive": 1600,
+      "predictions_per_stride": 599,
+      "sha256": "e4b8f464a3b2930e3d2d138598abe1c3b71e2d1cf5dc77369827790f91db7283"
+    }
+  },
+  "run_input_sha256": {
+    "experiment31/31_calibration_conditioning.csv": "d20665d6a2bd39186b020ac1b55fbac1e7e8aba5a10d1e0653d8279325fa49d0",
+    "experiment31/31_failure_diagnostics_summary.csv": "7e86253409064888e178dffed7df8f5d8e0c467a72419b890255781421403bf3",
+    "experiment31/31_local_map_error_by_origin.csv.gz": "65add4b7030353f202d61c2314a20198b1bc91518570418e45cda83fa37660f3",
+    "experiment32/32_calibration_refresh_overall.csv": "41343820471c783c875870a16079b9e9f8451da4203645e896d8da9967b7f7b6",
+    "experiment32/32_calibration_refresh_predictions.csv.gz": "b0a9ba7121b39a0a6f8bf1f83658f91e79c25a35ebae85d3b9003ea144228941",
+    "experiment32/32_calibration_refresh_summary.csv": "b53d6f8276750888f742b50d8956b0301128fa0b8e6ecab6c4f20137dc278631"
+  },
+  "output_sha256": {
+    "31_correlations.csv": "c11014782795a8d227e8d86f1ce6f4bba38d31fe633a5eece9e498e45f0691bd",
+    "31_diagnostic_associations.png": "8b48d1c11523572da9419d5500cbbc694f2faed99672100bdc1f18490808f5e9",
+    "31_overall.csv": "34a0ccb5d2e9654bd496ee3dddf0e1d6d1e0543d1997e8b09df692364cd4d75c",
+    "31_per_recording_errors.png": "9a5e33b89dedbe7ae58dc11bf58c3a34e3135bcadb4b879ed8ec8624de6bb53a",
+    "31_report.md": "29839f7c4e5e3d2679322f0b1202f36500fd031e687addc88711025523f99e2d",
+    "31_summary.csv": "545cff54f9d7dfb7fd1934be4362db9ae128051874814c349eb501f750473c2c",
+    "32_overall.csv": "5f37da08b6b058d4d879dc02eb73c76fd26f2bf4670262db35cb5817d4f8ec7c",
+    "32_per_recording_refresh.png": "81629cbf982147c3d611c91475212ca1569941614c675439fe39872fbc5f7c27",
+    "32_pooled_refresh.png": "e9058ac9ba2d4cbb1a77bfd63355f41f0bbfbeeee8ea860d5fc7a8dca569f7ec",
+    "32_report.md": "122cd56e1a47bcd6302b74876bbf1780b5352a195bce4da7da96f8d87b347673",
+    "32_summary.csv": "b53d6f8276750888f742b50d8956b0301128fa0b8e6ecab6c4f20137dc278631",
+    "validation.json": "751a88afb38fdc869355839f1921869c1759533b519ced4aa79a59a3244cc7c7"
+  }
+}

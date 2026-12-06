@@ -1,0 +1,9 @@
+{
+    "artifact_path":  "LOCAL_ARTIFACT/synthetic_00.npy",
+    "artifact_bytes":  75497600,
+    "artifact_sha256":  "bd5e7d2d9b6418237c1e3aca3e238c58d61e6650875f6e125e928e50f8e4cbc3",
+    "artifact_role":  "Existing immutable 75,497,600-byte synthetic feature storage-validation shard; not a new scientific experiment",
+    "source_manifest":  "zhaoruoling-results/02_adapter_head/33_cloudfirst/validation/objects.json",
+    "tenant_id":  "7d76d361-8277-4708-a477-64e8366cd1bc",
+    "login_hint":  "qam9208@ads.northwestern.edu"
+}

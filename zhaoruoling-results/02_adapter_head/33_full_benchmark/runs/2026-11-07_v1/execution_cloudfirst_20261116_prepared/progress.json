@@ -1,0 +1,21 @@
+{
+  "status": "prepared",
+  "stage": "localfirst_prepared",
+  "registered_candidates": 90,
+  "completed_candidates": 2,
+  "completed_optimizer_updates": 13900,
+  "completed_checkpoints": 139,
+  "selections_locked": false,
+  "scientific_conclusion": null,
+  "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+  "process_id": 29624,
+  "candidate": "Raw_D50_seed123_lr0.001",
+  "update": 3900,
+  "backup_independent": true,
+  "elapsed_seconds": 0.7250252999947406,
+  "peak_rss_bytes": 335872000,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 105818509312,
+    "LOCAL_ARTIFACT/": 117838589952
+  }
+}

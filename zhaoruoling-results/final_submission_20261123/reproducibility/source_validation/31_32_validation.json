@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "archived_files_identical": 12,
+  "experiment31_rows": 509995,
+  "experiment32_rows": 2039980,
+  "calibration_windows_31": 5440,
+  "stride250_exact_all_saved_columns": true,
+  "stride250_exact_prediction_vectors": true,
+  "max_stride250_prediction_difference": 0.0,
+  "targets_strictly_before_80_percent": true,
+  "diagnostic_windows_within_first80": true,
+  "calibration_labels_no_later_than_origin": true,
+  "same_origins_all_strides": true,
+  "no_duplicate_keys": true,
+  "finite_predictions_and_errors": true,
+  "max_independent_atan2_angle_difference_deg": 2.7963751886989074e-10,
+  "max_independent_augmented_lstsq_vector_difference": 1.5432100042289676e-14,
+  "max_summary_reaggregation_difference": 4.440892098500626e-16,
+  "synthetic_reserved_PAX_tail_perturbation_invariant": true,
+  "historical_comparisons": [
+    {
+      "experiment": "31",
+      "historical_rows": 510000,
+      "corrected_rows": 509995,
+      "removed_boundary_rows": 5,
+      "max_retained_angle_difference_deg": 1.6677280563481833e-10
+    },
+    {
+      "experiment": "32",
+      "historical_rows": 2040000,
+      "corrected_rows": 2039980,
+      "removed_boundary_rows": 20,
+      "max_retained_angle_difference_deg": 5.701485741860246e-10
+    }
+  ]
+}

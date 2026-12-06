@@ -1,0 +1,14 @@
+{
+  "status": "STOPPED",
+  "stage": "interactive_authentication",
+  "exception_type": "Azure.Identity.AuthenticationFailedException",
+  "message": "InteractiveBrowserCredential authentication failed: User canceled authentication. ",
+  "aadsts_codes": [],
+  "requested_scope": "Files.ReadWrite",
+  "requested_tenant": "7d76d361-8277-4708-a477-64e8366cd1bc",
+  "default_microsoft_application": true,
+  "client_id_overridden": false,
+  "all_local_copies_retained": true,
+  "experiment_33_training_started": false,
+  "automatic_retry": false
+}

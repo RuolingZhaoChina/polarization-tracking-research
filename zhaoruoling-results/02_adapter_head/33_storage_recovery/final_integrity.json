@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "utc": "2026-11-09T15:20:30.362618+00:00",
+  "original_artifacts_count": 508,
+  "original_artifacts_bytes": 483266511,
+  "all_original_local_sha256_unchanged": true,
+  "all_original_remote_sha256_match": true,
+  "all_original_source_hashes_unchanged": true,
+  "protocol_unchanged": true,
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "completed_candidates_reused_without_rerun": 2,
+  "resume_equivalence_passed": true,
+  "uploader_control_tests_passed": 21,
+  "uploader_live_job_state": "remote-verified",
+  "live_cloud_backend_tested": "OneDrive sync publication plus independent authenticated browser archive download",
+  "Graph_backend_live_tested": false,
+  "free_bytes": {
+    "LOCAL_ARTIFACT/": 103170154496,
+    "LOCAL_ARTIFACT/": 110960082944
+  },
+  "original_local_copies_released": false,
+  "benchmark_restarted": false,
+  "git_staged_committed_or_pushed": false
+}

@@ -1,0 +1,7 @@
+{
+  "role": "verifier",
+  "error": "OneDrive failed to synchronize object 191679ae8e734bae9c1b10c9cfa69c63",
+  "utc_epoch": 1794841576.5418675,
+  "automatic_retry": false,
+  "training_must_stop": true
+}

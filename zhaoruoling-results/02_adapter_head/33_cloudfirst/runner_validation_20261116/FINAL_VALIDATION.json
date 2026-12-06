@@ -1,0 +1,147 @@
+{
+  "overall_status": "PASS",
+  "all_required_checks_passed": true,
+  "storage_ready": true,
+  "training_enabled": false,
+  "training_started": false,
+  "requires_final_user_resume_approval": true,
+  "benchmark_worker_pids": [],
+  "completed_candidates_preserved": 2,
+  "resume_candidate": "Raw_D50_seed123_lr0.001",
+  "resume_update": 3900,
+  "remaining_candidates": 88,
+  "remaining_registered_trajectory_updates": 436100,
+  "registered_training_method_unchanged": true,
+  "real_deployment_labels_accessed": false,
+  "optimizer_steps_during_this_validation": 0,
+  "new_cloud_verified_runner_artifacts": 291,
+  "feature_families": [
+    {
+      "family": "Pretrained",
+      "metadata": {
+        "logical_bytes": 75497600,
+        "allocated_bytes": 0,
+        "cloud_hresult": "0x0",
+        "cloud_info_available": true,
+        "on_disk_bytes": 0,
+        "validated_bytes": 0,
+        "modified_bytes": 0,
+        "pin_state": 2,
+        "in_sync_state": 1,
+        "file_id": 5910974511147481
+      }
+    },
+    {
+      "family": "Random_42",
+      "metadata": {
+        "logical_bytes": 75497600,
+        "allocated_bytes": 0,
+        "cloud_hresult": "0x0",
+        "cloud_info_available": true,
+        "on_disk_bytes": 0,
+        "validated_bytes": 0,
+        "modified_bytes": 0,
+        "pin_state": 2,
+        "in_sync_state": 1,
+        "file_id": 7881299348122085
+      }
+    },
+    {
+      "family": "Random_123",
+      "metadata": {
+        "logical_bytes": 75497600,
+        "allocated_bytes": 0,
+        "cloud_hresult": "0x0",
+        "cloud_info_available": true,
+        "on_disk_bytes": 0,
+        "validated_bytes": 0,
+        "modified_bytes": 0,
+        "pin_state": 2,
+        "in_sync_state": 1,
+        "file_id": 20829148276677846
+      }
+    },
+    {
+      "family": "Random_2026",
+      "metadata": {
+        "logical_bytes": 75497600,
+        "allocated_bytes": 0,
+        "cloud_hresult": "0x0",
+        "cloud_info_available": true,
+        "on_disk_bytes": 0,
+        "validated_bytes": 0,
+        "modified_bytes": 0,
+        "pin_state": 2,
+        "in_sync_state": 1,
+        "file_id": 7036874417990157
+      }
+    }
+  ],
+  "free_bytes": {
+    "C": 106254856192,
+    "D": 117930864640
+  },
+  "frozen_manifests": {
+    "count": 73,
+    "lock_sha256": "66fda5bb8f242aeb3c90492f97520f79df7d2513ea1b13aae9f17044cf561c2d",
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3"
+  },
+  "checklist": [
+    {
+      "check": "Four fresh feature families uploaded, independently downloaded and SHA-256 verified",
+      "status": "PASS"
+    },
+    {
+      "check": "Four feature-family synced replicas safely released; local caches restored and re-evicted with leases",
+      "status": "PASS"
+    },
+    {
+      "check": "Actual benchmark writer methods and concurrent independent backup handoff",
+      "status": "PASS"
+    },
+    {
+      "check": "Interrupted actual-file transfer resumed from retained verified prefix",
+      "status": "PASS"
+    },
+    {
+      "check": "Actual runner update-3900 head, AdamW and log restoration; frozen next minibatch verified",
+      "status": "PASS"
+    },
+    {
+      "check": "Native evaluation recovery across 45 synthetic cases / all five recordings",
+      "status": "PASS"
+    },
+    {
+      "check": "Training and premature real evaluation gates remain closed",
+      "status": "PASS"
+    },
+    {
+      "check": "Verified-only C prediction cache pressure handling and restoration",
+      "status": "PASS"
+    },
+    {
+      "check": "Both local drive floors and queue admission guards",
+      "status": "PASS"
+    },
+    {
+      "check": "508 originals, 508 preserved copies, 73 manifests, Protocol v3 and completed candidates unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "Final independent cloud verification covers every new validation-runner artifact",
+      "status": "PASS"
+    },
+    {
+      "check": "Git index untouched; no stage, commit or push",
+      "status": "PASS"
+    }
+  ],
+  "scientific_results": null,
+  "limitations": [
+    "Four actual-size 75,497,600-byte synthetic shards, one per family; full-family extraction was not executed. Full-family sizes were calculated from frozen manifests.",
+    "45 synthetic evaluation cases test recovery and metric plumbing, not predictive quality.",
+    "Historical update-3900 checkpoint has no saved RNG snapshot; original bitwise replay proof establishes deterministic Raw recovery. New RNG serialization was separately tested.",
+    "Cloud verification uses authenticated web downloads without Graph authorization. Authentication/OneDrive availability must continue to be monitored; a failed or delayed verification causes safe backpressure/stopping.",
+    "Prior failed attempts are retained: bounded exclusive-handle timeout, one-recording fixture rejected by unchanged metrics, and OneDrive bulk-folder ZIP WebException. The failed ZIP was rejected; all 291 object proofs passed using valid complete members/prior downloads plus 88 exact per-file retries. Four large shards were also freshly downloaded and restored after eviction. Use bounded per-object web transfers, not bulk folder ZIPs, for runtime verification."
+  ]
+}

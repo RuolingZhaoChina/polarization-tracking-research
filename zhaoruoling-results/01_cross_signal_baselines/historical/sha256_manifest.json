@@ -1,0 +1,91 @@
+{
+  "archived_at_utc": "2026-11-06T07:22:14.492064+00:00",
+  "git_head": "e7959c16aa314f5ddc33e61e2b89f824460f0540",
+  "files": [
+    {
+      "source": "LOCAL_ARTIFACT/31_failure_diagnostics.py",
+      "archived_relative_path": "experiment31_original/31_failure_diagnostics.py",
+      "bytes": 7708,
+      "sha256": "a2f238e7f07db85b0a884e53a1a3976ac27b319929adc1d6f30026091841aa7a",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/README.md",
+      "archived_relative_path": "experiment31_original/README.md",
+      "bytes": 1407,
+      "sha256": "fa8d0c24cfa4c7f9f62f6515e2c4be5d65f742add0c25af7e3a87f5ef01ff51a",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/requirements.txt",
+      "archived_relative_path": "experiment31_original/requirements.txt",
+      "bytes": 22,
+      "sha256": "a86b3768306405f1d6e923efa139ddc0911499d60f9be81e3a3daa8c64b59651",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/31_calibration_conditioning.csv",
+      "archived_relative_path": "experiment31_original/results/31_calibration_conditioning.csv",
+      "bytes": 1431086,
+      "sha256": "3baaa412e50a26ada3766d461f5a8c7e2720fc23afe0a941256208b4317083b5",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/31_failure_diagnostics_report.md",
+      "archived_relative_path": "experiment31_original/results/31_failure_diagnostics_report.md",
+      "bytes": 2847,
+      "sha256": "6cc92f4ff77ab3d0a9f4b78f55f28c4786f6388f576246088f0fbd32de15aa06",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/31_failure_diagnostics_summary.csv",
+      "archived_relative_path": "experiment31_original/results/31_failure_diagnostics_summary.csv",
+      "bytes": 812,
+      "sha256": "cfb18608a104da8c0d6c6ef66aa2a18773fb921d76cf575cb73e09908de83494",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/31_local_map_error_by_origin.csv.gz",
+      "archived_relative_path": "experiment31_original/results/31_local_map_error_by_origin.csv.gz",
+      "bytes": 9361995,
+      "sha256": "99e16d3cb8790ae81b385888bfcb34f2d3b69bc3fffbc49e0bf1163188db40a5",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/README.md",
+      "archived_relative_path": "personal_README_original.md",
+      "bytes": 850,
+      "sha256": "750cd467f0ea016a9c3e6abe8162c07ec5a644e15dc8c8a940a17f101c3ecefe",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/32_calibration_refresh_ablation.py",
+      "archived_relative_path": "experiment32_original/32_calibration_refresh_ablation.py",
+      "bytes": 6166,
+      "sha256": "74e5c912bda79c4c2a9da3a68ab54da6a636f9a62bb78fc2145719cfa5aa23cf",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/32_calibration_refresh_predictions.csv.gz",
+      "archived_relative_path": "experiment32_original/results/32_calibration_refresh_predictions.csv.gz",
+      "bytes": 37165953,
+      "sha256": "d023f37c55eb041813aa1b69108e71c6cdb58cd49bd4e6a9658690604f23d1d1",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/32_calibration_refresh_summary.csv",
+      "archived_relative_path": "experiment32_original/results/32_calibration_refresh_summary.csv",
+      "bytes": 3133,
+      "sha256": "4af7f21636455d51dba856668befd95c985063846bed8044ee2edd1e4033f777",
+      "verified_identical": true
+    },
+    {
+      "source": "LOCAL_ARTIFACT/32_calibration_refresh_overall.csv",
+      "archived_relative_path": "experiment32_original/results/32_calibration_refresh_overall.csv",
+      "bytes": 422,
+      "sha256": "33194c03922656a2d876ec0fafe8043abaf2457586161717006c24b3f7a663fa",
+      "verified_identical": true
+    }
+  ],
+  "experiment32_original_report": "No original report or figures existed in the source workspace; none fabricated."
+}

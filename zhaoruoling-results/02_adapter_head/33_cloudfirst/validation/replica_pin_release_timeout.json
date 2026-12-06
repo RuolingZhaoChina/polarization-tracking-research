@@ -1,0 +1,18 @@
+{
+  "pin_attribute_release_timed_out": true,
+  "replica_metadata_after_timeout": {
+    "logical_bytes": 75497600,
+    "allocated_bytes": 75501568,
+    "cloud_hresult": "0x0",
+    "cloud_info_available": true,
+    "on_disk_bytes": 75497600,
+    "validated_bytes": 75497600,
+    "modified_bytes": 0,
+    "pin_state": 2,
+    "in_sync_state": 1,
+    "file_id": 3377699721058341
+  },
+  "local_primary_intact": true,
+  "independent_cloud_proof_retained": true,
+  "no_provider_readback_used": true
+}

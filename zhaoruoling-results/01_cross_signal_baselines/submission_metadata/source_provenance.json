@@ -1,0 +1,11 @@
+{
+  "original_execution_manifest": "zhaoruoling-results/01_cross_signal_baselines/results_corrected/run_manifest.json",
+  "change": "Only module docstrings changed in the two corrected experiment scripts; AST excluding docstrings is identical. Original execution hashes are preserved, not replaced.",
+  "current_script_sha256": {
+    "31_failure_diagnostics.py": "f8c59cdcd80d9416492c66bc50810d06c413da1b82683cde505d788c1a773227",
+    "32_calibration_refresh_ablation.py": "516d69a6e3fa12966c6bb8cd7c94eda835daa65afeec09f9cc37a390219e4d98"
+  },
+  "portable_entrypoint_sha256": "1223bece66615742f53a24dc5e58b4dcbbd91229522bd9e50acbd953046d1cc5",
+  "requirements_lock_sha256": "5b79f326f907c7e515ff91bc86feb7120d91e775702f107e6f11c4e652a3c68f",
+  "historical_execution_manifest_unchanged": true
+}

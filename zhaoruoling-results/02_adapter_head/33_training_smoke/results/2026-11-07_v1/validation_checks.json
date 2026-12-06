@@ -1,0 +1,811 @@
+[
+  {
+    "check": "approved_protocol_hash",
+    "passed": true
+  },
+  {
+    "check": "checkpoint_config.json",
+    "passed": true
+  },
+  {
+    "check": "checkpoint_model.safetensors",
+    "passed": true
+  },
+  {
+    "check": "source_pin",
+    "passed": true
+  },
+  {
+    "check": "source_clean",
+    "passed": true
+  },
+  {
+    "check": "installed_source_model.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_pipeline.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_dataset.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_config.py",
+    "passed": true
+  },
+  {
+    "check": "installed_source_layers.py",
+    "passed": true
+  },
+  {
+    "check": "angular_0_90_180",
+    "passed": true
+  },
+  {
+    "check": "acos_clipping",
+    "passed": true
+  },
+  {
+    "check": "invalid_policy_zero",
+    "passed": true
+  },
+  {
+    "check": "invalid_policy_threshold",
+    "passed": true
+  },
+  {
+    "check": "invalid_policy_nan",
+    "passed": true
+  },
+  {
+    "check": "invalid_policy_infinity",
+    "passed": true
+  },
+  {
+    "check": "selector_mean_first",
+    "passed": true
+  },
+  {
+    "check": "selector_p95_tie",
+    "passed": true
+  },
+  {
+    "check": "selector_lr_tie",
+    "passed": true
+  },
+  {
+    "check": "selector_step_tie",
+    "passed": true
+  },
+  {
+    "check": "macro_pooled_independent_synthetic",
+    "passed": true
+  },
+  {
+    "check": "target_index_boundaries",
+    "passed": true
+  },
+  {
+    "check": "inference_api_has_no_labels",
+    "passed": true
+  },
+  {
+    "check": "recording_sha_0",
+    "passed": true
+  },
+  {
+    "check": "r0_fit_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "r0_dev_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "recording_sha_1",
+    "passed": true
+  },
+  {
+    "check": "r1_fit_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "r1_dev_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "recording_sha_2",
+    "passed": true
+  },
+  {
+    "check": "r2_fit_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "r2_dev_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "recording_sha_3",
+    "passed": true
+  },
+  {
+    "check": "r3_fit_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "r3_dev_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "recording_sha_4",
+    "passed": true
+  },
+  {
+    "check": "r4_fit_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "r4_dev_target_isolation",
+    "passed": true
+  },
+  {
+    "check": "subset_shapes",
+    "passed": true
+  },
+  {
+    "check": "paired_sampling_reproducible",
+    "passed": true
+  },
+  {
+    "check": "head_constructors_preserve_global_rng",
+    "passed": true
+  },
+  {
+    "check": "raw_parameter_count",
+    "passed": true
+  },
+  {
+    "check": "representation_parameter_count",
+    "passed": true
+  },
+  {
+    "check": "one_shared_channel_projection",
+    "passed": true
+  },
+  {
+    "check": "random_constructor_preserves_global_rng",
+    "passed": true
+  },
+  {
+    "check": "random_backbone_initialization_reproducible",
+    "passed": true
+  },
+  {
+    "check": "Random_backbone_count",
+    "passed": true
+  },
+  {
+    "check": "Random_frozen",
+    "passed": true
+  },
+  {
+    "check": "random_not_pretrained",
+    "passed": true
+  },
+  {
+    "check": "Random_finite_cached_HQ",
+    "passed": true
+  },
+  {
+    "check": "Random_token_H",
+    "passed": true
+  },
+  {
+    "check": "Random_token_Q",
+    "passed": true
+  },
+  {
+    "check": "Random_batch_other_tasks",
+    "passed": true
+  },
+  {
+    "check": "Random_batch_task_order",
+    "passed": true
+  },
+  {
+    "check": "Random_unknown_future_invariant",
+    "passed": true
+  },
+  {
+    "check": "Random_future_observations_invariant",
+    "passed": true
+  },
+  {
+    "check": "Random_Q_native_forecast_parity",
+    "passed": true
+  },
+  {
+    "check": "Random_digest_after_extraction",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_backbone_count",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_frozen",
+    "passed": true
+  },
+  {
+    "check": "pretrained_parameter_digest",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_finite_cached_HQ",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_token_H",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_token_Q",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_batch_other_tasks",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_batch_task_order",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_unknown_future_invariant",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_future_observations_invariant",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_Q_native_forecast_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_digest_after_extraction",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 2.842170943040401e-14
+  },
+  {
+    "check": "Raw_lr0.001_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 7.105427357601002e-15
+  },
+  {
+    "check": "Raw_lr0.001_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.001_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 1.4210854715202004e-14
+  },
+  {
+    "check": "Raw_lr0.003_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 7.105427357601002e-15
+  },
+  {
+    "check": "Raw_lr0.003_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Raw_lr0.003_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 5.551115123125783e-17
+  },
+  {
+    "check": "Random-H_lr0.001_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 1.4210854715202004e-14
+  },
+  {
+    "check": "Random-H_lr0.001_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.001_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 0.0
+  },
+  {
+    "check": "Random-H_lr0.003_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 5.551115123125783e-17
+  },
+  {
+    "check": "Random-H_lr0.003_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-H_lr0.003_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 1.4210854715202004e-14
+  },
+  {
+    "check": "Random-Q_lr0.001_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 2.842170943040401e-14
+  },
+  {
+    "check": "Random-Q_lr0.001_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.001_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 1.4210854715202004e-14
+  },
+  {
+    "check": "Random-Q_lr0.003_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 1.4210854715202004e-14
+  },
+  {
+    "check": "Random-Q_lr0.003_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Random-Q_lr0.003_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 2.842170943040401e-14
+  },
+  {
+    "check": "Pretrained-H_lr0.001_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 0.0
+  },
+  {
+    "check": "Pretrained-H_lr0.001_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.001_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 2.842170943040401e-14
+  },
+  {
+    "check": "Pretrained-H_lr0.003_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 2.842170943040401e-14
+  },
+  {
+    "check": "Pretrained-H_lr0.003_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-H_lr0.003_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 1.4210854715202004e-14
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 5.551115123125783e-17
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.001_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_paired_initial_state",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_optimizer_head_only",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_PAX_withheld_or_mutated_invariant",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_coordinate_MSE_loss",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_all_head_tensors_update",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_step100_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 5.551115123125783e-17
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_step100_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_step100_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_step200_independent_metrics",
+    "passed": true,
+    "max_absolute_error": 1.4210854715202004e-14
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_step200_checkpoint_reload_parity",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_step200_head_changed",
+    "passed": true
+  },
+  {
+    "check": "Pretrained-Q_lr0.003_finite_200_updates",
+    "passed": true
+  },
+  {
+    "check": "exact_authorized_training_budget",
+    "passed": true
+  },
+  {
+    "check": "Random_backbone_unchanged_after_training",
+    "passed": true
+  },
+  {
+    "check": "Random_no_gradients_after_training",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_backbone_unchanged_after_training",
+    "passed": true
+  },
+  {
+    "check": "Pretrained_no_gradients_after_training",
+    "passed": true
+  },
+  {
+    "check": "all_existing_files_preserved",
+    "passed": true,
+    "count": 236
+  },
+  {
+    "check": "git_index_empty",
+    "passed": true
+  }
+]

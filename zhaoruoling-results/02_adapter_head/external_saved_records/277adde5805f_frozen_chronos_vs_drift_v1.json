@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "registered_utc": "2026-11-04T15:28:45.158758+00:00",
+  "task": "TXP through t to PAX[t+1], historical PAX offline calibration, no new PAX within each prediction block",
+  "cutoffs_percent": [
+    50,
+    60,
+    70
+  ],
+  "forecast_span_percent": 10,
+  "reserved_fraction": 0.2,
+  "origins_per_block": 256,
+  "snapshots_per_block": 8,
+  "map_stride": 250,
+  "map_window": 250,
+  "ridge_penalty": 0.01,
+  "context_cap": 1024,
+  "native_point": "median",
+  "native_batch_size": 32,
+  "cross_learning": false,
+  "reference_stride": 4000,
+  "reference_window": 4000,
+  "reference": "damped slope over last4 maps; timescale4000 rows",
+  "chronos_strength": 0.5,
+  "normalization": "unit input Stokes vectors; raw50/50 blend; normalize outputs only for metrics",
+  "split_interpretation": "three separate deployments, each with its own expanding offline PAX prefix; not one continuously feedback-free50-80% run",
+  "last_fold_stop": "min(round(.8*N), floor(.8*N)); every scored target strictly below this bound",
+  "allowed_wavelength_offsets_nm": [
+    -5,
+    1,
+    5,
+    10,
+    14
+  ],
+  "wavelength_is_metadata_only": true,
+  "pass_rule": {
+    "mean_improvement_fraction_at_least": 0.05,
+    "average_block_p95_no_worse": true,
+    "no_selection_or_search": true
+  },
+  "checkpoint_repo": "amazon/chronos-2",
+  "checkpoint_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "checkpoint_files_sha256": {
+    "config.json": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "model.safetensors": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+  },
+  "parameter_sha256": "a862ae6ef5cc2fe4c31f8e1d4ab7b293a72895bc2c68f1676d7d476f6c278b33",
+  "parameters": 119477664,
+  "source_independence": "Exact known file and normalized TXP-prefix duplicates rejected as fresh; hashes alone cannot verify independent acquisition. Record collection provenance separately.",
+  "known_recordings": [
+    {
+      "file_key": "+1nm",
+      "recording": "100k_samples_txp_1551.5_pax_1552.5_polcon_and_fiber_1Hz.mat",
+      "samples": 100000,
+      "control_nm_assumed": 1551.5,
+      "target_nm_assumed": 1552.5,
+      "offset_nm": 1.0,
+      "source_sha256": "b0b8c43819c1c5a7e2727a7c5ba41451743bf123f1f3d34e179f0eeb6470be05",
+      "txp_prefix_sha256": "feb2ca8491f4876af9a426579971ed93081bd288b240c30948756338e3a49671"
+    },
+    {
+      "file_key": "-5nm",
+      "recording": "400k_samples_txp_1551.5_pax_1546.5_polcon_and_fiber_2_1Hz.mat",
+      "samples": 400000,
+      "control_nm_assumed": 1551.5,
+      "target_nm_assumed": 1546.5,
+      "offset_nm": -5.0,
+      "source_sha256": "5e8b0b680b896b853519f64b5bb4495af1fc30a6daf1766b333800b154785ed2",
+      "txp_prefix_sha256": "e7ccf8c1e1e30d3e36fb353ab4e8f0995d69ebb81bfa3de7ac82eeb717fb1938"
+    },
+    {
+      "file_key": "+5nm",
+      "recording": "400k_samples_txp_1551.5_pax_1556.5_polcon_and_fiber_2_1Hz.mat",
+      "samples": 400000,
+      "control_nm_assumed": 1551.5,
+      "target_nm_assumed": 1556.5,
+      "offset_nm": 5.0,
+      "source_sha256": "9929b45ccbba99f5d9fda4014134c34ead14deccc409c23f11cc82378b71576b",
+      "txp_prefix_sha256": "9f684a4f4c467b73fea28d46e80de405a6bf6417587f0d59dfbb7f23f5e093c6"
+    },
+    {
+      "file_key": "+10nm",
+      "recording": "400k_samples_txp_1551.5_pax_1561.5_polcon_and_fiber_2_1Hz.mat",
+      "samples": 400000,
+      "control_nm_assumed": 1551.5,
+      "target_nm_assumed": 1561.5,
+      "offset_nm": 10.0,
+      "source_sha256": "f6d4098101884dd165ad16181714937f1dc08c8980e4744b0d6e66f28cf31771",
+      "txp_prefix_sha256": "9281dee1cb8b7f09ad5576ac95815a487c7b58c4e8c2add973b29228906b462d"
+    },
+    {
+      "file_key": "+14nm",
+      "recording": "400k_samples_txp_1551.5_pax_1565.5_polcon_and_fiber_2_1Hz.mat",
+      "samples": 400000,
+      "control_nm_assumed": 1551.5,
+      "target_nm_assumed": 1565.5,
+      "offset_nm": 14.0,
+      "source_sha256": "d416a492485cb66adc8f2bf90d1cfd0996e08eb759b120340fb7cef4beaffa39",
+      "txp_prefix_sha256": "674af6ecfbb90d57805aae956f4118c710b87df14017150098d2128436c12c7c"
+    }
+  ],
+  "score_interpretation": "macro across three blocks; report each block; one recording is one session; numerical pass is descriptive, not statistical significance",
+  "physical_timing_verified": false,
+  "final_test_labels_scored": 0
+}

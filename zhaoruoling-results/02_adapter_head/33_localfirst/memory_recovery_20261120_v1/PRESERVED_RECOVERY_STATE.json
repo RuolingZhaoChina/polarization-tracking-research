@@ -1,0 +1,73 @@
+{
+  "time": 1795168580.8322148,
+  "cooperative_exception": "local_store.SafetyError: Operator pause",
+  "last_active": {
+    "arm": "Pretrained-H",
+    "deployment": "D70",
+    "seed": 123,
+    "lr": 0.003,
+    "candidate": "Pretrained-H_D70_seed123_lr0.003",
+    "update": 4004
+  },
+  "last_progress": {
+    "status": "running",
+    "stage": "head_training",
+    "registered_candidates": 90,
+    "completed_candidates": 33,
+    "completed_optimizer_updates": 169003,
+    "completed_checkpoints": 1690,
+    "selections_locked": false,
+    "scientific_conclusion": null,
+    "protocol_sha256": "81af262d72fbb17f465e3d03af15cd7ce85c3cc96689c7da1da2cf2b828bfbf3",
+    "process_id": 52112,
+    "candidate": "Pretrained-H_D70_seed123_lr0.003",
+    "update": 4000,
+    "backup_independent": true,
+    "elapsed_seconds": 70714.56231560001,
+    "peak_rss_bytes": 5684338688,
+    "free_bytes": {
+      "LOCAL_ARTIFACT/": 96551993344,
+      "LOCAL_ARTIFACT/": 95752601600
+    },
+    "inference_rows": 229376,
+    "inference_total": 238000,
+    "cache_family": "Pretrained",
+    "cache_rows_completed": 1358212,
+    "cache_total_rows": 1358212
+  },
+  "unflushed_updates_retained": 3,
+  "unflushed_update_indices": [
+    4001,
+    4002,
+    4003
+  ],
+  "checkpoint": "LOCAL_ARTIFACT/step4000.pt",
+  "checkpoint_sha256": "5bcde9ece8d07314ebe604bf27f97f13c8ead587fa6ae3ada33ee03dc82af026",
+  "checkpoint_sha_matches": true,
+  "checkpoint_contains_head_optimizer_and_all_rng_keys": true,
+  "worker_pid_alive": true,
+  "physical_memory_now": {
+    "total": 16873545728,
+    "available": 685514752,
+    "percent": 95.9,
+    "used": 16188030976,
+    "free": 685514752
+  },
+  "automatic_restart": false,
+  "other_applications_terminated": false,
+  "worker_memory": {
+    "rss": 3112644608,
+    "vms": 2060832768,
+    "num_page_faults": 863830550,
+    "peak_wset": 5697208320,
+    "wset": 3112644608,
+    "peak_paged_pool": 44437624,
+    "paged_pool": 44427552,
+    "peak_nonpaged_pool": 116408,
+    "nonpaged_pool": 114640,
+    "pagefile": 2060832768,
+    "peak_pagefile": 2926698496,
+    "private": 2060832768
+  },
+  "worker_process_status": "running"
+}

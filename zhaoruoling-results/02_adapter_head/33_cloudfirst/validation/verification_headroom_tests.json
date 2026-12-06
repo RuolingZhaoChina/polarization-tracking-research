@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "count": 4,
+  "checks": [
+    "normal C allocations preserve 2 GB verification headroom",
+    "independent readback can use verification reserve",
+    "D work does not consume C verification reserve",
+    "verified readback cleanup permission checked without removing files"
+  ],
+  "actual_files_removed": 0
+}
